@@ -28,7 +28,7 @@ interface ProductViewProps {
     relatedProducts: (Product | TranslatedProduct)[]
 }
 
-const whatsappNumber = "+21698621128"
+const whatsappNumber = "+21654125401"
 
 /**
  * WhatsApp green is the one colour exempt from the palette: a buyer scanning for

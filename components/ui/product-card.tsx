@@ -18,7 +18,7 @@ interface ProductCardProps {
   compact?: boolean
 }
 
-const whatsappNumber = "+21698621128"
+const whatsappNumber = "+21654125401"
 
 /** "frais-congele" → "Frais & congele". Presentation only; the data is untouched. */
 function formatType(type?: string) {
