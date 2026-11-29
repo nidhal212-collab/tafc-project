@@ -16,13 +16,13 @@
     "whatsappMessage": "Hello TAFC, I would like to learn more about your seafood products."
   },
   "hero": {
-    "badge": "TAFC - Mediterranean Seafood",
-    "titleLine1": "Exceptional seafood",
-    "titleHighlight": "products",
-    "subtitle": "between Tunisia and Algeria",
-    "description": "The Tunisian Algerian Fish Company partners with restaurants, hotels, caterers and specialty stores with a rigorous selection of fresh, traced and ready-to-cook fish and seafood.",
-    "ctaPrimary": "Discover our products",
-    "ctaSecondary": "Learn more about us"
+    "badge": "TAFC · Indonesian Wild Seafood",
+    "titleLine1": "Wild-caught Indonesian",
+    "titleHighlight": "seafood excellence",
+    "subtitle": "Direct to North Africa & the Gulf",
+    "description": "TAFC connects professionals, wholesalers, and HORECA leaders with wild-caught Indonesian marine products—including Tropico, smoked tuna, processed tuna, and frozen tuna fillets—backed by direct partnerships with certified fishermen and exporters.",
+    "ctaPrimary": "Explore Catalog",
+    "ctaSecondary": "Request a Quote"
   },
   "marquee": {
     "items": {
@@ -36,39 +36,39 @@
     }
   },
   "about": {
-    "badge": "Who we are",
-    "titlePart1": "A strategic alliance between",
-    "tunisia": "Tunisia",
-    "and": "and",
-    "algeria": "Algeria",
-    "description1": "TAFC is a major player in fishing, processing and export of seafood in the Mediterranean. Our unique partnership between Tunisia and Algeria allows us to ensure a complete and diversified offer.",
-    "description2": "We work with modern fleets and certified packaging centers to guarantee food safety, traceability and sustainability of our marine resources.",
+    "badge": "Who We Are",
+    "titlePart1": "A direct maritime bridge from",
+    "tunisia": "Indonesia",
+    "and": "to your",
+    "algeria": "markets",
+    "description1": "Our competitive edge is built on direct partnerships with certified fishermen and exporters in Indonesia. We focus exclusively on wild-caught seafood to guarantee authentic marine quality, consistency, and full traceability.",
+    "description2": "Through our dedicated commercial solutions, we deliver reliable, high-volume supply across North Africa and the Gulf.",
     "imageAlt": {
-      "fleet": "TAFC Mediterranean fishing fleet",
-      "processing": "TAFC processing center",
-      "selection": "Fresh fish selection",
+      "fleet": "TAFC partner fishing fleet",
+      "processing": "TAFC certified processing center",
+      "selection": "Indonesian wild-caught seafood selection",
       "qualityControl": "Quality control in a modern seafood processing facility"
     },
-    "modernFleets": "Our modern fleets",
+    "modernFleets": "Certified partners",
     "yearsExperience": "Years of experience",
     "highlights": {
-      "partnership": "Strategic Tunisia-Algeria partnership",
-      "modernFleets": "Modern fleets and certified centers",
-      "traceability": "Complete traceability guaranteed",
-      "standards": "International standards respected"
+      "partnership": "Direct Wild Catch",
+      "modernFleets": "Certified Exporters",
+      "traceability": "Cold Chain",
+      "standards": "B2B Solutions"
     },
     "pillars": {
       "vision": {
-        "title": "Vision",
-        "description": "To become an international reference in high-quality Mediterranean seafood products."
+        "title": "Direct Partnerships",
+        "description": "Direct sourcing from certified Indonesian fishermen and exporters with no unnecessary intermediaries."
       },
       "mission": {
-        "title": "Mission",
-        "description": "To provide safe, traced products adapted to professional needs while respecting the marine environment."
+        "title": "Wild-Caught Quality",
+        "description": "Rigorous selection of Indonesian seafood—Tropico, smoked tuna, processed tuna, and frozen tuna fillets."
       },
       "whyTafc": {
-        "title": "Why TAFC?",
-        "description": "Consistent quality, export volumes, flexibility and personalized B2B support."
+        "title": "Tailored Solutions",
+        "description": "Dedicated export logistics serving markets across North Africa and the Gulf."
       }
     }
   },
@@ -80,19 +80,19 @@
     "nextSlide": "Next slide"
   },
   "categories": {
-    "badge": "Our ranges",
-    "title": "Structured ranges for your needs",
-    "description": "Our offer covers all seafood products: shrimp, squid, octopus, mollusks, Mediterranean fish, salmon, tuna, caviar and fish roe.",
+    "badge": "Indonesian Selection",
+    "title": "Product ranges built for scale and precision",
+    "description": "Tropico, smoked tuna, processed tuna, frozen tuna fillets, and wild-caught Indonesian seafood ready for distribution.",
     "viewProducts": "View products",
     "viewFullCatalog": "View full catalog"
   },
   "targetClients": {
-    "badge": "TUNISIAN · ALGERIAN SEAFOOD",
+    "badge": "NORTH AFRICA & THE GULF · SEAFOOD EXPORT",
     "titlePart1": "The",
-    "titleHighlight": "finest catch",
-    "titlePart2": "of the Mediterranean, for your menus.",
-    "description": "Ultra-fresh products, sourced with precision for restaurants, hotels, chefs and professionals between Tunisia and Algeria.",
-    "ctaPrimary": "View our products",
+    "titleHighlight": "finest wild catch",
+    "titlePart2": "from Indonesia, for your markets.",
+    "description": "Wild-caught seafood sourced with precision for wholesalers, hotels, restaurants, and distributors across North Africa and the Gulf.",
+    "ctaPrimary": "Browse our products",
     "ctaSecondary": "Discover our approach"
   },
   "catalog": {
@@ -105,17 +105,17 @@
   },
   "contact": {
     "badge": "Contact",
-    "title": "Let's discuss your seafood needs",
-    "description": "Tell us what type of establishment you are, your volumes, your delivery frequencies... Our team will help you define your supply.",
-    "cta": "Contact the team",
-    "location": "Based in Tunisia & Algeria",
+    "title": "Secure your direct seafood supply",
+    "description": "Share your required volumes, calibers, and delivery schedules. Our sales team will structure a competitive direct offer.",
+    "cta": "Contact Sales Team",
+    "location": "Tunisia · Algeria · Indonesia",
     "channels": {
       "email": "Email",
       "phone": "Phone",
       "based": "Locations"
     },
-    "exportLabel": "Export",
-    "exportMarkets": "Europe, Africa & Gulf"
+    "exportLabel": "Target Markets",
+    "exportMarkets": "Tunisia · Algeria · Libya · Saudi Arabia · Dubai (UAE)"
   },
   "footer": {
     "tagline": "Premium B2B seafood supplier. Quality, traceability and freshness guaranteed for demanding professionals.",
@@ -125,7 +125,7 @@
     "contact": "Contact",
     "location": {
       "line1": "Tunisia & Algeria",
-      "line2": "Mediterranean"
+      "line2": "Indonesia Export"
     },
     "hours": "Mon - Sat: 8am - 6pm",
     "copyright": "© {year} TAFC - Tunisian Algerian Fish Company. All rights reserved.",
@@ -175,60 +175,60 @@
     "backHome": "Back to home"
   },
   "process": {
-    "title": "From sea to table",
-    "description": "A short, controlled chain from landing to HORECA delivery. Every step is held by our own teams.",
+    "title": "From Indonesian waters to your warehouses",
+    "description": "A short, transparent, and fully controlled supply chain from start to finish. By partnering directly with certified fishermen and exporters in Indonesia, we guarantee professionals across North Africa and the Gulf consistent quality and seamless logistics.",
     "steps": {
       "landing": {
-        "title": "Landing",
-        "description": "Selective Mediterranean fishing at dawn, landed directly at our partner ports.",
-        "imageAlt": "Mediterranean fishing fleet at harbor"
+        "title": "Wild Fishing",
+        "description": "Our seafood is sourced exclusively from wild-catch fisheries in Indonesian waters. Through direct partnerships with certified local fishermen, every catch is selected right at landing to ensure authentic marine freshness, full traceability, and reliable volume consistency for commercial operations.",
+        "imageAlt": "Partner fishing fleet at harbor"
       },
       "selection": {
-        "title": "Selection",
-        "description": "Manual grading by caliber, piece-by-piece quality control. Only premium cuts enter the cold.",
+        "title": "Grading & QC",
+        "description": "Every batch—whether Tropico, smoked tuna, processed tuna, or frozen tuna fillets—undergoes strict manual grading and sanitary inspection. Our specialists verify calibers, flesh firmness, and full compliance with international export standards before packaging.",
         "imageAlt": "Worker inspecting seafood quality"
       },
       "coldChain": {
-        "title": "Cold chain",
-        "description": "Continuous cold from the auction hall: industrial freezing and controlled-temperature storage.",
+        "title": "IQF Cold Chain",
+        "description": "Immediately after quality approval, products enter an unbroken cold chain using rapid IQF freezing and temperature-controlled storage. This locks in natural texture, nutritional value, and ocean-fresh taste all the way to your facilities.",
         "imageAlt": "Industrial freezing facility"
       },
       "delivery": {
-        "title": "Delivery",
-        "description": "Refrigerated export logistics to partner restaurants, hotels and fishmongers.",
-        "imageAlt": "Refrigerated export truck"
+        "title": "Export & Logistics",
+        "description": "We manage dedicated refrigerated export logistics from Indonesia directly to your hubs across North Africa and the Gulf. Complete export documentation, strict schedule adherence, and end-to-end tracking ensure a dependable, continuous supply for your business.",
+        "imageAlt": "Refrigerated export logistics"
       }
     }
   },
   "seo": {
-    "title": "TAFC - The Tunisian Algerian Fish Company | Premium B2B Seafood Products",
+    "title": "TAFC - The Tunisian Algerian Fish Company | Indonesian Wild Seafood",
     "titleTemplate": "%s | TAFC - Seafood Products",
-    "description": "Premium B2B seafood supplier: Royal shrimp, octopus, squid, fresh and frozen Mediterranean fish. Certified exporter for HORECA professionals from Tunisia and Algeria.",
-    "ogTitle": "TAFC - Premium Seafood Excellence",
-    "ogDescription": "Your trusted partner for import-export of premium seafood from Tunisia and Algeria. Certified quality for professionals.",
-    "twitterDescription": "Export of fresh and frozen seafood products for the international market. Premium quality guaranteed."
+    "description": "B2B supplier of wild-caught Indonesian seafood: Tropico, smoked tuna, processed tuna, and frozen tuna fillets. Direct export to North Africa and the Gulf.",
+    "ogTitle": "TAFC - Indonesian Wild Seafood Excellence",
+    "ogDescription": "Direct partnerships with certified Indonesian fishermen and exporters. Tailored seafood supply for North Africa and the Gulf.",
+    "twitterDescription": "Export of wild-caught Indonesian seafood products to North Africa and the Gulf."
   },
   "aboutPage": {
     "hero": {
       "titlePart1": "Quality",
       "titlePart2": "Without Borders",
-      "slogan": "Mediterranean fish, a flavor without borders.",
-      "imageAlt": "Fishing boat at sunrise on the Mediterranean"
+      "slogan": "Indonesian wild seafood, excellence without borders.",
+      "imageAlt": "Fishing boat at sunrise"
     },
     "presentation": {
       "badge": "Our Identity",
       "title": "Presentation",
-      "text": "The Tunisian Algerian Fish Company specializes in fishing, processing and marketing seafood products from the Mediterranean.",
+      "text": "TAFC specializes in direct sourcing, processing, and professional distribution of wild-caught Indonesian seafood products.",
       "fishing": "FISHING",
       "export": "EXPORT"
     },
     "mission": {
       "title": "Mission",
-      "text": "Provide fresh and frozen seafood sustainably, valuing the common marine resources between Tunisia and Algeria."
+      "text": "Provide high-quality wild-caught Indonesian seafood through direct partnerships with certified fishermen and exporters."
     },
     "advantage": {
       "title": "Competitive Advantage",
-      "text": "An integrated company with a short and controlled production chain, guaranteeing freshness, traceability and quality control from the source."
+      "text": "Our competitive advantages rely on our direct partnerships with certified fishermen and exporters, alongside our dedicated B2B solutions."
     },
     "values": {
       "title": "Our Core Principles",
@@ -237,17 +237,17 @@
         "excellence": {
           "title": "Excellence",
           "subtitle": "ABSOLUTE QUALITY",
-          "desc": "From boat to plate, we guarantee total traceability and unmatched freshness."
+          "desc": "From vessel to warehouse, we guarantee total traceability and unmatched freshness."
         },
         "cooperation": {
           "title": "Cooperation",
           "subtitle": "MUTUAL TRUST",
-          "desc": "Building solid bridges between nations and people for shared growth."
+          "desc": "Building solid bridges between certified fishermen and our commercial partners."
         },
         "responsibility": {
           "title": "Responsibility",
           "subtitle": "NATURE COMMITMENT",
-          "desc": "Preserving the richness of the Mediterranean for future generations is our duty."
+          "desc": "Prioritizing responsible wild fishing to preserve marine resources."
         }
       }
     },
@@ -258,8 +258,8 @@
       "titleHighlight": "Absolute",
       "titlePart2": "Reference.",
       "card": {
-        "title": "A Bridge Between Two Shores",
-        "description": "We unite Tunisian know-how and Algerian richness to offer the best of the Mediterranean to the global market.",
+        "title": "A Strategic Maritime Bridge",
+        "description": "We connect top certified Indonesian exporters with markets across North Africa and the Gulf.",
         "ctaContact": "Contact Us",
         "ctaCatalog": "Explore Catalog"
       }
@@ -267,9 +267,13 @@
   },
   "contactPage": {
     "hero": {
-      "badge": "PREMIUM B2B SUPPORT",
+      "badge": "PREMIUM SUPPORT",
       "title": "Direct Contact",
       "subtitle": "Immediate response for your urgent needs."
+    },
+    "team": {
+      "hakim": "Hakim Ben Afif",
+      "zied": "Zied Nasfi"
     },
     "cards": {
       "whatsapp": {
@@ -288,7 +292,7 @@
       "location": {
         "title": "Headquarters",
         "subtitle": "Tunisia",
-        "desc": "Central Mediterranean Export Hub"
+        "desc": "North Africa & Gulf Export Hub"
       },
       "socials": {
         "instagram": "Instagram",
@@ -319,19 +323,19 @@
     "categories": {
       "crevettes-crustaces": {
         "name": "Shrimp & Crustaceans",
-        "description": "Premium quality white and red shrimp, prawns and crustaceans from the Mediterranean."
+        "description": "Premium quality white and red shrimp, prawns and crustaceans."
       },
       "calamars-poulpes": {
         "name": "Squid & Octopus",
-        "description": "Squid tubes, tentacles and whole octopus caught in the Mediterranean."
+        "description": "Squid tubes, tentacles and whole octopus."
       },
       "mollusques": {
         "name": "Mollusks",
-        "description": "Fresh or frozen mussels, oysters, clams and shellfish from our coasts."
+        "description": "Fresh or frozen mussels, oysters, clams and shellfish."
       },
       "poissons-mediterranee": {
         "name": "Mediterranean Fish",
-        "description": "Sea bass, sea bream, whiting, sardines and noble fish from the Mediterranean."
+        "description": "Sea bass, sea bream, whiting, sardines and noble fish."
       },
       "saumon-thon": {
         "name": "Salmon & Tuna",

@@ -4,30 +4,6 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* ==========================================================================
-     TAFC DESIGN SYSTEM — "Salt & Ink".
-
-     The page is light. Ink is architecture, not the default surface: it appears
-     twice on the homepage plus the footer, so a dark band still means something
-     when it arrives. There is one accent, and it is a precision marker — a
-     hairline, an index numeral, an active state, a focus ring — never a fill and
-     never a headline colour.
-
-       ink     #0a0f29  deep indigo navy — the two dark bands, footer, CTA fills
-       salt    #f7f8f8  the page ground. cool off-white, not beige, not paper
-       paper   #ffffff  raised light surface — cards, panes, form fields
-       accent  #0a7373  deep marine. 5.32:1 on salt, so it passes AA for body
-       accent-bright #22c5c5  the logo cyan. INK SURFACES ONLY (8.9:1 on ink);
-                              it measures 1.9:1 on salt and must never sit there
-       invalid #b4291a  form errors only. 6.46:1 on paper. NOT an accent
-
-     Coral (#d33922) is gone. The primary CTA is now a solid ink rectangle on
-     light and a solid white rectangle on ink — both 17.8:1 — which is what a
-     premium house actually ships and removes the second competing accent.
-
-     (#25D366 and its hover shade #20BD5A are WhatsApp's own brand greens and are
-      exempt, on WhatsApp CTAs only.)
-     ========================================================================== */
   --tafc-ink: #0a0f29;
   --tafc-ink-raised: #101a3d;
   --tafc-ink-line: #17224e;
@@ -57,47 +33,16 @@
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
-  /* One radius, 2px — see the RADII block in `@theme inline`. */
   --radius: 0.125rem;
 }
 
 @theme inline {
-  /* ==========================================================================
-     TYPE — one Latin family, plus one Arabic face.
-
-       Schibsted Grotesk (`font-display` and `font-sans`)  everything Latin
-       IBM Plex Sans Arabic (`font-arabic`)                the `ar` locale
-
-     Inter + Sora were two families doing one job, and Sora at weight 700 is
-     what made the display type read geometric/SaaS rather than premium. The
-     signature now comes from TREATMENT, not from a second family: display sets
-     at weight 400 with -0.035em tracking at a larger ceiling. One family at a
-     light weight and a big size is the whole move.
-
-     Arabic previously had no face loaded at all and fell back to whatever the
-     system had. Because `@theme inline` bakes these values at build time,
-     `--font-sans` cannot be re-pointed per locale from CSS — so Arabic is its
-     own registered token, applied by an explicit `html[lang="ar"]` base rule
-     further down plus the body class in `app/[locale]/layout.tsx`.
-
-     The data layer keeps its voice through `uppercase` + 0.1em tracking +
-     tabular figures, which Schibsted has properly.
-     ========================================================================== */
   --font-sans: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
-  --font-arabic: var(--font-plex-arabic), var(--font-schibsted), system-ui, sans-serif;
+  --font-arabic-body: var(--font-almarai), var(--font-schibsted), system-ui, sans-serif;
+  --font-arabic-display: var(--font-cairo), var(--font-schibsted), system-ui, sans-serif;
 
-  /* ---- Fluid type scale -------------------------------------------------
-     Each fluid step hits its floor at a 360px viewport and its ceiling at
-     1440px. clamp() means no `text-2xl md:text-4xl lg:text-6xl` chains.
-
-     Display weights are 400, not 700. Tracking tightens as size grows, which
-     is how optical sizing works: -0.035em at 5.25rem reads correct, the same
-     value at 1rem would look broken. Heading line-heights sit in the 1.02–1.25
-     band — tight, but every step has descender clearance measured against the
-     two-line hero. */
-
-  /* Small steps — one size, 0.8rem (12.8px), four different jobs. */
+  /* Small steps */
   --text-eyebrow: 0.8rem;
   --text-eyebrow--line-height: 1;
   --text-eyebrow--letter-spacing: 0.12em;
@@ -116,14 +61,14 @@
   --text-meta: 0.8rem;
   --text-meta--line-height: 1.5;
 
-  /* Body steps. */
+  /* Body steps */
   --text-body: 1rem;
   --text-body--line-height: 1.6;
 
   --text-deck: clamp(1rem, 0.9167rem + 0.3704vw, 1.25rem);
   --text-deck--line-height: 1.6;
 
-  /* Heading steps. */
+  /* Heading steps */
   --text-h3: clamp(1.1875rem, 1.1rem + 0.4vw, 1.5rem);
   --text-h3--line-height: 1.25;
   --text-h3--letter-spacing: -0.015em;
@@ -144,24 +89,12 @@
   --text-display--letter-spacing: -0.035em;
   --text-display--font-weight: 400;
 
-  /* Hard figures. Shares the `h2` step so a stat and a section title next to
-     each other are the same optical size — they are peers, not a hierarchy. */
   --text-stat: clamp(1.75rem, 1.4rem + 1.55vw, 2.75rem);
   --text-stat--line-height: 1.1;
   --text-stat--letter-spacing: -0.025em;
   --text-stat--font-weight: 400;
 
-  /* ==========================================================================
-     RADII — one value: 2px.
-
-     THE RULE: every surface and every control is 2px. PHOTOGRAPHY IS 0px, so an
-     image reads as a plate rather than as a widget. `--radius-full` survives
-     only for things that are genuinely circular — the active dot in the mobile
-     nav — and never for buttons, chips, inputs or avatars.
-
-     The vendored shadcn set references `sm`/`md`/`lg`/`xl`/`2xl`/`3xl`; they all
-     alias to the same 2px so no component can quietly reintroduce a soft corner.
-     ========================================================================== */
+  /* Radii */
   --radius-sm: 0.125rem;
   --radius-md: 0.125rem;
   --radius-lg: 0.125rem;
@@ -170,27 +103,15 @@
   --radius-3xl: 0.125rem;
   --radius-full: 9999px;
 
-  /* ==========================================================================
-     SHADOW — exactly one, and it is for floating chrome only (the header when
-     the page has scrolled under it, the mobile CTA bar). Cards do not lift.
-     Separation on light comes from `border-tafc-ink/12` hairlines and space;
-     on ink from `border-white/10`. `--shadow-raise` is gone along with every
-     arbitrary `shadow-[0_26px_60px...]` in the tree.
-     ========================================================================== */
+  /* Shadow */
   --shadow-float: 0 24px 48px -32px rgb(10 15 41 / 0.22);
 
-  /* ---- Motion ------------------------------------------------------------
-     Easing tokens — the sanctioned curves. Before these existed the same
-     cubic-bezier was hand-rolled in 8+ component files; this is that value,
-     named. `--ease-drawer` is the iOS-like drawer curve for panels.
-     Usage: entrances/exits use --ease-out; on-screen movement uses
-     --ease-in-out; constant motion (marquee) uses `linear`. Never `ease-in`
-     on UI — it delays the exact moment the user is watching. */
+  /* Motion */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 
-  /* ---- TAFC design-system colours ---- */
+  /* TAFC design-system colours */
   --color-tafc-ink: var(--tafc-ink);
   --color-tafc-ink-raised: var(--tafc-ink-raised);
   --color-tafc-ink-line: var(--tafc-ink-line);
@@ -227,34 +148,44 @@
     @apply border-border outline-ring/50;
   }
   body {
-    /* Salt, not white: any unstyled gap between sections reads as the page
-       ground rather than as a bright seam. */
     background-color: var(--tafc-salt);
     @apply text-foreground;
     font-size: var(--text-body);
     line-height: var(--text-body--line-height);
   }
+}
 
-  /* Arabic face. `@theme inline` bakes `--font-sans` at build time, so the
-     swap cannot be done by re-declaring that variable under a selector — it
-     has to name the family directly. */
-  html[lang="ar"] .font-display,
-  html[lang="ar"] .font-sans,
-  html[lang="ar"] body {
-    font-family: var(--font-arabic);
-  }
+/* Arabic typography: Almarai for body, Cairo for headings & display */
+html[lang="ar"] {
+  --font-sans: var(--font-almarai), var(--font-schibsted), system-ui, sans-serif;
+  --font-display: var(--font-cairo), var(--font-schibsted), system-ui, sans-serif;
+  font-family: var(--font-almarai), var(--font-schibsted), system-ui, sans-serif;
+}
+
+html[lang="ar"] body,
+html[lang="ar"] p,
+html[lang="ar"] a,
+html[lang="ar"] span,
+html[lang="ar"] button,
+html[lang="ar"] input,
+html[lang="ar"] textarea,
+html[lang="ar"] li,
+html[lang="ar"] .font-sans {
+  font-family: var(--font-almarai), var(--font-schibsted), system-ui, sans-serif !important;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] h5,
+html[lang="ar"] h6,
+html[lang="ar"] .font-display {
+  font-family: var(--font-cairo), var(--font-schibsted), system-ui, sans-serif !important;
 }
 
 /* Custom utility classes for TAFC */
 @layer utilities {
-  /* ---- Section rhythm ---------------------------------------------------
-     Vertical spacing and container width are decided once here instead of
-     being re-invented per section. 80px on a phone, 192px at 1600px and above:
-     more air than before, because air is what up-market looks like and the
-     density dial came down to 3.
-     The bottom is optically heavier than the top by one step of the clamp's
-     own scale: equal paddings read as slightly bottom-light to the eye, so
-     the block padding starts the block *after* it a touch lower. */
   .section-y {
     padding-block: clamp(5rem, 12vw, 12rem);
     padding-block-end: clamp(6rem, 13vw, 13rem);
@@ -274,22 +205,14 @@
       padding-inline: 2.5rem;
     }
   }
-  /* Editorial column — long-form copy blocks that should not run the full
-     84rem. Sits inside `.container-tafc`, not instead of it. */
   .container-narrow {
     width: 100%;
     max-width: 56rem;
     margin-inline: auto;
   }
-
-  /* Reading measure. Character-count-based, so it holds across all three
-     locales and every step of the fluid scale — `max-w-xl` does not. */
   .measure {
     max-width: 68ch;
   }
-
-  /* Eyebrow rule — the accent hairline that precedes a section label.
-     Uses margin-inline-end so it flips correctly in RTL. */
   .eyebrow-rule::before {
     content: "";
     display: inline-block;
@@ -299,45 +222,21 @@
     margin-inline-end: 0.75rem;
     background-color: var(--tafc-accent);
   }
-  /* On ink the deep marine disappears; the logo cyan is the correct value
-     there and clears 8.9:1. */
   .eyebrow-rule-ink::before {
     background-color: var(--tafc-accent-bright);
   }
-
   .text-balance {
     text-wrap: balance;
   }
   .text-pretty {
     text-wrap: pretty;
   }
-
-  /* Tabular numerals. Any figure that sits in a column — index numbers, stats,
-     calibers — needs these so digits don't jitter between rows. Also what lets
-     the data layer read as data now that the mono family is gone. */
   .tabular {
     font-variant-numeric: tabular-nums;
   }
-
-  /* ---- Photo grade --------------------------------------------------------
-     One consistent grade across every photo on the site: slightly cooled,
-     flattened highlights, deepened shadows. Keeps AI/stock sources from
-     different shoots reading as one photography set. Apply to any
-     next/image that shows photography (not UI chrome). */
   .photo-grade {
     filter: saturate(0.94) contrast(1.04) brightness(0.97);
   }
-
-  /* ---- Index row --------------------------------------------------------
-     THE ONE INTERACTION THIS REDESIGN ADDS. Numbered hairline rows — category
-     index, process steps, about values, footer nav — draw a rule in from the
-     reading edge on hover and on keyboard focus. `transform-origin` is logical
-     via the `rtl:` override, so in Arabic it grows from the right.
-
-     It is the reading direction made visible, and it is reused in four places
-     so it reads as a system rather than as a flourish. Under reduced motion the
-     `transition-duration` clamp above takes it to 120ms, which is a state
-     change rather than an animation.  */
   .index-rule {
     display: block;
     height: 1px;
@@ -354,17 +253,9 @@
   .group[data-active="true"] .index-rule {
     transform: scaleX(1);
   }
-  /* Ink variant — the deep marine is invisible on navy. */
   .index-rule-ink {
     background-color: var(--tafc-accent-bright);
   }
-
-  /* ---- Horizontal rail --------------------------------------------------
-     Native scroll-snap replaces the Swiper instance the selection rail used
-     to carry: no JS, no injected global CSS, keyboard-scrollable, and it
-     breaks out of `.container-tafc` so cards bleed off the right edge.
-     Pair with `scroll-ps-*` on the element so the snapped card clears the
-     gutter — that utility is logical, so it flips in RTL. */
   .rail {
     display: flex;
     overflow-x: auto;
@@ -377,7 +268,6 @@
   }
 }
 
-/* Shimmer sweep behind `ImageWithSkeleton`'s LQIP placeholder. */
 @keyframes shimmer {
   0% {
     background-position: 200% 0;
@@ -391,10 +281,6 @@
   animation: shimmer 1.5s ease-in-out infinite;
 }
 
-/* Marquee loop. Track carries four copies of one set; translating by 25%
-   (one set width) lands seamlessly. Direction is flipped for RTL via the
-   `animation-direction` override on the element; speed comes from the
-   inline `animation-duration`. Pauses on hover (see marquee.tsx). */
 @keyframes marquee {
   from {
     transform: translateX(0);
@@ -408,7 +294,6 @@
   animation: marquee 48s linear infinite;
 }
 
-/* Hide scrollbar for horizontal scroll areas */
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -417,25 +302,6 @@
   display: none;
 }
 
-/* ==========================================================================
-   Z-INDEX SCALE. Documented, not decorative. Layers use exactly these steps:
-     0    base ( stacking context roots, isolation )
-     10   in-section lifts ( thumbnails over their row, card links )
-     20   secondary chrome ( floating back buttons, sticky sub-rails )
-     30   sticky page rails ( breadcrumbs )
-     40   fixed action bars ( mobile CTA )
-     50   global chrome ( header, mobile menu overlay )
-     100  system ( skip link, toasts )
-   Adding a z-index outside this scale is a defect; if a new layer is
-   genuinely needed, add a step here first.
-   ========================================================================== */
-
-/* ==========================================================================
-   GRAIN. One fixed, pointer-events-none overlay across the whole viewport:
-   breaks the digital flatness of the flat salt/paper surfaces at ~2.5%
-   without costing a repaint per scroll frame (fixed layers composite once).
-   The SVG is an inline feTurbulence noise, base64-encoded, tiled at 160px.
-   ========================================================================== */
 .grain-overlay {
   position: fixed;
   inset: 0;
@@ -445,13 +311,6 @@
   background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIj48ZmlsdGVyIGlkPSJuIj8+PGZlVHVyYnVsZW5jZSB0eXBlPSJmcmFjdGFsTm9pc2UiIGJhc2VGcmVxdWVuY3k9IjAuOCIgbnVtT2N0YXZlcz0iNCIgc3RpdGNoVGlsZXM9InN0aXRjaCIvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiBmaWx0ZXI9InVybCgjbikgb3BhY2l0eT0iMC42Ii8+PC9zdmc+");
 }
 
-/* ==========================================================================
-   Reduced motion. Two tiers, per Apple's guidance: movement stops, feedback
-   doesn't. Animations collapse to short opacity/color changes; the marquee
-   holds still; parallax and reveals render final state. Motion components
-   additionally check useReducedMotion() so their transforms are skipped
-   rather than snapped.
-   ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -462,18 +321,12 @@
     scroll-behavior: auto !important;
   }
 
-  /* Movement stops outright. */
   .animate-marquee,
   .animate-shimmer {
     animation: none !important;
   }
 }
 
-/* ==========================================================================
-   Reduced transparency. Floating chrome (header, rails, dropdown) drops its
-   blur and goes solid. Blur is expensive and illegible for these users; the
-   surface stays recognizable because it keeps its place in the palette.
-   ========================================================================== */
 @media (prefers-reduced-transparency: reduce) {
   .glass-surface {
     background-color: var(--tafc-salt) !important;

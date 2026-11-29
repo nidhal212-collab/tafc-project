@@ -16,13 +16,13 @@
     "whatsappMessage": "Bonjour TAFC, je souhaite en savoir plus sur vos produits de la mer."
   },
   "hero": {
-    "badge": "TAFC - Mediterranean Seafood",
-    "titleLine1": "Des produits de la mer",
-    "titleHighlight": "d'exception",
-    "subtitle": "entre la Tunisie et l'Algérie",
-    "description": "The Tunisian Algerian Fish Company accompagne les restaurants, hôtels, traiteurs et commerces spécialisés avec une sélection rigoureuse de poissons et fruits de mer frais, tracés et prêts à être cuisinés.",
-    "ctaPrimary": "Découvrir nos produits",
-    "ctaSecondary": "En savoir plus sur nous"
+    "badge": "TAFC · Produits de la Mer d'Indonésie",
+    "titleLine1": "L'excellence de la pêche",
+    "titleHighlight": "indonésienne",
+    "subtitle": "Directement vers le Maghreb & le Golfe",
+    "description": "TAFC connecte les professionnels, grossistes et acteurs HORECA aux meilleures ressources marines sauvages d'Indonésie : Tropico, thon fumé, thon transformé et filets de thon surgelés, grâce à nos partenariats directs avec les pêcheurs et exportateurs certifiés.",
+    "ctaPrimary": "Explorer le catalogue",
+    "ctaSecondary": "Demander un devis"
   },
   "marquee": {
     "items": {
@@ -37,38 +37,38 @@
   },
   "about": {
     "badge": "Qui sommes-nous",
-    "titlePart1": "Une alliance stratégique entre la",
-    "tunisia": "Tunisie",
-    "and": "et l'",
-    "algeria": "Algérie",
-    "description1": "TAFC est un acteur majeur de la pêche, de la transformation et de l'export de produits de la mer en Méditerranée. Notre partenariat unique entre la Tunisie et l'Algérie nous permet d'assurer une offre complète et diversifiée.",
-    "description2": "Nous travaillons avec des flottes modernes et des centres de conditionnement certifiés pour garantir la sécurité alimentaire, la traçabilité et la durabilité de nos ressources marines.",
+    "titlePart1": "Un pont maritime direct entre",
+    "tunisia": "l'Indonésie",
+    "and": "et vos",
+    "algeria": "marchés",
+    "description1": "Nos avantages concurrentiels reposent sur nos partenariats directs avec les pêcheurs et exportateurs certifiés en Indonésie. Nous privilégions exclusivement la pêche sauvage pour garantir une qualité marine authentique, régulière et traçable.",
+    "description2": "Grâce à nos solutions dédiées aux professionnels, nous assurons un approvisionnement fiable et sur mesure vers les marchés du Maghreb et du Golfe.",
     "imageAlt": {
-      "fleet": "Flotte de pêche méditerranéenne TAFC",
-      "processing": "Centre de traitement TAFC",
-      "selection": "Sélection de poissons frais",
+      "fleet": "Flotte de pêche partenaire TAFC",
+      "processing": "Centre de traitement certifié TAFC",
+      "selection": "Sélection de produits marins d'Indonésie",
       "qualityControl": "Contrôle qualité dans une installation moderne de traitement de la mer"
     },
-    "modernFleets": "Nos flottes modernes",
+    "modernFleets": "Partenaires certifiés",
     "yearsExperience": "Années d'expérience",
     "highlights": {
-      "partnership": "Partenariat stratégique Tunisie-Algérie",
-      "modernFleets": "Flottes modernes et centres certifiés",
-      "traceability": "Traçabilité complète garantie",
-      "standards": "Normes internationales respectées"
+      "partnership": "Pêche sauvage directe",
+      "modernFleets": "Exportateurs certifiés",
+      "traceability": "Chaîne du froid",
+      "standards": "Solutions B2B"
     },
     "pillars": {
       "vision": {
-        "title": "Vision",
-        "description": "Devenir une référence internationale en produits de la mer méditerranéens de haute qualité."
+        "title": "Partenariats Directs",
+        "description": "Approvisionnement direct auprès de pêcheurs et exportateurs indonésiens certifiés, sans intermédiaires superflus."
       },
       "mission": {
-        "title": "Mission",
-        "description": "Fournir des produits sûrs, tracés, adaptés aux besoins des professionnels, tout en respectant l'environnement marin."
+        "title": "Qualité Pêche Sauvage",
+        "description": "Sélection rigoureuse de produits marins d'Indonésie (Tropico, thon fumé, transformé et filets surgelés) à fraîcheur maîtrisée."
       },
       "whyTafc": {
-        "title": "Pourquoi TAFC ?",
-        "description": "Qualité constante, volumes export, flexibilité et accompagnement B2B personnalisé."
+        "title": "Solutions sur Mesure",
+        "description": "Logistique export dédiée desservant les marchés du Maghreb et du Golfe."
       }
     }
   },
@@ -80,19 +80,19 @@
     "nextSlide": "Diapositive suivante"
   },
   "categories": {
-    "badge": "Nos gammes",
-    "title": "Des gammes structurées pour vos besoins",
-    "description": "Notre offre couvre l'ensemble des produits de la mer : crevettes, calamars, poulpes, mollusques, poissons méditerranéens, saumon, thon, caviar et œufs de poisson.",
+    "badge": "Sélection Indonésie",
+    "title": "Des gammes calibrées pour vos volumes",
+    "description": "Tropico, thon fumé, thon transformé, filets de thon surgelés et sélections marines issues de la pêche sauvage indonésienne.",
     "viewProducts": "Voir les produits",
-    "viewFullCatalog": "Voir le catalogue complet"
+    "viewFullCatalog": "Voir tout le catalogue"
   },
   "targetClients": {
-    "badge": "TUNISIAN · ALGERIAN SEAFOOD",
+    "badge": "MAGHREB & GOLFE · SEAFOOD EXPORT",
     "titlePart1": "Le",
     "titleHighlight": "meilleur de la pêche",
-    "titlePart2": "méditerranéenne, pour vos cartes.",
-    "description": "Des produits ultra-frais, sourcés avec exigence pour les restaurants, hôtels, chefs et professionnels entre la Tunisie et l'Algérie.",
-    "ctaPrimary": "Voir nos produits",
+    "titlePart2": "indonésienne, pour vos marchés.",
+    "description": "Des produits sauvages sourcés avec exigence pour les grossistes, hôtels, restaurants et distributeurs au Maghreb et dans le Golfe.",
+    "ctaPrimary": "Découvrir nos produits",
     "ctaSecondary": "Découvrir notre approche"
   },
   "catalog": {
@@ -105,17 +105,17 @@
   },
   "contact": {
     "badge": "Contact",
-    "title": "Parlons de vos besoins en produits de la mer",
-    "description": "Dites-nous quel type d'établissement vous êtes, vos volumes, vos fréquences de livraison… Notre équipe vous accompagne dans la définition de votre approvisionnement.",
-    "cta": "Prendre contact avec l'équipe",
-    "location": "Basé en Tunisie & Algérie",
+    "title": "Sécurisez votre approvisionnement en produits marins",
+    "description": "Partagez vos volumes, calibres et fréquences de commande. Notre équipe commerciale vous accompagne avec une offre directe et compétitive.",
+    "cta": "Contacter l'équipe commerciale",
+    "location": "Tunisie · Algérie · Indonésie",
     "channels": {
       "email": "E-mail",
       "phone": "Téléphone",
       "based": "Implantations"
     },
-    "exportLabel": "Export",
-    "exportMarkets": "Europe, Afrique & Golfe"
+    "exportLabel": "Marchés desservis",
+    "exportMarkets": "Tunisie · Algérie · Libye · Arabie Saoudite · Dubaï (EAU)"
   },
   "footer": {
     "tagline": "Fournisseur B2B de produits de la mer premium. Qualité, traçabilité et fraîcheur garanties pour les professionnels exigeants.",
@@ -125,7 +125,7 @@
     "contact": "Contact",
     "location": {
       "line1": "Tunisie & Algérie",
-      "line2": "Méditerranée"
+      "line2": "Export Indonésie"
     },
     "hours": "Lun - Sam: 8h - 18h",
     "copyright": "© {year} TAFC - Tunisian Algerian Fish Company. Tous droits réservés.",
@@ -175,60 +175,60 @@
     "backHome": "Retour à l'accueil"
   },
   "process": {
-    "title": "De la mer à la table",
-    "description": "Une chaîne courte et maîtrisée, du débarquement au livraison HORECA. Chaque étape est tenue par nos propres équipes.",
+    "title": "De la pêche indonésienne à vos entrepôts",
+    "description": "Une chaîne d'approvisionnement courte, transparente et maîtrisée de bout en bout. En collaborant directement avec nos pêcheurs et exportateurs certifiés en Indonésie, nous garantissons aux professionnels du Maghreb et du Golfe une qualité constante et une logistique sans faille.",
     "steps": {
       "landing": {
-        "title": "Débarquement",
-        "description": "Pêche méditerranéenne sélective au lever du jour, débarquée directement dans nos ports partenaires.",
-        "imageAlt": "Flotte de pêche méditerranéenne au port"
+        "title": "Pêche sauvage",
+        "description": "Nos produits proviennent exclusivement de la pêche sauvage en eaux indonésiennes, loin de tout élevage intensif. Grâce à nos partenariats directs avec des pêcheurs locaux certifiés, chaque capture est sélectionnée dès le débarquement pour garantir une fraîcheur marine authentique et une régularité optimale sur vos volumes commerciaux.",
+        "imageAlt": "Flotte de pêche partenaire au port"
       },
       "selection": {
-        "title": "Sélection",
-        "description": "Tri manuel au calibre, contrôle qualité à la pièce, seules les pièces premium entrent au froid.",
-        "imageAlt": "Ouvelière contrôlant la qualité des produits de la mer"
+        "title": "Contrôle & Calibrage",
+        "description": "Chaque lot — qu'il s'agisse de Tropico, de thon fumé, de thon transformé ou de filets de thon surgelés — passe par un tri manuel rigoureux et un contrôle sanitaire strict. Nos équipes vérifient les calibres, la texture et la conformité aux normes internationales d'exportation avant tout conditionnement.",
+        "imageAlt": "Contrôle qualité des produits de la mer"
       },
       "coldChain": {
-        "title": "Chaîne du froid",
-        "description": "Enceinte continue dès la criée : surgélation industrielle et stockage à température contrôlée.",
+        "title": "Surgélation IQF",
+        "description": "Dès la validation qualité, les produits entrent dans une chaîne du froid ininterrompue grâce à la surgélation rapide (IQF) et au stockage à température contrôlée. Ce procédé préserve intactes les qualités nutritionnelles, la fermeté de la chair et la saveur naturelle du poisson jusqu'à sa réception.",
         "imageAlt": "Installation de surgélation industrielle"
       },
       "delivery": {
-        "title": "Livraison",
-        "description": "Export logistique réfrigéré vers les restaurants, hôtels et poissonneries partenaires.",
-        "imageAlt": "Camion frigorifique d'export"
+        "title": "Export & Logistique",
+        "description": "Nous orchestrons une logistique frigorifique dédiée au départ de l'Indonésie vers vos plateformes au Maghreb et dans le Golfe. Gestion documentaire complète, respect strict des délais et suivi en temps réel assurent un approvisionnement fiable et continu pour vos opérations commerciales.",
+        "imageAlt": "Logistique frigorifique d'export"
       }
     }
   },
   "seo": {
-    "title": "TAFC - The Tunisian Algerian Fish Company | Produits de la Mer Premium B2B",
+    "title": "TAFC - The Tunisian Algerian Fish Company | Produits de la Mer d'Indonésie",
     "titleTemplate": "%s | TAFC - Produits de la Mer",
-    "description": "Fournisseur B2B premium de produits de la mer : Crevettes royales, poulpe, calamars, poissons méditerranéens frais et congelés. Exportateur certifié pour professionnels HORECA depuis la Tunisie et l'Algérie.",
-    "ogTitle": "TAFC - Excellence des Produits de la Mer Premium",
-    "ogDescription": "Votre partenaire de confiance pour l'import-export de produits de la mer premium depuis la Tunisie et l'Algérie. Qualité certifiée pour les professionnels.",
-    "twitterDescription": "Exportation de produits de la mer frais et congelés pour le marché international. Qualité premium garantie."
+    "description": "Fournisseur B2B de produits de la mer sauvages d'Indonésie : Tropico, thon fumé, thon transformé et filets de thon surgelés. Exportateur vers le Maghreb et le Golfe.",
+    "ogTitle": "TAFC - Excellence des Produits de la Mer d'Indonésie",
+    "ogDescription": "Partenariats directs avec les pêcheurs et exportateurs certifiés d'Indonésie. Solutions d'approvisionnement pour le Maghreb et le Golfe.",
+    "twitterDescription": "Exportation de produits de la mer sauvages d'Indonésie vers le Maghreb et le Golfe."
   },
   "aboutPage": {
     "hero": {
       "titlePart1": "La Qualité",
       "titlePart2": "Sans Frontières",
-      "slogan": "Les poissons de la Méditerranée, une saveur sans frontières.",
-      "imageAlt": "Bateau de pêche au lever du soleil sur la Méditerranée"
+      "slogan": "Les produits de la mer d'Indonésie, une excellence sans frontières.",
+      "imageAlt": "Bateau de pêche au lever du soleil"
     },
     "presentation": {
       "badge": "Notre Identité",
       "title": "Présentation",
-      "text": "La Société Tunisienne Algérienne des Poissons est spécialisée dans la pêche, la transformation et la commercialisation des produits de la mer, issus de la Méditerranée.",
+      "text": "TAFC est spécialisée dans l'approvisionnement direct, la transformation et la commercialisation pour les professionnels de produits de la mer issus de la pêche sauvage indonésienne.",
       "fishing": "PÊCHE",
       "export": "EXPORT"
     },
     "mission": {
       "title": "Mission",
-      "text": "Fournir des produits de la mer frais et surgelés, de manière durable, en valorisant les ressources marines communes entre la Tunisie et l’Algérie."
+      "text": "Fournir des produits de la mer sauvages d'Indonésie de haute qualité grâce à nos partenariats directs avec les pêcheurs et exportateurs certifiés."
     },
     "advantage": {
       "title": "Avantage concurrentiel",
-      "text": "Une entreprise intégrée disposant d’une chaîne de production courte et maîtrisée, garantissant fraîcheur, traçabilité et contrôle qualité depuis la source."
+      "text": "Nos avantages concurrentiels reposent sur nos partenariats directs avec les pêcheurs et exportateurs certifiés ainsi que sur nos solutions dédiées au secteur B2B."
     },
     "values": {
       "title": "Nos Principes Fondamentaux",
@@ -237,17 +237,17 @@
         "excellence": {
           "title": "Excellence",
           "subtitle": "QUALITÉ ABSOLUE",
-          "desc": "Du bateau à l'assiette, nous garantissons une traçabilité totale et une fraîcheur inégalée."
+          "desc": "Du bateau à vos entrepôts, nous garantissons une traçabilité totale et une fraîcheur inégalée."
         },
         "cooperation": {
           "title": "Coopération",
           "subtitle": "CONFIANCE MUTUELLE",
-          "desc": "Bâtir des ponts solides entre les nations et les hommes pour une croissance partagée."
+          "desc": "Bâtir des ponts solides entre les pêcheurs certifiés et nos partenaires commerciaux."
         },
         "responsibility": {
           "title": "Responsabilité",
           "subtitle": "ENGAGEMENT NATURE",
-          "desc": "Préserver la richesse de la Méditerranée pour les générations futures est notre devoir."
+          "desc": "Privilégier une pêche sauvage responsable pour préserver les ressources marines."
         }
       }
     },
@@ -258,8 +258,8 @@
       "titleHighlight": "Référence",
       "titlePart2": "Absolue.",
       "card": {
-        "title": "Un Pont Entre Deux Rives",
-        "description": "Nous unissons le savoir-faire tunisien et la richesse algérienne pour offrir le meilleur de la Méditerranée au marché mondial.",
+        "title": "Un Pont Maritime Stratégique",
+        "description": "Nous connectons les meilleurs exportateurs indonésiens aux marchés du Maghreb et du Golfe.",
         "ctaContact": "Contactez-nous",
         "ctaCatalog": "Explorer le Catalogue"
       }
@@ -267,9 +267,13 @@
   },
   "contactPage": {
     "hero": {
-      "badge": "SUPPORT PREMIUM B2B",
+      "badge": "SUPPORT PREMIUM",
       "title": "Contact Direct",
       "subtitle": "Une réponse immédiate pour vos besoins urgents."
+    },
+    "team": {
+      "hakim": "Hakim Ben Afif",
+      "zied": "Zied Nasfi"
     },
     "cards": {
       "whatsapp": {
@@ -288,7 +292,7 @@
       "location": {
         "title": "Siège Social",
         "subtitle": "Tunisie",
-        "desc": "Plateforme d'exportation Méditerranée Centrale"
+        "desc": "Plateforme d'exportation Maghreb & Golfe"
       },
       "socials": {
         "instagram": "Instagram",
@@ -319,19 +323,19 @@
     "categories": {
       "crevettes-crustaces": {
         "name": "Crevettes & Crustacés",
-        "description": "Crevettes blanches, rouges, gambas et crustacés de qualité premium méditerranéenne."
+        "description": "Crevettes blanches, rouges, gambas et crustacés de qualité premium."
       },
       "calamars-poulpes": {
         "name": "Calamars & Poulpes",
-        "description": "Calamars tubes, tentacules et poulpes entiers pêchés en Méditerranée."
+        "description": "Calamars tubes, tentacules et poulpes entiers."
       },
       "mollusques": {
         "name": "Mollusques",
-        "description": "Moules, huîtres, palourdes et coquillages frais ou surgelés de nos côtes."
+        "description": "Moules, huîtres, palourdes et coquillages frais ou surgelés."
       },
       "poissons-mediterranee": {
         "name": "Poissons Méditerranée",
-        "description": "Bar, dorade, merlan, sardines et poissons nobles de la Méditerranée."
+        "description": "Bar, dorade, merlan, sardines et poissons nobles."
       },
       "saumon-thon": {
         "name": "Saumon & Thon",

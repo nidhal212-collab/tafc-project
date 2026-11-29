@@ -24,19 +24,6 @@ export default async function HomePage({ params }: Props) {
     return (
         <>
             <Header />
-            {/*
-              Section order is unchanged. What changed is the surface rhythm:
-              salt · salt · salt · paper · salt · paper · INK · video · salt · INK.
-              Ink went from four bands to two, so a dark band is an event rather
-              than the default — the credibility break (AboutPreview) and the
-              close (ContactPreview, running into the ink footer). The video band
-              between them is its own surface: the footage IS the ground there.
-
-              The three product showcases still progress browse (Categories, a
-              text index) → featured (BestSellers, a photographic rail) → full
-              grid (CatalogPreview, spec cards), so no two share a treatment,
-              with ProcessBand explaining the chain between them.
-            */}
             <main id="main-content">
                 <Hero />
                 <Marquee />

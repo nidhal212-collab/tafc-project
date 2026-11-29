@@ -1,10 +1,14 @@
 "use client"
 
+import Image from "next/image"
 import {
-    ArrowRight,
+    ArrowUpRight,
     CircleNotch,
-    InstagramLogo,
+    EnvelopeSimple,
     FacebookLogo,
+    InstagramLogo,
+    Phone,
+    WhatsappLogo,
 } from "@phosphor-icons/react"
 import { useTranslations } from "next-intl"
 import { useState, FormEvent } from "react"
@@ -20,50 +24,37 @@ import { Reveal } from "@/components/ui/reveal"
 import { Eyebrow } from "@/components/ui/section-intro"
 import { cn } from "@/lib/utils"
 
-/** One field recipe: eyebrow label, 3rem control, square, accent focus ring.
- *  Labels sit at /65 — 5.05:1 on salt, AA-safe; /50 measured 3.7:1.
- *  Invalid fields take `--tafc-invalid`, which exists only for this. It is not an
- *  accent and appears nowhere else on the site. */
 const FIELD =
     "h-12 rounded-sm border-tafc-ink/15 bg-tafc-salt text-tafc-ink placeholder:text-tafc-ink/60 focus-visible:border-tafc-accent focus-visible:ring-3 focus-visible:ring-tafc-accent/20 aria-[invalid=true]:border-tafc-invalid/70 aria-[invalid=true]:focus-visible:ring-tafc-invalid/20"
 const LABEL = "text-eyebrow text-tafc-ink/65 uppercase"
 const ERROR_TEXT = "mt-2 text-start text-meta text-tafc-invalid"
 
-/** Field order for submit-time focus: first invalid receives focus. */
 const FIELD_ORDER = ["name", "email", "message"] as const
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-/**
- * The three direct channels.
- *
- * WhatsApp green does **not** appear here. `#25D366` measures 1.99:1 on a light
- * ground, so as a text or glyph colour it fails AA and the 3:1 non-text
- * threshold both. The green survives where it is a fill with ink on top — the
- * product-detail CTAs and the footer square — and the label already reads
- * "WhatsApp" without it.
- */
-const CHANNELS = [
-    { key: "whatsapp", href: "https://wa.me/21698621128", external: true, value: null },
-    { key: "phone", href: "tel:+21698621128", external: false, value: "+216 98 621 128" },
-    { key: "email", href: "mailto:sales@tafc.tn", external: false, value: "sales@tafc.tn" },
-] as const
+const FlagID = () => (
+    <svg viewBox="0 0 3 2" className="h-3.5 w-5 shrink-0 rounded-[2px] border border-black/10" aria-label="Indonésie">
+        <rect width="3" height="1" fill="#CE1126" />
+        <rect y="1" width="3" height="1" fill="#FFFFFF" />
+    </svg>
+)
 
-/**
- * Contact page.
- *
- * The form's wiring is untouched on purpose: field `id`s, the `formData` keys,
- * blur-then-live validation and focus-first-invalid all stay exactly as they
- * were, because `app/api/contact/route.ts` and its zod schema key off them.
- *
- * What changed is everything around it. The three channels were floating cards
- * with a coloured icon tile each and a 56px drop shadow on hover — three
- * different accent fills on one row. They are now three ruled columns of the
- * site's specification grid, which is the same device as the product cards and
- * the footer contact list. The navy location panel keeps its surface but loses
- * the circular globe medallion and the centring. Fields go square on salt inside
- * a paper panel, and the submit button is the one solid ink rectangle on the
- * page.
- */
+const FlagFR = () => (
+    <svg viewBox="0 0 3 2" className="h-3.5 w-5 shrink-0 rounded-[2px] border border-black/10" aria-label="France">
+        <rect width="1" height="2" fill="#002395" />
+        <rect x="1" width="1" height="2" fill="#FFFFFF" />
+        <rect x="2" width="1" height="2" fill="#ED2939" />
+    </svg>
+)
+
+const FlagSA = () => (
+    <svg viewBox="0 0 3 2" className="h-3.5 w-5 shrink-0 rounded-[2px] border border-black/10" aria-label="Arabie Saoudite">
+        <rect width="3" height="2" fill="#006C35" />
+        <rect x="0.6" y="0.65" width="1.8" height="0.22" rx="0.08" fill="#FFFFFF" />
+        <rect x="0.8" y="1.15" width="1.4" height="0.14" rx="0.07" fill="#FFFFFF" />
+    </svg>
+)
+
 export default function ContactPage() {
     const t = useTranslations('contactPage')
 
@@ -75,10 +66,8 @@ export default function ContactPage() {
         message: ""
     })
     const [isLoading, setIsLoading] = useState(false)
-    /** Touched fields: validation fires on blur, then stays live. */
     const [touched, setTouched] = useState<Record<string, boolean>>({})
 
-    /** Error for one field, or null. Mirrors the server's zod rules. */
     const errorFor = (field: keyof typeof formData): string | null => {
         if (!touched[field]) return null
         if (field === "name" && !formData.name.trim()) return t('form.errors.nameRequired')
@@ -103,8 +92,6 @@ export default function ContactPage() {
     const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
         e.preventDefault()
 
-        // Validate everything, mark all, and focus the first invalid field —
-        // the user lands exactly where the fix is needed.
         setTouched({ name: true, email: true, message: true })
         if (!formIsValid()) {
             const firstInvalid = FIELD_ORDER.find(f => errorFor(f) !== null || (
@@ -151,7 +138,6 @@ export default function ContactPage() {
         }
     }
 
-    // Keys off `e.target.id`, so every control's `id` must match a formData key.
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
         setFormData(prev => ({
             ...prev,
@@ -159,7 +145,6 @@ export default function ContactPage() {
         }))
     }
 
-    /** Field block: label above, control, error below (when touched). */
     const fieldError = (id: string) => {
         const err = errorFor(id as keyof typeof formData)
         if (!err) return null
@@ -172,8 +157,6 @@ export default function ContactPage() {
             <main id="main-content" className="min-h-screen bg-tafc-salt">
 
                 {/* ---- Hero band --------------------------------------------- */}
-                {/* Was a navy block. A page that is mostly a white form does not
-                    need a dark lid on it; a hairline is enough of a seam. */}
                 <section className="border-b border-tafc-ink/12 bg-tafc-salt pt-28 pb-14 md:pt-32 md:pb-18">
                     <div className="container-tafc">
                         <Reveal y={20} className="max-w-3xl">
@@ -189,42 +172,189 @@ export default function ContactPage() {
 
                 <div className="container-tafc section-y-tight">
 
-                    {/* ---- Direct channels ----------------------------------- */}
-                    <Reveal y={16}>
-                        <div className="grid border-y border-tafc-ink/12 md:grid-cols-3">
-                            {CHANNELS.map((channel, i) => (
-                                <a
-                                    key={channel.key}
-                                    href={channel.href}
-                                    target={channel.external ? "_blank" : undefined}
-                                    rel={channel.external ? "noopener noreferrer" : undefined}
-                                    className={cn(
-                                        "group flex flex-col border-b border-tafc-ink/12 py-8 last:border-b-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tafc-accent md:border-b-0",
-                                        i > 0 && "md:border-s md:border-tafc-ink/12 md:ps-10",
-                                    )}
-                                >
-                                    <h2 className="text-data text-tafc-ink/60 uppercase">
-                                        {t(`cards.${channel.key}.title`)}
-                                    </h2>
-                                    <p className="mt-2 text-meta text-tafc-ink/65">
-                                        {t(`cards.${channel.key}.subtitle`)}
-                                    </p>
+                    {/* ---- Map banner ---------------------------------------- */}
+                    <Reveal y={16} className="mb-10">
+                        <div className="overflow-hidden rounded-sm border border-tafc-ink/12 bg-tafc-paper">
+                            <Image
+                                src="/Carte.webp"
+                                alt={t('cards.location.title')}
+                                width={2008}
+                                height={783}
+                                sizes="(max-width: 1280px) 100vw, 1280px"
+                                className="h-auto w-full object-cover"
+                                priority
+                            />
+                        </div>
+                    </Reveal>
 
-                                    {channel.value ? (
-                                        <span className="mt-6 font-display text-h3 text-tafc-ink transition-colors duration-300 group-hover:text-tafc-accent">
-                                            {channel.value}
+                    {/* ---- Direct channels ----------------------------------- */}
+                    <Reveal y={16} delay={0.08}>
+                        <div className="grid gap-6 md:grid-cols-3">
+
+                            {/* 1. WHATSAPP */}
+                            <div className="flex flex-col rounded-sm border border-tafc-ink/12 bg-tafc-paper p-7 transition-colors duration-300 hover:border-tafc-ink/25 md:p-8">
+                                <div className="flex items-start justify-between gap-4 border-b border-tafc-ink/10 pb-5">
+                                    <div>
+                                        <h2 className="text-data font-medium tracking-wider text-tafc-ink uppercase">
+                                            {t('cards.whatsapp.title')}
+                                        </h2>
+                                        <p className="mt-1.5 text-meta text-tafc-ink/60">
+                                            {t('cards.whatsapp.subtitle')}
+                                        </p>
+                                    </div>
+                                    <span className="flex size-10 shrink-0 items-center justify-center rounded-sm border border-tafc-ink/10 bg-tafc-salt text-tafc-ink/80">
+                                        <WhatsappLogo weight="regular" className="size-5" aria-hidden="true" />
+                                    </span>
+                                </div>
+
+                                <div className="mt-6 flex flex-1 flex-col gap-3">
+                                    <a
+                                        href="https://wa.me/628212403522"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`WhatsApp ${t('team.hakim')}`}
+                                        className="group flex items-center justify-between gap-4 rounded-sm border border-tafc-ink/10 bg-tafc-salt/60 px-4 py-3.5 transition-all duration-300 hover:border-tafc-ink/30 hover:bg-tafc-salt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tafc-accent"
+                                    >
+                                        <span className="text-meta font-medium tracking-wide text-tafc-ink uppercase">
+                                            {t('team.hakim')}
                                         </span>
-                                    ) : (
-                                        <span className="mt-6 inline-flex items-center gap-1.5 text-meta font-medium text-tafc-ink transition-colors duration-300 group-hover:text-tafc-accent">
-                                            {t('cards.whatsapp.cta')}
-                                            <ArrowRight
-                                                aria-hidden="true"
-                                                className="size-3.5 transition-transform duration-300 group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1"
-                                            />
+                                        <span className="inline-flex size-8 items-center justify-center rounded-full border border-tafc-ink/12 bg-tafc-paper text-tafc-ink/70 transition-colors duration-300 group-hover:border-tafc-ink group-hover:bg-tafc-ink group-hover:text-white">
+                                            <ArrowUpRight className="size-4" aria-hidden="true" />
                                         </span>
-                                    )}
-                                </a>
-                            ))}
+                                    </a>
+
+                                    <a
+                                        href="https://wa.me/6285221809835"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`WhatsApp ${t('team.zied')}`}
+                                        className="group flex items-center justify-between gap-4 rounded-sm border border-tafc-ink/10 bg-tafc-salt/60 px-4 py-3.5 transition-all duration-300 hover:border-tafc-ink/30 hover:bg-tafc-salt focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tafc-accent"
+                                    >
+                                        <span className="text-meta font-medium tracking-wide text-tafc-ink uppercase">
+                                            {t('team.zied')}
+                                        </span>
+                                        <span className="inline-flex size-8 items-center justify-center rounded-full border border-tafc-ink/12 bg-tafc-paper text-tafc-ink/70 transition-colors duration-300 group-hover:border-tafc-ink group-hover:bg-tafc-ink group-hover:text-white">
+                                            <ArrowUpRight className="size-4" aria-hidden="true" />
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            {/* 2. APPEL DIRECT */}
+                            <div className="flex flex-col rounded-sm border border-tafc-ink/12 bg-tafc-paper p-7 transition-colors duration-300 hover:border-tafc-ink/25 md:p-8">
+                                <div className="flex items-start justify-between gap-4 border-b border-tafc-ink/10 pb-5">
+                                    <div>
+                                        <h2 className="text-data font-medium tracking-wider text-tafc-ink uppercase">
+                                            {t('cards.phone.title')}
+                                        </h2>
+                                        <p className="mt-1.5 text-meta text-tafc-ink/60">
+                                            {t('cards.phone.subtitle')}
+                                        </p>
+                                    </div>
+                                    <span className="flex size-10 shrink-0 items-center justify-center rounded-sm border border-tafc-ink/10 bg-tafc-salt text-tafc-ink/80">
+                                        <Phone weight="regular" className="size-5" aria-hidden="true" />
+                                    </span>
+                                </div>
+
+                                <ul className="mt-6 space-y-2.5 text-meta text-tafc-ink">
+                                    <li>
+                                        <a
+                                            href="tel:+628212403522"
+                                            className="group flex items-center justify-between rounded-sm px-2.5 py-2 -mx-2.5 transition-colors duration-200 hover:bg-tafc-salt hover:text-tafc-accent"
+                                        >
+                                            <span className="inline-flex items-center gap-3 tabular-nums">
+                                                <FlagID />
+                                                <span dir="ltr">+62 821-2403-522</span>
+                                            </span>
+                                            <ArrowUpRight className="size-3.5 text-tafc-ink/35 transition-colors duration-200 group-hover:text-tafc-accent" aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a
+                                            href="tel:+6285221809835"
+                                            className="group flex items-center justify-between rounded-sm px-2.5 py-2 -mx-2.5 transition-colors duration-200 hover:bg-tafc-salt hover:text-tafc-accent"
+                                        >
+                                            <span className="inline-flex items-center gap-3 tabular-nums">
+                                                <FlagID />
+                                                <span dir="ltr">+62 852-2180-9835</span>
+                                            </span>
+                                            <ArrowUpRight className="size-3.5 text-tafc-ink/35 transition-colors duration-200 group-hover:text-tafc-accent" aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a
+                                            href="tel:+33760446185"
+                                            className="group flex items-center justify-between rounded-sm px-2.5 py-2 -mx-2.5 transition-colors duration-200 hover:bg-tafc-salt hover:text-tafc-accent"
+                                        >
+                                            <span className="inline-flex items-center gap-3 tabular-nums">
+                                                <FlagFR />
+                                                <span dir="ltr">+33 7 60 44 61 85</span>
+                                            </span>
+                                            <ArrowUpRight className="size-3.5 text-tafc-ink/35 transition-colors duration-200 group-hover:text-tafc-accent" aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a
+                                            href="tel:+966535627417"
+                                            className="group flex items-center justify-between rounded-sm px-2.5 py-2 -mx-2.5 transition-colors duration-200 hover:bg-tafc-salt hover:text-tafc-accent"
+                                        >
+                                            <span className="inline-flex items-center gap-3 tabular-nums">
+                                                <FlagSA />
+                                                <span dir="ltr">+966 535-627-417</span>
+                                            </span>
+                                            <ArrowUpRight className="size-3.5 text-tafc-ink/35 transition-colors duration-200 group-hover:text-tafc-accent" aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            {/* 3. EMAIL */}
+                            <div className="flex flex-col rounded-sm border border-tafc-ink/12 bg-tafc-paper p-7 transition-colors duration-300 hover:border-tafc-ink/25 md:p-8">
+                                <div className="flex items-start justify-between gap-4 border-b border-tafc-ink/10 pb-5">
+                                    <div>
+                                        <h2 className="text-data font-medium tracking-wider text-tafc-ink uppercase">
+                                            {t('cards.email.title')}
+                                        </h2>
+                                        <p className="mt-1.5 text-meta text-tafc-ink/60">
+                                            {t('cards.email.subtitle')}
+                                        </p>
+                                    </div>
+                                    <span className="flex size-10 shrink-0 items-center justify-center rounded-sm border border-tafc-ink/10 bg-tafc-salt text-tafc-ink/80">
+                                        <EnvelopeSimple weight="regular" className="size-5" aria-hidden="true" />
+                                    </span>
+                                </div>
+
+                                <ul className="mt-6 space-y-2.5 text-meta text-tafc-ink">
+                                    <li>
+                                        <a
+                                            href="mailto:imports@tafc.tn"
+                                            className="group flex items-center justify-between rounded-sm px-2.5 py-2 -mx-2.5 transition-colors duration-200 hover:bg-tafc-salt hover:text-tafc-accent"
+                                        >
+                                            <span dir="ltr">imports@tafc.tn</span>
+                                            <ArrowUpRight className="size-3.5 text-tafc-ink/35 transition-colors duration-200 group-hover:text-tafc-accent" aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a
+                                            href="mailto:exports@tafc.tn"
+                                            className="group flex items-center justify-between rounded-sm px-2.5 py-2 -mx-2.5 transition-colors duration-200 hover:bg-tafc-salt hover:text-tafc-accent"
+                                        >
+                                            <span dir="ltr">exports@tafc.tn</span>
+                                            <ArrowUpRight className="size-3.5 text-tafc-ink/35 transition-colors duration-200 group-hover:text-tafc-accent" aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a
+                                            href="mailto:sales@tafc.tn"
+                                            className="group flex items-center justify-between rounded-sm px-2.5 py-2 -mx-2.5 transition-colors duration-200 hover:bg-tafc-salt hover:text-tafc-accent"
+                                        >
+                                            <span dir="ltr">sales@tafc.tn</span>
+                                            <ArrowUpRight className="size-3.5 text-tafc-ink/35 transition-colors duration-200 group-hover:text-tafc-accent" aria-hidden="true" />
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
                         </div>
                     </Reveal>
 
@@ -234,8 +364,6 @@ export default function ContactPage() {
                         {/* Left: location + socials */}
                         <div className="space-y-4 lg:col-span-4">
                             <Reveal x={-24} y={0}>
-                                {/* The Google Static Maps background here had no API key, so it
-                                    resolved to an error tile. Replaced with a plain navy panel. */}
                                 <div className="bg-tafc-ink p-8 md:p-10">
                                     <Eyebrow tone="ink">{t('cards.location.subtitle')}</Eyebrow>
                                     <h2 className="mt-6 font-display text-h3 text-white">
