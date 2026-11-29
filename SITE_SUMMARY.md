@@ -10,7 +10,7 @@
 - **Tone of voice:** restrained, editorial, premium, spec-led. French-first copy translated into English and Arabic. Few adjectives, many product facts (origin, fresh/frozen, calibre, packaging). The code comments explicitly position it against “stock photo + navy scrim + coloured pill CTA” competitors (`components/sections/hero.tsx`).
 - **Languages:** French (default, unprefixed), English (`/en`), Arabic (`/ar`, RTL).
 - **Production domain:** `https://tafc.tn`, hardcoded in `app/[locale]/layout.tsx`, `app/sitemap.ts`, `app/[locale]/products/[slug]/page.tsx`, `public/robots.txt`. Live DNS/HTTPS status **(unverified)**.
-- **Contact identity in code:** `sales@tafc.tn`, `info@tafc.tn` (inconsistent), `+216 98 621 128`, `+216 98 62 19 38`, WhatsApp `+21698621128`, Instagram `@tafc.seafood`, Facebook profile `61585917932963`. Office location stated only as “Tunisia & Algeria” / “Tunisia”.
+- **Contact identity in code:** `sales@tafc.tn`, `info@tafc.tn` (inconsistent), `+216 98 621 128`, `+216 98 62 19 38`, WhatsApp `+21654125401`, Instagram `@tafc.seafood`, Facebook profile `61585917932963`. Office location stated only as “Tunisia & Algeria” / “Tunisia”.
 
 ## 2. TECH STACK
 
@@ -298,7 +298,7 @@ Writing critique: the copy is grammatical but reads as translated French — abs
 | `app/[locale]/products/page.tsx:96–100,125–134` | Sort is applied only to the filtered flat list; in the default grouped view the sort control does nothing (mobile sort is always visible). |
 | `components/sections/hero.tsx:99–113` | Key naming is inverted: `contact.cta` is the primary button, `hero.ctaPrimary` (“Discover our products”) is the secondary link. |
 | `components/sections/contact-preview.tsx:48` | Uses `info@tafc.tn`; footer, contact page and API use `sales@tafc.tn`. |
-| `components/layout/footer.tsx:14,205` | WhatsApp `+21698621128` is reused for `tel:`; displayed number is `+216 98 621 128`, contact page shows `+216 98 621 128`, contact-preview adds `+216 98 62 19 38`. Inconsistent formatting/ownership. |
+| `components/layout/footer.tsx:14,205` | WhatsApp `+21654125401` is reused for `tel:`; displayed number is `+216 98 621 128`, contact page shows `+216 98 621 128`, contact-preview adds `+216 98 62 19 38`. Inconsistent formatting/ownership. |
 | `components/layout/footer.tsx:23–28` | Footer lists only 4 of 6 product categories (caviar and roe omitted). |
 | `components/sections/catalog-preview.tsx:22` | Comment says `06 / 32`; actual catalogue is 35 products. The rendered number is dynamic, so only the comment is stale. |
 | `lib/categories.ts:8–28` | Comment describes old hardcoded counts and a `mollusques` range that no longer exists; `messages` still ships `productsData.categories.mollusques`. |

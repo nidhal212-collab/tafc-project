@@ -11,7 +11,7 @@ import {
 } from "@phosphor-icons/react"
 import { Reveal } from "@/components/ui/reveal"
 
-const whatsappNumber = "+21698621128"
+const whatsappNumber = "+21654125401"
 
 const NAV_LINKS = [
   { href: "/" as const, labelKey: "home" },
