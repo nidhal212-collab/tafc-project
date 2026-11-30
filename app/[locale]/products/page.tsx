@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, useMemo, useEffect, Suspense } from "react"
+import Image from "next/image"
 import { useSearchParams, useRouter } from "next/navigation"
 import { MagnifyingGlass, X, SlidersHorizontal } from "@phosphor-icons/react"
 import { useTranslations, useMessages } from "next-intl"
@@ -8,7 +9,7 @@ import { cn } from "@/lib/utils"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { ProductCard } from "@/components/ui/product-card"
-import { SectionIntro, Eyebrow } from "@/components/ui/section-intro"
+import { SectionIntro } from "@/components/ui/section-intro"
 import { Reveal } from "@/components/ui/reveal"
 import { Button } from "@/components/ui/button"
 import { ProductsSkeleton } from "@/components/ui/products-skeleton"
@@ -202,39 +203,36 @@ function ProductsContent() {
       <Header />
       <main id="main-content" className="min-h-screen bg-tafc-salt">
         {/* ---- Catalog hero band ---------------------------------------- */}
-        {/* Was a photograph under a horizontal navy scrim. A catalogue page is
-            about the photographs in the grid below; putting a seventh one behind
-            the title, dark enough to read type over, competed with them and cost
-            a full-viewport image fetch before the first product appeared. It is a
-            salt band now: type, a hairline, nothing else. */}
-        <section className="border-b border-tafc-ink/12 bg-tafc-salt pt-28 pb-14 md:pt-32 md:pb-18">
-          <div className="container-tafc">
+        <section className="relative isolate mt-20 overflow-hidden border-b border-tafc-ink/12 bg-tafc-ink py-16 text-white md:py-24">
+          <Image
+            src="/Fresh_seafood_displayed_on_ice_0159788b_2K.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="photo-grade -z-20 scale-105 object-cover object-center blur-[3px]"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 bg-tafc-ink/55"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 -z-10 bg-gradient-to-t from-tafc-ink/75 via-tafc-ink/30 to-tafc-ink/40"
+          />
+
+          <div className="container-tafc relative z-10">
             <Reveal className="max-w-3xl">
-              <Eyebrow>{t("heroCatalog")}</Eyebrow>
-              <h1 className="mt-6 font-display text-h1 text-balance text-tafc-ink">
+              <h1 className="font-display text-h1 text-balance text-white">
                 {t("heroTitle")} <span className="font-medium">{t("heroHighlight")}</span>{" "}
                 {t("heroSubtitle")}
               </h1>
-              <p className="mt-6 max-w-2xl text-deck text-pretty text-tafc-ink/65">
+              <p className="mt-6 max-w-2xl text-deck text-pretty text-white/85">
                 {t("heroDescription")}
               </p>
             </Reveal>
           </div>
         </section>
-
-        {/* Trust line — its own row under the hero band, not a micro-strip
-            inside it. The claim stands on its own rather than on invented
-            faces. */}
-        <div className="border-b border-tafc-ink/12 bg-tafc-paper">
-          <div className="container-tafc">
-            <p className="flex items-center gap-2 py-5 text-meta text-tafc-ink/70 uppercase tracking-[0.14em]">
-              {t("heroApprovedBy")}
-              <span className="font-display text-base font-medium tracking-normal text-tafc-ink">
-                {t("heroChefs")}
-              </span>
-            </p>
-          </div>
-        </div>
 
         {/* ---- Catalog ------------------------------------------------- */}
         <section className="section-y-tight">
@@ -249,7 +247,7 @@ function ProductsContent() {
               {showMobileFilters && (
                 <div className="fixed inset-0 z-50 overflow-y-auto bg-tafc-paper p-6 lg:hidden">
                   <div className="mb-8 flex items-center justify-between">
-                    <span className="eyebrow-rule inline-flex items-center text-eyebrow text-tafc-ink/65 uppercase">
+                    <span className="text-eyebrow text-tafc-ink/65 uppercase">
                       {t("filterCategories")}
                     </span>
                     <Button

@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/button"
 import { Reveal } from "@/components/ui/reveal"
 import { SectionShell } from "@/components/ui/section-shell"
 import { SectionIntro } from "@/components/ui/section-intro"
-import { DataLabel } from "@/components/ui/spec"
 
 const PILLAR_KEYS = ["vision", "mission", "whyTafc"] as const
 
@@ -90,15 +89,6 @@ export function AboutPreview() {
         <Reveal x={32} y={0} delay={0.1}>
           <p className="text-deck text-pretty text-white/85">{t("description1")}</p>
           <p className="mt-5 text-deck text-pretty text-white/65">{t("description2")}</p>
-
-          {/* The one hard figure on this band, set as a stat and printed, not
-              counted up. Cyan is the marker colour on ink surfaces. */}
-          <div className="mt-10 flex items-center gap-6 border-t border-white/10 pt-8">
-            <span className="font-display text-stat text-tafc-accent-bright tabular">15+</span>
-            <DataLabel tone="ink" className="max-w-[11rem]">
-              {t("yearsExperience")}
-            </DataLabel>
-          </div>
 
           {/* Four claims as ruled rows in the data voice. Previously four teal
               ticks in circles, which is app-UI vocabulary. */}

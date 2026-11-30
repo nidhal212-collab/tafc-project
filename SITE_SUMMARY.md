@@ -21,7 +21,7 @@
 | UI libraries | Vendored shadcn/ui, style `new-york` (`components.json`), Radix primitives: dialog, dropdown-menu, label, select, slot, toast. `class-variance-authority`, `clsx`, `tailwind-merge` (extended in `lib/utils.ts` for custom `text-*` steps). |
 | Animation | `motion` `^13.1.1` (`motion/react`), `embla-carousel-react` `^8.6.0`, plus CSS keyframes (`marquee`, `shimmer`). |
 | Icons | `@phosphor-icons/react` `^2.1.10`. `components.json` still declares `lucide` (drift). |
-| Fonts | `next/font/google`: Schibsted Grotesk (`latin`, `latin-ext`, variable `--font-schibsted`) and IBM Plex Sans Arabic (`arabic`, `latin`, weights 400/500/600, `--font-plex-arabic`), both `display: swap`. |
+| Fonts | `next/font/google`: Schibsted Grotesk (`latin`, `latin-ext`, variable `--font-schibsted`); Cairo (`arabic`, `latin`, weights 600/700/800, variable `--font-cairo`); Almarai (`arabic`, weights 300/400/700, variable `--font-almarai`); all `display: swap`. |
 | i18n | `next-intl` `^4.7.0`; middleware + `[locale]` segment; messages in `messages/{fr,en,ar}.json`. |
 | Forms / email | Native form + client validation in `app/[locale]/contact/page.tsx`; `POST /api/contact` route handler; Zod `3.25.76`; Resend `^6.9.1`. WhatsApp via `wa.me` links. |
 | Analytics | `@vercel/analytics` (`<Analytics />` in the locale layout). No cookie banner/consent code. |
@@ -97,7 +97,7 @@ Removed: coral `#d33922`, gold token, `#020c1b`. Documented AA ratios: ink/white
 | `text-display` | `clamp(2.75rem, 1.9rem + 3.8vw, 5.25rem)` | 1.02 | -0.035em | 400 |
 | `text-stat` | same as h2 | 1.1 | -0.025em | 400 |
 
-Fonts: `--font-sans` and `--font-display` = Schibsted Grotesk; `--font-arabic` = IBM Plex Sans Arabic, applied via `html[lang="ar"]` rules. Display is deliberately weight 400, not 700.
+Fonts: `--font-sans` and `--font-display` = Schibsted Grotesk; for Arabic, `--font-arabic-body` = Almarai (weights 300/400/700) and `--font-arabic-display` = Cairo (weights 600/700/800), applied via `html[lang="ar"]` rules. Display is deliberately weight 400, not 700.
 
 ### Layout, spacing, shape, motion
 

@@ -39,6 +39,7 @@
 @theme inline {
   --font-sans: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
+  --font-serif-display: var(--font-fraunces), Georgia, serif;
   --font-arabic-body: var(--font-almarai), var(--font-schibsted), system-ui, sans-serif;
   --font-arabic-display: var(--font-cairo), var(--font-schibsted), system-ui, sans-serif;
 

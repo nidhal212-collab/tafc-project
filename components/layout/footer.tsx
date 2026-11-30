@@ -17,6 +17,7 @@ const NAV_LINKS = [
   { href: "/" as const, labelKey: "home" },
   { href: "/products" as const, labelKey: "products" },
   { href: "/about" as const, labelKey: "about" },
+  { href: "/devenir-partenaire" as const, labelKey: "partner" },
   { href: "/contact" as const, labelKey: "contact" },
 ]
 
@@ -96,14 +97,26 @@ export function Footer() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="relative overflow-hidden bg-tafc-ink text-white">
-      {/* Hairline top accent — was a 4px tricolour gradient bar. */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-tafc-accent-bright/40 to-transparent"
-      />
+    <footer className="relative text-white">
+      {/* Scalloped wave top edge */}
+      <div aria-hidden="true" className="w-full overflow-hidden leading-none">
+        <svg className="block h-4 w-full" preserveAspectRatio="none">
+          <defs>
+            <pattern
+              id="footer-wave-pattern"
+              width="32"
+              height="16"
+              patternUnits="userSpaceOnUse"
+            >
+              <path d="M0 4 Q 16 14 32 4 L 32 16 L 0 16 Z" fill="#0a0f29" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="16" fill="url(#footer-wave-pattern)" />
+        </svg>
+      </div>
 
-      <div className="container-tafc relative z-10 pt-20 pb-10">
+      <div className="relative overflow-hidden bg-tafc-ink">
+        <div className="container-tafc relative z-10 pt-20 pb-14">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4 lg:gap-10">
           {/* ---- Brand -------------------------------------------------- */}
           <Reveal>
@@ -199,14 +212,6 @@ export function Footer() {
               </li>
               <li className="border-b border-white/10 py-3">
                 <a
-                  href={`tel:${whatsappNumber}`}
-                  className="text-meta text-white/65 transition-colors hover:text-white tabular"
-                >
-                  +216 98 621 128
-                </a>
-              </li>
-              <li className="border-b border-white/10 py-3">
-                <a
                   href="mailto:sales@tafc.tn"
                   className="text-meta text-white/65 transition-colors hover:text-white"
                 >
@@ -240,27 +245,6 @@ export function Footer() {
           </nav>
         </div>
       </div>
-
-      {/* ---- Ocean base band ------------------------------------------- */}
-      {/* Two gradient stops instead of five: the fade only has to carry the
-          footage out of the type area, and five stops was five chances for a
-          visible band on a wide screen. */}
-      <div className="relative h-24 w-full sm:h-28 md:h-32" aria-hidden="true">
-        <Image
-          src="/ocean-waves-pattern.jpg"
-          alt=""
-          fill
-          className="object-cover object-top"
-          sizes="100vw"
-          quality={70}
-        />
-        <div
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(to bottom, #0a0f29 0%, rgba(10, 15, 41, 0.2) 100%)",
-          }}
-        />
       </div>
     </footer>
   )

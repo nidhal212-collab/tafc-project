@@ -8,6 +8,7 @@
     "home": "Home",
     "products": "Products",
     "about": "About",
+    "partner": "Become a Partner",
     "contact": "Contact",
     "menu": "Menu",
     "navigation": "Navigation",
@@ -82,9 +83,17 @@
   "categories": {
     "badge": "Indonesian Selection",
     "title": "Product ranges built for scale and precision",
+    "titlePart1": "Product ranges built for",
+    "titleHighlight": "scale",
+    "titlePart2": "and precision",
     "description": "Tropico, smoked tuna, processed tuna, frozen tuna fillets, and wild-caught Indonesian seafood ready for distribution.",
     "viewProducts": "View products",
-    "viewFullCatalog": "View full catalog"
+    "viewFullCatalog": "View full catalog",
+    "showAllCategories": "View all categories",
+    "showFewerCategories": "Show fewer categories",
+    "showMoreRanges": "View {count} more ranges",
+    "showLessRanges": "Show fewer ranges",
+    "moreRangesHint": "Shrimp & Crustaceans · Squid & Octopus · Bottarga"
   },
   "targetClients": {
     "badge": "NORTH AFRICA & THE GULF · SEAFOOD EXPORT",
@@ -181,21 +190,25 @@
       "landing": {
         "title": "Wild Fishing",
         "description": "Our seafood is sourced exclusively from wild-catch fisheries in Indonesian waters. Through direct partnerships with certified local fishermen, every catch is selected right at landing to ensure authentic marine freshness, full traceability, and reliable volume consistency for commercial operations.",
+        "note": "At <brand>Tafc</brand>, quality begins directly at sea.",
         "imageAlt": "Partner fishing fleet at harbor"
       },
       "selection": {
         "title": "Grading & QC",
         "description": "Every batch—whether Tropico, smoked tuna, processed tuna, or frozen tuna fillets—undergoes strict manual grading and sanitary inspection. Our specialists verify calibers, flesh firmness, and full compliance with international export standards before packaging.",
+        "note": "<brand>Tafc</brand> precision at every stage of selection.",
         "imageAlt": "Worker inspecting seafood quality"
       },
       "coldChain": {
         "title": "IQF Cold Chain",
         "description": "Immediately after quality approval, products enter an unbroken cold chain using rapid IQF freezing and temperature-controlled storage. This locks in natural texture, nutritional value, and ocean-fresh taste all the way to your facilities.",
+        "note": "Unbroken cold-chain integrity managed by <brand>Tafc</brand>.",
         "imageAlt": "Industrial freezing facility"
       },
       "delivery": {
         "title": "Export & Logistics",
         "description": "We manage dedicated refrigerated export logistics from Indonesia directly to your hubs across North Africa and the Gulf. Complete export documentation, strict schedule adherence, and end-to-end tracking ensure a dependable, continuous supply for your business.",
+        "note": "Your direct maritime supply bridge with <brand>Tafc</brand>.",
         "imageAlt": "Refrigerated export logistics"
       }
     }
@@ -1004,11 +1017,11 @@
       }
     },
     "ui": {
-      "heroTitle": "Seafood - Discover",
+      "heroTitle": "Discover",
       "heroHighlight": "Shrimp, Lobsters,",
       "heroSubtitle": "Fish & much more.",
       "heroCatalog": "Catalog 2025-2026",
-      "heroDescription": "Our mission is to provide sustainable and highest quality seafood. That's why our entire selection comes from fishermen who, like us, are committed to responsible consumption and ocean protection.",
+      "heroDescription": "Our mission is to provide sustainable and highest quality seafood.",
       "heroApprovedBy": "Approved by",
       "heroChefs": "+50 Chefs",
       "filterCategories": "Categories",
@@ -1104,6 +1117,161 @@
     "nav": {
       "privacy": "Privacy",
       "terms": "Terms"
+    }
+  },
+  "partnerPage": {
+    "seo": {
+      "title": "Become a Tafc Partner & Franchisee",
+      "description": "Open an official retail store under the Tafc brand: we provide the brand identity, turnkey store concept, training, and continuous supply of premium seafood."
+    },
+    "hero": {
+      "eyebrow": "Tafc Franchise & Official Stores",
+      "titlePart1": "Become a",
+      "titleHighlight": "Tafc",
+      "titlePart2": "Partner",
+      "description": "Open your own retail store under the Tafc brand. We provide the brand identity, turnkey store concept, launch training, and continuous direct supply of premium seafood.",
+      "ctaPrimary": "Submit an application",
+      "ctaSecondary": "Explore catalog",
+      "imageAlt": "Tafc storefront - The Tunisian Algerian Fish Company",
+      "specs": {
+        "originLabel": "Concept",
+        "originValue": "Turnkey store · Tafc",
+        "marketsLabel": "Expansion",
+        "marketsValue": "Tunisia · North Africa · Gulf",
+        "responseLabel": "Review",
+        "responseValue": "Response within 24h"
+      }
+    },
+    "benefits": {
+      "eyebrow": "The Tafc franchise model",
+      "title": "The Tafc brand and full product range in your store",
+      "deck": "Become a local Tafc partner: operate your own storefront under our brand while our teams secure your product supply, visual identity, and operational standards.",
+      "items": {
+        "direct": {
+          "title": "Your store under the Tafc brand",
+          "desc": "Official use of the Tafc name, distinctive storefront signage, and architectural guidelines built to earn immediate local trust."
+        },
+        "quality": {
+          "title": "Guaranteed full product supply",
+          "desc": "Direct supply of the complete Tafc range: wild-caught Indonesian tuna, Tropico, Mediterranean fish, crustaceans, caviar, and bottarga."
+        },
+        "logistics": {
+          "title": "Store layout & cold-chain setup",
+          "desc": "Turnkey layout recommendations for refrigerated display counters, customer space, and cold storage to preserve peak freshness."
+        },
+        "support": {
+          "title": "Training & ongoing support",
+          "desc": "Location selection guidance, initial training on hygiene, handling, and retail operations, plus scheduled replenishment with a dedicated lead."
+        }
+      }
+    },
+    "profiles": {
+      "eyebrow": "Models & profiles",
+      "title": "Formats tailored to your premises and territory",
+      "deck": "Whether launching a new storefront or upgrading an existing fish shop, we adapt the Tafc retail concept to your local market.",
+      "corridorLabel": "Active network",
+      "corridorValue": "Tafc Stores · Tunisia · Algeria · Libya · Saudi Arabia · Dubai (UAE)",
+      "items": {
+        "distributors": {
+          "title": "Official Tafc Store Franchisee",
+          "tag": "RETAIL SPACE · FROM 50 SQM",
+          "desc": "You have a commercial space (or lease project) in a high-traffic area: open a branded Tafc seafood boutique with refrigerated displays and full range."
+        },
+        "horeca": {
+          "title": "Existing Store Rebrand to Tafc",
+          "tag": "EXISTING SEAFOOD SHOP",
+          "desc": "Modernize an active retail seafood shop by adopting the Tafc brand identity, store standards, and direct certified product supply."
+        },
+        "retail": {
+          "title": "Exclusive Agent & Multi-City Rollout",
+          "tag": "MASTER FRANCHISE · REGIONAL",
+          "desc": "Entrepreneurs and commercial groups looking to open multiple Tafc locations and manage distribution across a city or territory."
+        },
+        "producers": {
+          "title": "Regional Wholesale & B2B Hub",
+          "tag": "LOCAL HORECA SUPPLY",
+          "desc": "Operators with cold-storage capacity looking to represent the Tafc brand for local hotels, restaurants, and caterers."
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "Launch roadmap",
+      "title": "How to open your Tafc store in 4 steps",
+      "deck": "A clear, structured path from your initial application to opening day.",
+      "steps": {
+        "contact": {
+          "title": "Application & premises",
+          "desc": "Share your background, target city, and details about your commercial space (size, location) through the form."
+        },
+        "samples": {
+          "title": "Location & feasibility review",
+          "desc": "Our team evaluates foot traffic and catchment area, presents Tafc brand terms, and aligns the launch product mix."
+        },
+        "agreement": {
+          "title": "Store fit-out & training",
+          "desc": "Branding the storefront and interior in Tafc colors, operational training on products and cold chain, and preparing opening stock."
+        },
+        "supply": {
+          "title": "Opening & continuous supply",
+          "desc": "Grand opening of your official Tafc location with scheduled deliveries, network pricing, and ongoing commercial support."
+        }
+      }
+    },
+    "formSection": {
+      "eyebrow": "Application",
+      "title": "Open your Tafc store",
+      "deck": "Tell us about your project, city, and premises. Our network development lead will respond within 24 business hours.",
+      "directTitle": "Direct Franchise & Network line",
+      "directDesc": "For immediate discussions on opening terms, space requirements, or city exclusivity, reach our management team directly.",
+      "emailsLabel": "Dedicated emails",
+      "whatsappLabel": "Leadership WhatsApp",
+      "commitmentLabel": "Network commitment",
+      "commitmentValue": "Application review within 24 business hours",
+      "exploreCatalog": "Browse product catalog"
+    },
+    "form": {
+      "title": "Franchise & partner application",
+      "subtitle": "Fields marked * are required",
+      "name": "FULL NAME *",
+      "company": "COMPANY / PROJECT NAME *",
+      "email": "WORK EMAIL *",
+      "phone": "PHONE / WHATSAPP",
+      "country": "CITY & COUNTRY",
+      "countryPlaceholder": "e.g. Tunis, Sousse, Algiers, Dubai...",
+      "partnershipType": "PROJECT TYPE *",
+      "partnershipTypePlaceholder": "Select your project type",
+      "volume": "PREMISES STATUS",
+      "volumePlaceholder": "Select an option",
+      "message": "PREMISES & PROJECT OVERVIEW *",
+      "messagePlaceholder": "Describe your location, available floor area, retail or business background, and timeline for opening under the Tafc brand.",
+      "submit": "Submit application",
+      "sending": "Submitting...",
+      "successTitle": "Application received",
+      "success": "Your Tafc franchise / partnership application has been sent. Our team will contact you within 24 business hours.",
+      "newRequest": "Submit another application",
+      "error": "Submission failed. Please try again or email us directly.",
+      "types": {
+        "distributor": "New Tafc Store / Franchise",
+        "importer": "Rebrand Existing Store to Tafc",
+        "horeca": "Multi-City / Master Franchise",
+        "retail": "Commercial Agent & Regional B2B Hub",
+        "producer": "Authorized Distributor / Wholesaler",
+        "other": "Other Partnership Project"
+      },
+      "volumes": {
+        "under1t": "Space available (< 60 sqm)",
+        "1to5t": "Space available (60 – 120 sqm)",
+        "5to20t": "Large space / Showroom (> 120 sqm)",
+        "container": "Looking for commercial premises"
+      },
+      "errors": {
+        "nameRequired": "Your full name is required.",
+        "companyRequired": "Your company or project name is required.",
+        "emailRequired": "Your work email is required.",
+        "emailInvalid": "This email address does not appear valid.",
+        "partnershipTypeRequired": "Please select a project type.",
+        "messageRequired": "Please describe your project (minimum 10 characters)."
+      }
     }
   }
 }

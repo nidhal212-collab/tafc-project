@@ -21,7 +21,6 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { Reveal } from "@/components/ui/reveal"
-import { Eyebrow } from "@/components/ui/section-intro"
 import { cn } from "@/lib/utils"
 
 const FIELD =
@@ -365,8 +364,7 @@ export default function ContactPage() {
                         <div className="space-y-4 lg:col-span-4">
                             <Reveal x={-24} y={0}>
                                 <div className="bg-tafc-ink p-8 md:p-10">
-                                    <Eyebrow tone="ink">{t('cards.location.subtitle')}</Eyebrow>
-                                    <h2 className="mt-6 font-display text-h3 text-white">
+                                    <h2 className="font-display text-h3 text-white">
                                         {t('cards.location.title')}
                                     </h2>
                                     <p className="mt-4 text-meta leading-relaxed text-white/65">
@@ -414,8 +412,7 @@ export default function ContactPage() {
                         <Reveal x={24} y={0} delay={0.12} className="lg:col-span-8">
                             <div className="rounded-sm border border-tafc-ink/12 bg-tafc-paper p-7 lg:p-10">
                                 <div className="mb-8 border-b border-tafc-ink/12 pb-6">
-                                    <Eyebrow>{t('form.subtitle')}</Eyebrow>
-                                    <h2 className="mt-6 font-display text-h2 text-tafc-ink">{t('form.title')}</h2>
+                                    <h2 className="font-display text-h2 text-tafc-ink">{t('form.title')}</h2>
                                 </div>
 
                                 <form onSubmit={handleSubmit} noValidate className="space-y-6">

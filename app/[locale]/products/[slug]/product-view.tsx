@@ -18,7 +18,6 @@ import { Button } from "@/components/ui/button"
 import { ProductCard } from "@/components/ui/product-card"
 import { ImageWithSkeleton } from "@/components/ui/image-with-skeleton"
 import { Reveal } from "@/components/ui/reveal"
-import { Eyebrow } from "@/components/ui/section-intro"
 import type { Product, TranslatedProduct } from "@/lib/products-data"
 import { cn } from "@/lib/utils"
 import { Dialog, DialogContent, DialogTrigger, DialogTitle } from "@/components/ui/dialog"
@@ -141,11 +140,11 @@ export function ProductView({ product, relatedProducts }: ProductViewProps) {
                 </div>
             </nav>
 
-            <main id="main-content" className="container-tafc pt-24 pb-12 md:py-16">
+            <main id="main-content" className="container-tafc pt-24 pb-12 md:pt-24 md:pb-16">
                 {/* Mobile floating back button — the breadcrumb rail is desktop only. */}
                 <Link
                     href="/products"
-                    className="absolute top-24 start-4 z-20 rounded-sm border border-tafc-ink/15 bg-tafc-paper p-2.5 text-tafc-ink shadow-float transition-transform active:scale-95 md:hidden"
+                    className="absolute top-24 start-4 z-20 rounded-[5%] border border-tafc-ink/15 bg-tafc-paper p-2.5 text-tafc-ink shadow-float transition-transform active:scale-95 md:hidden"
                 >
                     <ArrowLeft aria-hidden="true" className="size-5 rtl:rotate-180" />
                     <span className="sr-only">{t("backToProducts")}</span>
@@ -242,8 +241,7 @@ export function ProductView({ product, relatedProducts }: ProductViewProps) {
                         className="flex flex-col gap-8"
                     >
                         <motion.div variants={itemVariants}>
-                            <Eyebrow>{product.category}</Eyebrow>
-                            <h1 className="mt-6 font-display text-h1 text-balance text-tafc-ink">
+                            <h1 className="font-display text-h1 text-balance text-tafc-ink">
                                 {product.name}
                             </h1>
                             {product.latinName && (
@@ -286,7 +284,7 @@ export function ProductView({ product, relatedProducts }: ProductViewProps) {
                         {/* Usage + packaging */}
                         <div className="grid gap-8 border-t border-tafc-ink/12 pt-8 md:grid-cols-2">
                             <motion.div variants={itemVariants}>
-                                <h2 className="eyebrow-rule mb-4 inline-flex items-center text-eyebrow text-tafc-ink/65 uppercase">
+                                <h2 className="mb-4 text-eyebrow text-tafc-ink/65 uppercase">
                                     {t("recommendedUsage")}
                                 </h2>
                                 <ul className="border-t border-tafc-ink/12">
@@ -297,7 +295,7 @@ export function ProductView({ product, relatedProducts }: ProductViewProps) {
                             </motion.div>
 
                             <motion.div variants={itemVariants}>
-                                <h2 className="eyebrow-rule mb-4 inline-flex items-center text-eyebrow text-tafc-ink/65 uppercase">
+                                <h2 className="mb-4 text-eyebrow text-tafc-ink/65 uppercase">
                                     {t("packaging")}
                                 </h2>
                                 <ul className="border-t border-tafc-ink/12">
@@ -311,7 +309,7 @@ export function ProductView({ product, relatedProducts }: ProductViewProps) {
                         {/* Variants — selection flows into the WhatsApp message */}
                         {product.variants && product.variants.length > 0 && (
                             <motion.div variants={itemVariants}>
-                                <h2 className="eyebrow-rule mb-4 inline-flex items-center text-eyebrow text-tafc-ink/65 uppercase">
+                                <h2 className="mb-4 text-eyebrow text-tafc-ink/65 uppercase">
                                     {t("availableVariants")}
                                 </h2>
                                 {/* Square hairline buttons, ink when selected. The four
@@ -340,7 +338,7 @@ export function ProductView({ product, relatedProducts }: ProductViewProps) {
                                                 aria-pressed={isSelected}
                                                 onClick={() => setSelectedVariant(isSelected ? null : label)}
                                                 className={cn(
-                                                    "cursor-pointer rounded-sm border px-4 py-2.5 text-meta font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tafc-accent",
+                                                    "cursor-pointer rounded-[5%] border px-4 py-2.5 text-meta font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tafc-accent",
                                                     isSelected
                                                         ? "border-tafc-ink bg-tafc-ink text-white"
                                                         : "border-tafc-ink/15 bg-tafc-paper text-tafc-ink/70 hover:border-tafc-accent hover:text-tafc-ink"
@@ -366,8 +364,7 @@ export function ProductView({ product, relatedProducts }: ProductViewProps) {
                     >
                         <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
                             <div>
-                                <Eyebrow>{t("discoverMore")}</Eyebrow>
-                                <h2 className="mt-6 font-display text-h2 text-tafc-ink">{t("similar")}</h2>
+                                <h2 className="font-display text-h2 text-tafc-ink">{t("similar")}</h2>
                             </div>
                             <Button asChild variant="quiet" size="inline" className="text-tafc-ink/70">
                                 <Link href={`/products?category=${product.categorySlug}`}>

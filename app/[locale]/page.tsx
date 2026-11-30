@@ -5,11 +5,10 @@ import { Hero } from "@/components/sections/hero"
 import { Marquee } from "@/components/sections/marquee"
 import { AboutPreview } from "@/components/sections/about-preview"
 import { BestSellers } from "@/components/sections/best-sellers"
-import { Categories } from "@/components/sections/categories"
+import { CategoriesSection } from "@/components/CategoriesSection"
 import { ProcessBand } from "@/components/sections/process-band"
 import { TargetClients } from "@/components/sections/target-clients"
 import { CatalogPreview } from "@/components/sections/catalog-preview"
-import { ContactPreview } from "@/components/sections/contact-preview"
 
 type Props = {
     params: Promise<{ locale: string }>
@@ -27,13 +26,12 @@ export default async function HomePage({ params }: Props) {
             <main id="main-content">
                 <Hero />
                 <Marquee />
-                <Categories />
+                <CategoriesSection />
                 <BestSellers />
                 <ProcessBand />
                 <AboutPreview />
                 <TargetClients />
                 <CatalogPreview />
-                <ContactPreview />
             </main>
             <Footer />
         </>

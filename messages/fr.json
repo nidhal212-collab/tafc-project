@@ -8,6 +8,7 @@
     "home": "Accueil",
     "products": "Produits",
     "about": "À propos",
+    "partner": "Devenir partenaire",
     "contact": "Contact",
     "menu": "Menu",
     "navigation": "Navigation",
@@ -82,9 +83,17 @@
   "categories": {
     "badge": "Sélection Indonésie",
     "title": "Des gammes calibrées pour vos volumes",
+    "titlePart1": "Des gammes",
+    "titleHighlight": "calibrées",
+    "titlePart2": "pour vos volumes",
     "description": "Tropico, thon fumé, thon transformé, filets de thon surgelés et sélections marines issues de la pêche sauvage indonésienne.",
     "viewProducts": "Voir les produits",
-    "viewFullCatalog": "Voir tout le catalogue"
+    "viewFullCatalog": "Voir tout le catalogue",
+    "showAllCategories": "Voir toutes les catégories",
+    "showFewerCategories": "Réduire les catégories",
+    "showMoreRanges": "Voir les {count} autres gammes",
+    "showLessRanges": "Afficher moins de gammes",
+    "moreRangesHint": "Crevettes & Crustacés · Calamars & Poulpes · Boutargue"
   },
   "targetClients": {
     "badge": "MAGHREB & GOLFE · SEAFOOD EXPORT",
@@ -181,21 +190,25 @@
       "landing": {
         "title": "Pêche sauvage",
         "description": "Nos produits proviennent exclusivement de la pêche sauvage en eaux indonésiennes, loin de tout élevage intensif. Grâce à nos partenariats directs avec des pêcheurs locaux certifiés, chaque capture est sélectionnée dès le débarquement pour garantir une fraîcheur marine authentique et une régularité optimale sur vos volumes commerciaux.",
+        "note": "Chez <brand>Tafc</brand>, la qualité commence dès la source marine.",
         "imageAlt": "Flotte de pêche partenaire au port"
       },
       "selection": {
         "title": "Contrôle & Calibrage",
         "description": "Chaque lot — qu'il s'agisse de Tropico, de thon fumé, de thon transformé ou de filets de thon surgelés — passe par un tri manuel rigoureux et un contrôle sanitaire strict. Nos équipes vérifient les calibres, la texture et la conformité aux normes internationales d'exportation avant tout conditionnement.",
+        "note": "L'exigence <brand>Tafc</brand> appliquée à chaque calibre.",
         "imageAlt": "Contrôle qualité des produits de la mer"
       },
       "coldChain": {
         "title": "Surgélation IQF",
         "description": "Dès la validation qualité, les produits entrent dans une chaîne du froid ininterrompue grâce à la surgélation rapide (IQF) et au stockage à température contrôlée. Ce procédé préserve intactes les qualités nutritionnelles, la fermeté de la chair et la saveur naturelle du poisson jusqu'à sa réception.",
+        "note": "La chaîne du froid maîtrisée par <brand>Tafc</brand> de bout en bout.",
         "imageAlt": "Installation de surgélation industrielle"
       },
       "delivery": {
         "title": "Export & Logistique",
         "description": "Nous orchestrons une logistique frigorifique dédiée au départ de l'Indonésie vers vos plateformes au Maghreb et dans le Golfe. Gestion documentaire complète, respect strict des délais et suivi en temps réel assurent un approvisionnement fiable et continu pour vos opérations commerciales.",
+        "note": "Votre pont maritime direct avec <brand>Tafc</brand>.",
         "imageAlt": "Logistique frigorifique d'export"
       }
     }
@@ -1004,11 +1017,11 @@
       }
     },
     "ui": {
-      "heroTitle": "Seafood - Découvrez",
+      "heroTitle": "Découvrez",
       "heroHighlight": "Crevettes, Langoustes,",
       "heroSubtitle": "Poissons & bien plus.",
       "heroCatalog": "Catalogue 2025-2026",
-      "heroDescription": "Notre mission est de fournir des produits de la mer durables et de la meilleure qualité. C'est pourquoi toute notre sélection provient de pêcheurs qui, comme nous, s'engagent pour une consommation responsable et la protection de nos océans.",
+      "heroDescription": "Notre mission est de fournir des produits de la mer durables et de la meilleure qualité.",
       "heroApprovedBy": "Approuvé par",
       "heroChefs": "+50 Chefs",
       "filterCategories": "Catégories",
@@ -1104,6 +1117,161 @@
     "nav": {
       "privacy": "Confidentialité",
       "terms": "Conditions"
+    }
+  },
+  "partnerPage": {
+    "seo": {
+      "title": "Devenir partenaire & franchisé Tafc",
+      "description": "Ouvrez votre point de vente officiel sous l'enseigne Tafc : nous vous apportons la marque, le concept boutique clé en main, la formation et l'approvisionnement continu en produits de la mer."
+    },
+    "hero": {
+      "eyebrow": "Franchise & Point de Vente Tafc",
+      "titlePart1": "Devenir partenaire",
+      "titleHighlight": "Tafc",
+      "titlePart2": "",
+      "description": "Ouvrez votre local commercial sous la marque Tafc. Nous vous fournissons l'enseigne, le concept clé en main, l'accompagnement à l'ouverture et un approvisionnement direct en produits de la mer.",
+      "ctaPrimary": "Déposer une candidature",
+      "ctaSecondary": "Explorer le catalogue",
+      "imageAlt": "Façade et espace commercial Tafc - The Tunisian Algerian Fish Company",
+      "specs": {
+        "originLabel": "Concept",
+        "originValue": "Boutique clé en main · Tafc",
+        "marketsLabel": "Développement",
+        "marketsValue": "Tunisie · Maghreb · Golfe",
+        "responseLabel": "Étude dossier",
+        "responseValue": "Réponse sous 24h"
+      }
+    },
+    "benefits": {
+      "eyebrow": "Le modèle franchise Tafc",
+      "title": "La marque et les produits Tafc dans votre local",
+      "deck": "Devenez représentant local de l'enseigne Tafc : vous exploitez votre boutique à nos couleurs pendant que nos équipes sécurisent votre approvisionnement, votre image et votre savoir-faire.",
+      "items": {
+        "direct": {
+          "title": "Votre local sous l'enseigne Tafc",
+          "desc": "Exploitation officielle de la marque Tafc, façade distinctive, signalétique et charte architecturale pour inspirer confiance dès l'ouverture."
+        },
+        "quality": {
+          "title": "Approvisionnement complet en produits",
+          "desc": "Livraison directe de toute la gamme Tafc : thon sauvage d'Indonésie, Tropico, poissons nobles de Méditerranée, crustacés, caviar et boutargue."
+        },
+        "logistics": {
+          "title": "Concept boutique & chaîne du froid",
+          "desc": "Recommandations d'agencement pour vos vitrines réfrigérées, espace de vente et stockage froid afin de garantir une fraîcheur irréprochable."
+        },
+        "support": {
+          "title": "Formation & accompagnement continu",
+          "desc": "Aide au choix de l'emplacement, formation initiale aux standards hygiène, découpe et vente, et réassort planifié avec un interlocuteur dédié."
+        }
+      }
+    },
+    "profiles": {
+      "eyebrow": "Modèles & profils",
+      "title": "Des formats adaptés à votre local et votre ambition",
+      "deck": "Que vous lanciez une nouvelle boutique ou transformiez un commerce existant, nous adaptons le modèle Tafc à votre zone d'implantation.",
+      "corridorLabel": "Réseau & implantation",
+      "corridorValue": "Boutiques Tafc · Tunisie · Algérie · Libye · Arabie Saoudite · Dubaï (EAU)",
+      "items": {
+        "distributors": {
+          "title": "Franchisé Point de Vente Officiel",
+          "tag": "LOCAL COMMERCIAL · À PARTIR DE 50 M²",
+          "desc": "Vous disposez d'un local (ou projet de bail) en zone passante : ouvrez votre boutique aux couleurs Tafc avec vitrine réfrigérée et offre complète."
+        },
+        "horeca": {
+          "title": "Reprise & Conversion sous Enseigne Tafc",
+          "tag": "POISSONNERIE OU COMMERCE EXISTANT",
+          "desc": "Modernisez un point de vente existant en adoptant la marque Tafc, notre identité visuelle et notre approvisionnement direct certifié."
+        },
+        "retail": {
+          "title": "Agent Exclusif & Développement Multi-Villes",
+          "tag": "MASTER-FRANCHISE · RÉGION",
+          "desc": "Entrepreneurs et groupes commerciaux souhaitant ouvrir plusieurs locaux Tafc et piloter la distribution sur une ville ou un territoire."
+        },
+        "producers": {
+          "title": "Partenaire Grossiste & Point Relais B2B",
+          "tag": "APPROVISIONNEMENT HORECA LOCAL",
+          "desc": "Opérateurs équipés en stockage froid souhaitant représenter la marque Tafc auprès des hôtels, restaurants et traiteurs locaux."
+        }
+      }
+    },
+    "process": {
+      "eyebrow": "Parcours d'ouverture",
+      "title": "Comment ouvrir votre local Tafc en 4 étapes",
+      "deck": "Un parcours structuré pour passer du premier échange à l'inauguration de votre point de vente.",
+      "steps": {
+        "contact": {
+          "title": "Candidature & projet de local",
+          "desc": "Transmettez votre profil, votre ville d'implantation et les caractéristiques de votre local (surface, emplacement) via le formulaire."
+        },
+        "samples": {
+          "title": "Validation de l'emplacement",
+          "desc": "Nos équipes étudient la zone de chalandise, présentent les conditions de l'enseigne Tafc et sélectionnent la gamme adaptée à votre marché."
+        },
+        "agreement": {
+          "title": "Agencement & formation",
+          "desc": "Mise aux couleurs Tafc de la façade et de l'espace intérieur, formation opérationnelle aux produits et constitution du stock d'ouverture."
+        },
+        "supply": {
+          "title": "Ouverture & réassort continu",
+          "desc": "Lancement de votre boutique sous l'enseigne Tafc avec approvisionnement régulier, tarifs réseau et suivi commercial continu."
+        }
+      }
+    },
+    "formSection": {
+      "eyebrow": "Candidature",
+      "title": "Ouvrir votre point de vente Tafc",
+      "deck": "Présentez votre projet, votre ville et votre local. Notre responsable développement réseau vous contactera sous 24 heures ouvrées.",
+      "directTitle": "Ligne directe Franchise & Réseau",
+      "directDesc": "Pour échanger directement sur les conditions d'ouverture, la surface requise ou l'exclusivité sur votre ville, contactez notre direction.",
+      "emailsLabel": "Emails dédiés",
+      "whatsappLabel": "WhatsApp Direction",
+      "commitmentLabel": "Engagement réseau",
+      "commitmentValue": "Étude de votre dossier sous 24h ouvrées",
+      "exploreCatalog": "Consulter le catalogue produits"
+    },
+    "form": {
+      "title": "Dossier de candidature franchise & partenaire",
+      "subtitle": "Tous les champs marqués * sont requis",
+      "name": "NOM COMPLET *",
+      "company": "SOCIÉTÉ / NOM DU PROJET *",
+      "email": "EMAIL PROFESSIONNEL *",
+      "phone": "TÉLÉPHONE / WHATSAPP",
+      "country": "VILLE & PAYS D'IMPLANTATION",
+      "countryPlaceholder": "Ex. Tunis, Sousse, Sfax, Alger, Oran...",
+      "partnershipType": "TYPE DE PROJET *",
+      "partnershipTypePlaceholder": "Sélectionnez votre projet",
+      "volume": "SITUATION DU LOCAL",
+      "volumePlaceholder": "Sélectionnez une option",
+      "message": "PRÉSENTATION DE VOTRE LOCAL & PROJET *",
+      "messagePlaceholder": "Décrivez votre emplacement, la surface disponible, votre expérience commerciale et vos objectifs d'ouverture avec la marque Tafc.",
+      "submit": "Envoyer ma candidature",
+      "sending": "Envoi en cours...",
+      "successTitle": "Candidature enregistrée",
+      "success": "Votre demande d'ouverture / partenariat Tafc a bien été transmise. Notre équipe vous contactera sous 24h ouvrées.",
+      "newRequest": "Envoyer une autre demande",
+      "error": "Échec de l'envoi. Veuillez réessayer ou nous contacter directement par email.",
+      "types": {
+        "distributor": "Ouverture d'un local / Franchise Tafc",
+        "importer": "Conversion d'une boutique sous enseigne Tafc",
+        "horeca": "Développement multi-villes / Master-franchise",
+        "retail": "Agent commercial & relais B2B régional",
+        "producer": "Distributeur / Grossiste agréé",
+        "other": "Autre projet de partenariat"
+      },
+      "volumes": {
+        "under1t": "Local disponible (< 60 m²)",
+        "1to5t": "Local disponible (60 – 120 m²)",
+        "5to20t": "Grand local / Showroom (> 120 m²)",
+        "container": "En recherche de local commercial"
+      },
+      "errors": {
+        "nameRequired": "Votre nom complet est requis.",
+        "companyRequired": "Le nom de votre société ou projet est requis.",
+        "emailRequired": "Votre adresse email professionnelle est requise.",
+        "emailInvalid": "Cette adresse email ne semble pas valide.",
+        "partnershipTypeRequired": "Veuillez sélectionner un type de projet.",
+        "messageRequired": "Décrivez votre projet en quelques mots (minimum 10 caractères)."
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
-import { SkeletonBar, SkeletonProductCard } from "@/components/ui/skeleton-bar"
+import { SkeletonBar, SkeletonBarInk, SkeletonProductCard } from "@/components/ui/skeleton-bar"
 
 /**
  * Catalogue fallback, shared by two consumers that have to agree: the route-level
@@ -23,28 +23,19 @@ export function ProductsSkeleton() {
     <>
       <Header />
       <main id="main-content" className="min-h-screen bg-tafc-salt">
-        {/* Hero band. Type and a hairline, no navy block standing in for a
-            photograph that is no longer there. */}
-        <div className="border-b border-tafc-ink/12 bg-tafc-salt pt-28 pb-14 md:pt-32 md:pb-18">
+        {/* Hero band */}
+        <div className="mt-20 border-b border-tafc-ink/12 bg-tafc-ink py-16 md:py-24">
           <div className="container-tafc">
             <div className="max-w-3xl">
-              <SkeletonBar className="h-3 w-28" />
-              <div className="mt-6 space-y-3">
-                <SkeletonBar className="h-9 w-full md:h-12" />
-                <SkeletonBar className="h-9 w-2/3 md:h-12" />
+              <div className="space-y-3">
+                <SkeletonBarInk className="h-9 w-full md:h-12" />
+                <SkeletonBarInk className="h-9 w-2/3 md:h-12" />
               </div>
               <div className="mt-6 max-w-2xl space-y-2.5">
-                <SkeletonBar className="h-4 w-full" />
-                <SkeletonBar className="h-4 w-4/5" />
+                <SkeletonBarInk className="h-4 w-full" />
+                <SkeletonBarInk className="h-4 w-4/5" />
               </div>
             </div>
-          </div>
-        </div>
-
-        {/* Trust row. */}
-        <div className="border-b border-tafc-ink/12 bg-tafc-paper">
-          <div className="container-tafc py-5">
-            <SkeletonBar className="h-4 w-64" />
           </div>
         </div>
 

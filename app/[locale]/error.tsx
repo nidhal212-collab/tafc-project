@@ -36,11 +36,7 @@ export default function Error({
       >
         <div className="container-tafc">
           <div className="container-narrow">
-            <p className="eyebrow-rule inline-flex items-center text-eyebrow text-tafc-ink/65 uppercase">
-              Error
-            </p>
-
-            <h1 className="mt-6 font-display text-h2 text-balance text-tafc-ink">
+            <h1 className="font-display text-h2 text-balance text-tafc-ink">
               Something went wrong
             </h1>
 

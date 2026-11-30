@@ -111,9 +111,8 @@ export function BestSellers() {
       product.caliber && { label: tUi("caliber"), value: product.caliber },
     ].filter((spec): spec is { label: string; value: string } => Boolean(spec))
 
-  // Emphasise the second word of the title. Weight of the same family, not a
-  // second colour: colour is no longer an emphasis mechanism anywhere on the site.
-  const titleWords = t("title").split(" ")
+  const [firstWord, ...restWords] = t("title").split(" ")
+  const highlightedTitlePart = restWords.join(" ")
 
   return (
     <SectionShell tone="salt" contained={false}>
@@ -124,18 +123,26 @@ export function BestSellers() {
       <div className="container-tafc">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
           <SectionIntro
-            eyebrow={t("badge")}
             title={
               <>
-                {titleWords.map((word, i) => (
-                  <span
-                    key={`${word}-${i}`}
-                    className={i === 1 ? "font-medium" : undefined}
-                  >
-                    {word}
-                    {i < titleWords.length - 1 ? " " : ""}
-                  </span>
-                ))}
+                {firstWord}
+                {highlightedTitlePart && (
+                  <>
+                    {" "}
+                    <span className="relative z-10 inline-block px-3.5 py-0.5 font-medium text-white">
+                      {highlightedTitlePart}
+                      <Image
+                        src="/brush-highlight.svg"
+                        alt=""
+                        width={300}
+                        height={80}
+                        unoptimized
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -inset-x-2 -inset-y-1 -z-10 h-[calc(100%+8px)] w-[calc(100%+16px)] object-fill"
+                      />
+                    </span>
+                  </>
+                )}
               </>
             }
             deck={t("description")}
@@ -150,7 +157,7 @@ export function BestSellers() {
               onClick={onPrevButtonClick}
               disabled={prevBtnDisabled}
               aria-label={t("previousSlide")}
-              className="inline-flex size-11 items-center justify-center rounded-sm border border-tafc-ink/15 bg-tafc-paper text-tafc-ink transition-colors hover:border-tafc-accent hover:text-tafc-accent focus-visible:ring-3 focus-visible:ring-tafc-accent/30 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-35"
+              className="inline-flex size-11 items-center justify-center rounded-[5%] border border-tafc-ink/15 bg-tafc-paper text-tafc-ink transition-colors hover:border-tafc-accent hover:text-tafc-accent focus-visible:ring-3 focus-visible:ring-tafc-accent/30 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-35"
             >
               <CaretLeft aria-hidden="true" className="size-5 rtl:rotate-180" />
             </button>
@@ -159,7 +166,7 @@ export function BestSellers() {
               onClick={onNextButtonClick}
               disabled={nextBtnDisabled}
               aria-label={t("nextSlide")}
-              className="inline-flex size-11 items-center justify-center rounded-sm border border-tafc-ink/15 bg-tafc-paper text-tafc-ink transition-colors hover:border-tafc-accent hover:text-tafc-accent focus-visible:ring-3 focus-visible:ring-tafc-accent/30 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-35"
+              className="inline-flex size-11 items-center justify-center rounded-[5%] border border-tafc-ink/15 bg-tafc-paper text-tafc-ink transition-colors hover:border-tafc-accent hover:text-tafc-accent focus-visible:ring-3 focus-visible:ring-tafc-accent/30 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-35"
             >
               <CaretRight aria-hidden="true" className="size-5 rtl:rotate-180" />
             </button>

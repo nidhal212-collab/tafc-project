@@ -8,7 +8,6 @@ import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { Button } from "@/components/ui/button"
 import { Reveal } from "@/components/ui/reveal"
-import { Eyebrow } from "@/components/ui/section-intro"
 
 /** The three values, in order. Copy lives in `messages/*.json` under the same keys. */
 const VALUE_KEYS = ["excellence", "cooperation", "responsibility"] as const
@@ -50,10 +49,10 @@ export default function AboutPage() {
             floating in the middle of the frame. Flat scrim plus a short bottom
             gradient — the same recipe as the clients band, so one photograph is
             never treated differently from another. */}
-        <section className="relative flex min-h-[78svh] items-end overflow-hidden pt-32 pb-16 md:min-h-[85svh] md:pb-20">
+        <section className="relative isolate flex min-h-[78svh] items-end overflow-hidden bg-tafc-ink pt-32 pb-16 md:min-h-[85svh] md:pb-20">
           <Image
             src="/fishing-boat-nets-mediterranean-sea-sunrise-profes.jpg"
-                    alt={t("hero.imageAlt")}
+            alt={t("hero.imageAlt")}
             fill
             className="photo-grade -z-20 object-cover"
             priority
@@ -62,10 +61,10 @@ export default function AboutPage() {
           <div aria-hidden="true" className="absolute inset-0 -z-10 bg-tafc-ink/55" />
           <div
             aria-hidden="true"
-            className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-tafc-ink/80 to-transparent"
+            className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-tafc-ink/85 to-transparent"
           />
 
-          <div className="container-tafc relative text-white">
+          <div className="container-tafc relative z-10 text-white">
             <Reveal y={20}>
               <h1 className="max-w-3xl font-display text-display text-balance">
                 <span className="block">{t("hero.titlePart1")}</span>
@@ -73,10 +72,10 @@ export default function AboutPage() {
               </h1>
             </Reveal>
             <Reveal y={20} delay={0.12}>
-              <p className="mt-8 max-w-xl text-deck text-white/75">
+              <p className="mt-8 max-w-xl text-deck text-white/85">
                 TAFC - The Tunisian Algerian Fish Company
                 <br />
-                <span className="text-white/55">{t("hero.slogan")}</span>
+                <span className="text-white/75">{t("hero.slogan")}</span>
               </p>
             </Reveal>
           </div>
@@ -87,8 +86,7 @@ export default function AboutPage() {
           <div className="container-tafc">
             <div className="flex flex-col items-center gap-14 lg:flex-row lg:gap-24">
               <Reveal x={-24} y={0} className="w-full flex-1">
-                <Eyebrow>{t("presentation.badge")}</Eyebrow>
-                <h2 className="mt-6 font-display text-h1 text-balance text-tafc-ink">
+                <h2 className="font-display text-h1 text-balance text-tafc-ink">
                   {t("presentation.title")}
                 </h2>
                 <p className="mt-7 max-w-xl text-deck text-pretty text-tafc-ink/70">
@@ -204,8 +202,7 @@ export default function AboutPage() {
           <div className="container-tafc">
             <div className="grid items-start gap-16 lg:grid-cols-2 lg:gap-24">
               <Reveal x={-24} y={0}>
-                <Eyebrow tone="ink">{t("vision.badge")}</Eyebrow>
-                <h2 className="mt-6 font-display text-display text-balance text-white">
+                <h2 className="font-display text-display text-balance text-white">
                   {t("vision.titlePart1")}
                   <br />
                   {/* Emphasis is weight of the same face, never a second colour. */}

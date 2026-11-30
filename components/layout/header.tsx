@@ -44,6 +44,7 @@ export function Header() {
     { href: "/" as const, labelKey: "home" },
     { href: "/products" as const, labelKey: "products" },
     { href: "/about" as const, labelKey: "about" },
+    { href: "/devenir-partenaire" as const, labelKey: "partner" },
     { href: "/contact" as const, labelKey: "contact" },
   ]
 
@@ -110,8 +111,8 @@ export function Header() {
               {/* Wordmark, not a heading: tracked out at a medium weight rather
                   than set extrabold. Weight is what made the old lockup read as
                   a logo in a tech deck. */}
-              <span className="font-display text-[1.0625rem] font-medium tracking-[0.14em] text-tafc-ink uppercase">
-                TAFC
+              <span className="font-display text-[1.0625rem] font-medium tracking-[0.14em] text-[#00048B]">
+                Tafc
               </span>
               <span className="text-[0.6875rem] tracking-[0.08em] text-tafc-ink/65 sm:text-xs">
                 {t("companyTagline")}
@@ -120,7 +121,7 @@ export function Header() {
           </Link>
 
           {/* Desktop navigation */}
-          <nav className="hidden items-center gap-9 md:flex">
+          <nav className="hidden items-center gap-6 lg:flex xl:gap-8">
             {navItems.map((item) => {
               const active = isActive(item.href)
               return (
@@ -129,7 +130,7 @@ export function Header() {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "group relative py-2 text-sm font-medium transition-colors duration-300",
+                    "group relative whitespace-nowrap py-2 text-sm font-medium transition-colors duration-300",
                     active ? "text-tafc-ink" : "text-tafc-ink/75 hover:text-tafc-ink"
                   )}
                 >
@@ -147,7 +148,7 @@ export function Header() {
           </nav>
 
           {/* Desktop actions */}
-          <div className="hidden items-center gap-3 md:flex">
+          <div className="hidden items-center gap-3 lg:flex">
             <LanguageSwitcher />
             <Button asChild variant="ink" size="sm" className="px-6 font-medium">
               <Link href="/contact">{t("cta")}</Link>
@@ -156,7 +157,7 @@ export function Header() {
 
           {/* Mobile menu — only after mount, to avoid a hydration mismatch */}
           {mounted && (
-            <div className="flex items-center gap-2 md:hidden">
+            <div className="flex items-center gap-2 lg:hidden">
               <LanguageSwitcher />
               <Sheet open={open} onOpenChange={setOpen}>
                 <SheetTrigger asChild>
@@ -176,7 +177,7 @@ export function Header() {
                   <SheetTitle className="sr-only">{t("navigation")}</SheetTitle>
                   <div className="flex h-full flex-col">
                     <div className="border-b border-tafc-ink/[0.08] px-6 py-6">
-                      <span className="eyebrow-rule inline-flex items-center text-eyebrow text-tafc-ink/65 uppercase">
+                      <span className="text-eyebrow text-tafc-ink/65 uppercase">
                         {t("navigation")}
                       </span>
                     </div>
@@ -230,7 +231,7 @@ export function Header() {
 
           {/* Pre-mount placeholder, keeps the bar from reflowing on hydration */}
           {!mounted && (
-            <div className="flex items-center gap-2 md:hidden">
+            <div className="flex items-center gap-2 lg:hidden">
               <Button variant="ghost" size="icon-lg" className="text-tafc-ink">
                 <List className="size-6" />
                 <span className="sr-only">{t("menu")}</span>

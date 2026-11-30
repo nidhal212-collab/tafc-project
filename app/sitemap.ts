@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     Object.fromEntries(locales.map((loc) => [loc || 'fr', `${baseUrl}${loc}${path}`]))
 
   // Static pages
-  const staticPaths = ['', '/products', '/about', '/contact', '/privacy', '/terms']
+  const staticPaths = ['', '/products', '/about', '/devenir-partenaire', '/contact', '/privacy', '/terms']
   const staticPages: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${baseUrl}${path}`,
     lastModified: now,

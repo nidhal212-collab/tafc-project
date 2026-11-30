@@ -10,6 +10,10 @@ const contactSchema = z.object({
   email: z.string().email("Adresse email invalide"),
   phone: z.string().optional(),
   message: z.string().min(10, "Le message doit contenir au moins 10 caractères"),
+  inquiryType: z.enum(["contact", "partnership"]).optional(),
+  partnershipType: z.string().optional(),
+  country: z.string().optional(),
+  volume: z.string().optional(),
 })
 
 export type ContactFormData = z.infer<typeof contactSchema>
@@ -52,26 +56,55 @@ export async function POST(request: Request) {
       )
     }
 
+    const isPartnership = data.inquiryType === "partnership"
+    const safeName = data.name.replace(/[\r\n]+/g, " ").trim()
+    const subjectPrefix = isPartnership
+      ? "TAFC | Nouvelle candidature partenaire"
+      : "TAFC | Nouveau message"
+
+    const extraText = isPartnership
+      ? `Type de partenariat: ${data.partnershipType || "N/A"}
+Pays / Marché: ${data.country || "N/A"}
+Volume mensuel estimé: ${data.volume || "N/A"}
+`
+      : ""
+
+    const extraHtml = isPartnership
+      ? `
+              <tr>
+                <td style="padding:6px 0;color:#64748b">Partenariat</td>
+                <td>${escapeHtml(data.partnershipType || "N/A")}</td>
+              </tr>
+              <tr>
+                <td style="padding:6px 0;color:#64748b">Pays / Marché</td>
+                <td>${escapeHtml(data.country || "N/A")}</td>
+              </tr>
+              <tr>
+                <td style="padding:6px 0;color:#64748b">Volume estimé</td>
+                <td>${escapeHtml(data.volume || "N/A")}</td>
+              </tr>`
+      : ""
+
     // Send email with Resend
     const response = await resend.emails.send({
       from,
       to: [to],
       replyTo: data.email,
-      subject: `TAFC | Nouveau message - ${data.name}`,
-      text: `Nouveau message TAFC
+      subject: `${subjectPrefix} - ${safeName}`,
+      text: `${isPartnership ? "Nouvelle candidature partenaire TAFC" : "Nouveau message TAFC"}
 
 Nom: ${data.name}
 Société: ${data.company || "N/A"}
 Email: ${data.email}
 Téléphone: ${data.phone || "N/A"}
-
+${extraText}
 Message:
 ${data.message}
 `,
       html: `
         <div style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;line-height:1.6;color:#0f172a">
           <div style="max-width:640px;margin:0 auto;padding:20px">
-            <h2>Nouveau message (TAFC)</h2>
+            <h2>${isPartnership ? "Nouvelle candidature partenaire (TAFC)" : "Nouveau message (TAFC)"}</h2>
 
             <table style="width:100%;border-collapse:collapse;margin:16px 0">
               <tr>
@@ -89,7 +122,7 @@ ${data.message}
               <tr>
                 <td style="padding:6px 0;color:#64748b">Téléphone</td>
                 <td>${escapeHtml(data.phone || "N/A")}</td>
-              </tr>
+              </tr>${extraHtml}
             </table>
 
             <div style="border:1px solid #e2e8f0;border-radius:10px;padding:14px;background:#f8fafc">

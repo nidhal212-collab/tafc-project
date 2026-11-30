@@ -1,6 +1,6 @@
 import type React from "react"
 import type { Metadata, Viewport } from "next"
-import { Schibsted_Grotesk, Cairo, Almarai } from "next/font/google"
+import { Schibsted_Grotesk, Cairo, Almarai, Fraunces } from "next/font/google"
 import { NextIntlClientProvider } from "next-intl"
 import { getMessages, setRequestLocale } from "next-intl/server"
 import { notFound } from "next/navigation"
@@ -27,6 +27,12 @@ const almarai = Almarai({
   subsets: ["arabic"],
   weight: ["300", "400", "700"],
   variable: "--font-almarai",
+  display: "swap",
+})
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-fraunces",
   display: "swap",
 })
 
@@ -154,7 +160,8 @@ export default async function LocaleLayout({
         "scroll-smooth",
         schibsted.variable,
         cairo.variable,
-        almarai.variable
+        almarai.variable,
+        fraunces.variable
       )}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
