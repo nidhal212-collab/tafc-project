@@ -5,7 +5,6 @@ import Image from "next/image"
 import { useTranslations } from "next-intl"
 import { ArrowRight, MagnifyingGlassPlus } from "@phosphor-icons/react"
 import { Button } from "@/components/ui/button"
-import { SectionShell } from "@/components/ui/section-shell"
 import { Reveal } from "@/components/ui/reveal"
 import { SectionIntro } from "@/components/ui/section-intro"
 import {
@@ -31,7 +30,6 @@ interface TunaSelectionSectionProps {
 
 function TunaLoinCard({
   item,
-  index,
   name,
   species,
   imageAlt,
@@ -44,7 +42,6 @@ function TunaLoinCard({
   onRequestInformation,
 }: {
   item: TunaSelectionItem
-  index: number
   name: string
   species: string
   imageAlt: string
@@ -59,8 +56,6 @@ function TunaLoinCard({
     productName: string
   ) => void
 }) {
-  const num = String(index + 1).padStart(2, "0")
-
   return (
     <article className="group relative flex h-full flex-col overflow-hidden rounded-sm border border-tafc-ink/10 bg-tafc-paper shadow-[0_1px_0_rgb(10_15_41/0.04)] transition-[border-color,box-shadow,transform] duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] hover:-translate-y-1 hover:border-tafc-ink/20 hover:shadow-[0_40px_80px_-48px_rgb(10_15_41/0.45)] motion-reduce:hover:translate-y-0">
       <button
@@ -74,15 +69,11 @@ function TunaLoinCard({
           alt={imageAlt}
           fill
           sizes="(max-width: 768px) 100vw, 560px"
-          className="photo-grade object-cover transition-transform duration-[900ms] ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.06] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+          className={cn(
+            "photo-grade object-cover transition-transform duration-[900ms] ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.06] motion-reduce:transition-none motion-reduce:group-hover:scale-100",
+            item.imagePosition
+          )}
         />
-        <span
-          aria-hidden="true"
-          className="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-tafc-ink/55 to-transparent"
-        />
-        <span className="absolute start-4 top-4 font-display text-index text-white/90 tabular">
-          {num}
-        </span>
         <span
           className={cn(
             "glass-surface-ink absolute end-4 bottom-4 inline-flex min-h-9 items-center gap-1.5 rounded-full border border-white/25 bg-tafc-ink/60 px-3.5 py-1.5 text-[0.7rem] font-medium tracking-[0.08em] text-white uppercase backdrop-blur-xl backdrop-saturate-150 transition-[opacity,transform] duration-200 md:translate-y-1 md:opacity-0 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-within:translate-y-0 md:group-focus-within:opacity-100",
@@ -155,50 +146,131 @@ export function TunaSelectionSection({
 
   const sharedSpecs = [
     { label: t("specOriginLabel"), value: t("specOriginValue") },
-    { label: t("specFormatLabel"), value: t("specFormatValue") },
   ]
 
   return (
-    <SectionShell
+    <section
       id="tuna-selection"
-      tone="salt"
-      className="scroll-mt-24 border-b border-tafc-ink/10"
+      className="relative isolate scroll-mt-24 overflow-clip bg-tafc-salt text-tafc-ink"
     >
-      {/* ---- Section Header --------------------------------------------- */}
-      <div className="pb-10 md:pb-12">
-        <SectionIntro
-          tone="salt"
-          align="center"
-          title={t("title")}
-          deck={t("deck")}
-          size="h1"
-          className="mx-auto max-w-2xl"
-        />
+      {/* ---- Top Nautical Current Divider (Origin paper -> Selection salt) */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none relative -mt-px w-full select-none leading-none"
+      >
+        <svg
+          viewBox="0 0 1440 80"
+          preserveAspectRatio="none"
+          className="block h-12 w-full sm:h-16 lg:h-20"
+        >
+          {/* Seamless paper-to-salt curved horizon */}
+          <path
+            d="M0,0 L1440,0 L1440,26 C1160,26 980,60 720,60 C460,60 280,26 0,26 Z"
+            fill="var(--tafc-paper)"
+          />
+          {/* Braided counter-current teal contour */}
+          <path
+            d="M0,48 C320,48 500,20 720,20 C940,20 1120,48 1440,48"
+            fill="none"
+            stroke="var(--tafc-accent)"
+            strokeOpacity="0.28"
+            strokeWidth="1.25"
+            vectorEffect="non-scaling-stroke"
+          />
+          {/* Primary boundary hairline */}
+          <path
+            d="M0,26 C280,26 460,60 720,60 C980,60 1160,26 1440,26"
+            fill="none"
+            stroke="var(--tafc-ink)"
+            strokeOpacity="0.11"
+            strokeWidth="1"
+            vectorEffect="non-scaling-stroke"
+          />
+        </svg>
+        {/* Unstretched centered nautical meridian diamond */}
+        <span className="absolute top-[75%] left-1/2 flex size-3.5 -translate-x-1/2 -translate-y-1/2 rotate-45 items-center justify-center border border-tafc-accent/35 bg-tafc-paper">
+          <span className="size-1 bg-tafc-accent" />
+        </span>
       </div>
 
-      {/* ---- Two-Column Tuna Loin Showcase ------------------------------ */}
-      <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
-        {items.map((item, idx) => (
-          <Reveal key={item.id} delay={idx * 0.08} className="h-full">
-          <TunaLoinCard
-            key={item.id}
-            item={item}
-            index={idx}
-            name={t(`items.${item.id}.name`)}
-            species={t(`items.${item.id}.species`)}
-            imageAlt={t(`items.${item.id}.imageAlt`)}
-            description={t(`items.${item.id}.description`)}
-            specs={sharedSpecs}
-            inspectLabel={t("inspect")}
-            inspectAria={t("inspectAria", {
-              name: t(`items.${item.id}.name`),
-            })}
-            requestLabel={t("requestInfo")}
-            onInspect={setInspectedItem}
-            onRequestInformation={onRequestInformation}
+      <div className="container-tafc pt-12 pb-16 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24">
+        {/* ---- Section Header --------------------------------------------- */}
+        <div className="pb-10 md:pb-12">
+          <SectionIntro
+            tone="salt"
+            align="center"
+            title={t("title")}
+            deck={t("deck")}
+            size="h1"
+            className="mx-auto max-w-2xl"
           />
-          </Reveal>
-        ))}
+        </div>
+
+        {/* ---- Two-Column Tuna Loin Showcase ------------------------------ */}
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
+          {items.map((item, idx) => (
+            <Reveal key={item.id} delay={idx * 0.08} className="h-full">
+              <TunaLoinCard
+                key={item.id}
+                item={item}
+                name={t(`items.${item.id}.name`)}
+                species={t(`items.${item.id}.species`)}
+                imageAlt={t(`items.${item.id}.imageAlt`)}
+                description={t(`items.${item.id}.description`)}
+                specs={sharedSpecs}
+                inspectLabel={t("inspect")}
+                inspectAria={t("inspectAria", {
+                  name: t(`items.${item.id}.name`),
+                })}
+                requestLabel={t("requestInfo")}
+                onInspect={setInspectedItem}
+                onRequestInformation={onRequestInformation}
+              />
+            </Reveal>
+          ))}
+        </div>
+      </div>
+
+      {/* ---- Bottom Deep-Ocean Swell Divider (Selection salt -> Journey ink) */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none relative -mb-px w-full select-none leading-none"
+      >
+        <svg
+          viewBox="0 0 1440 96"
+          preserveAspectRatio="none"
+          className="block h-14 w-full sm:h-20 lg:h-24"
+        >
+          {/* Upper harmonic bathymetric current line */}
+          <path
+            d="M0,24 C320,24 520,56 780,50 C1040,44 1220,18 1440,22"
+            fill="none"
+            stroke="var(--tafc-accent)"
+            strokeOpacity="0.24"
+            strokeWidth="1"
+            vectorEffect="non-scaling-stroke"
+          />
+          {/* Subsurface ocean-teal wash */}
+          <path
+            d="M0,58 C260,34 520,30 780,48 C1040,66 1240,46 1440,34 L1440,96 L0,96 Z"
+            fill="var(--tafc-accent)"
+            fillOpacity="0.1"
+          />
+          {/* Deep maritime ink horizon seamlessly joining JourneySection */}
+          <path
+            d="M0,68 C300,84 580,42 900,52 C1150,60 1310,76 1440,64 L1440,96 L0,96 Z"
+            fill="var(--tafc-ink)"
+          />
+          {/* Specular bright-teal rim along the ink crest */}
+          <path
+            d="M0,68 C300,84 580,42 900,52 C1150,60 1310,76 1440,64"
+            fill="none"
+            stroke="var(--tafc-accent-bright)"
+            strokeOpacity="0.45"
+            strokeWidth="1.25"
+            vectorEffect="non-scaling-stroke"
+          />
+        </svg>
       </div>
 
       {/* ---- Format Inspector Dialog ------------------------------------ */}
@@ -217,7 +289,7 @@ export function TunaSelectionSection({
                   alt={t(`items.${inspectedItem.id}.imageAlt`)}
                   fill
                   sizes="(max-width: 768px) 100vw, 672px"
-                  className="photo-grade object-cover"
+                  className={cn("photo-grade object-cover", inspectedItem.imagePosition)}
                 />
               </div>
               <div className="p-6 sm:p-8">
@@ -285,6 +357,6 @@ export function TunaSelectionSection({
           )}
         </DialogContent>
       </Dialog>
-    </SectionShell>
+    </section>
   )
 }

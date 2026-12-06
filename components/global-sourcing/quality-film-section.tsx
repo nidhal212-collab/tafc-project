@@ -11,16 +11,13 @@ import {
   useTransform,
 } from "motion/react"
 import {
-  ClipboardText,
   Pause,
   Play,
-  SealCheck,
-  Snowflake,
 } from "@phosphor-icons/react"
 import { cn } from "@/lib/utils"
 
-const FILM_SRC = "/2882090-Uhd%203840%202160%2024Fps.mp4"
-const FILM_POSTER = "/global-sourcing/cold-storage.jpg"
+const FILM_SRC = "/global-sourcing/tuna-precision-cut.mp4"
+const FILM_POSTER = "/global-sourcing/quality-inspection.jpg"
 
 /**
  * Cinematic interlude. A framed film expands to full-bleed as the visitor
@@ -65,14 +62,6 @@ export function QualityFilmSection() {
 
   const titleOpacity = useTransform(scrollYProgress, [0.22, 0.42], [0, 1])
   const titleY = useTransform(scrollYProgress, [0.22, 0.42], [36, 0])
-  const chipsOpacity = useTransform(scrollYProgress, [0.34, 0.52], [0, 1])
-  const chipsY = useTransform(scrollYProgress, [0.34, 0.52], [20, 0])
-
-  const chips = [
-    { icon: ClipboardText, label: t("chips.specs") },
-    { icon: SealCheck, label: t("chips.quality") },
-    { icon: Snowflake, label: t("chips.coldChain") },
-  ]
 
   return (
     <section
@@ -130,21 +119,6 @@ export function QualityFilmSection() {
               {t("deck")}
             </p>
           </motion.div>
-
-          <motion.ul
-            style={reduceMotion ? undefined : { opacity: chipsOpacity, y: chipsY }}
-            className="mt-10 flex flex-wrap items-center justify-center gap-3"
-          >
-            {chips.map(({ icon: Icon, label }) => (
-              <li
-                key={label}
-                className="glass-surface-ink inline-flex min-h-11 items-center gap-2 rounded-full border border-white/30 bg-tafc-ink/80 px-4 py-2 text-sm font-medium text-white shadow-[0_12px_30px_-10px_rgb(0_0_0/0.6)] backdrop-blur-xl backdrop-saturate-150"
-              >
-                <Icon aria-hidden="true" className="size-4 text-tafc-accent-bright" />
-                {label}
-              </li>
-            ))}
-          </motion.ul>
         </div>
 
         <button

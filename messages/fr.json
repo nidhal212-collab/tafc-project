@@ -1487,6 +1487,58 @@
       "directPrompt": "Besoin d'un contact direct immédiat ?",
       "directLink": "Accéder au contact direct TAFC",
       "notePrefix": "Demande concernant : {product}.",
+      "seo": {
+        "title": "Formulaire de sourcing commercial | TAFC Global Sourcing",
+        "description": "Transmettez vos besoins d'achat en thon d'Indonésie ou votre offre fournisseur directement au bureau commercial Indonésie-Tunisie de TAFC."
+      },
+      "backToSourcing": "Retour au Global Sourcing",
+      "liveBriefLabel": "Votre dossier commercial",
+      "liveBriefEmptyRole": "Sélectionner acheteur ou fournisseur",
+      "liveBriefEmptyProduct": "Sélectionner un produit",
+      "steps": {
+        "step1Title": "Profil & Produit",
+        "step2Title": "Société & Coordonnées",
+        "step3Title": "Besoins commerciaux"
+      },
+      "roleDescriptions": {
+        "supplier": "Transformateur ou exportateur indonésien visant une distribution structurée en Tunisie.",
+        "buyer": "Grossiste, groupe HORECA, industriel ou distributeur tunisien sourçant du thon."
+      },
+      "volumePresets": {
+        "trial": "Essai / Échantillon",
+        "small": "1 à 5 T / mois",
+        "container": "Conteneur Reefer (20'-40')"
+      },
+      "countryQuick": {
+        "tunisia": "Tunisie",
+        "indonesia": "Indonésie"
+      },
+      "guarantees": {
+        "g1": "Réponse directe du bureau commercial sous 24 à 48 heures ouvrées.",
+        "g2": "Cahier des charges et documentation sanitaire alignés en amont.",
+        "g3": "Logistique maritime frigorifique dédiée entre l'Indonésie et la Tunisie."
+      },
+      "cta": {
+        "title": "Ouvrez un dossier commercial avec TAFC.",
+        "deck": "Précisez vos spécifications, volumes cibles ou capacités d'exportation via notre formulaire dédié.",
+        "primaryCta": "Ouvrir le formulaire",
+        "secondaryCta": "Contact direct",
+        "quickEntryLabel": "Choisissez votre profil",
+        "buyerRowTitle": "Acheteur & Importateur tunisien",
+        "buyerRowDesc": "Demandez les fiches techniques, plannings conteneurs et tarifs B2B.",
+        "supplierRowTitle": "Fournisseur & Exportateur indonésien",
+        "supplierRowDesc": "Présentez vos capacités de traitement, certifications et disponibilités.",
+        "processLabel": "Comment se déroule la suite",
+        "processSteps": {
+          "p1Title": "Étude du dossier",
+          "p1Desc": "Notre équipe examine votre profil, l'espèce demandée et le volume cible.",
+          "p2Title": "Alignement technique",
+          "p2Desc": "Validation des spécifications, documents sanitaires et conditions de transit.",
+          "p3Title": "Proposition commerciale",
+          "p3Desc": "Transmission d'une offre sur mesure et d'un calendrier d'expédition."
+        },
+        "corridorFooter": "Indonésie vers la Tunisie · Bureau B2B direct · Réponse sous 24 à 48h"
+      },
       "form": {
         "inquiryTypeLabel": "Profil de demande",
         "supplierOption": "Fournisseur",
@@ -1498,14 +1550,16 @@
         "emailLabel": "Email professionnel",
         "emailPlaceholder": "nom@entreprise.com",
         "phoneLabel": "Téléphone",
-        "phonePlaceholder": "+216 ...",
+        "phonePlaceholder": "20 123 456",
+        "countryCodeAria": "Indicatif téléphonique",
+        "customCodeOption": "Autre (+)",
         "countryLabel": "Pays",
         "countryPlaceholder": "Tunisie, Indonésie, etc.",
         "productInterestLabel": "Produit recherché",
         "productInterestPlaceholder": "Sélectionner un format de thon",
         "productOptions": {
-          "Yellowfin Tuna Loins": "Longes de thon Yellowfin",
-          "Skipjack Tuna Loins": "Longes de thon Skipjack",
+          "Yellowfin Tuna Loins": "Thon Yellowfin",
+          "Skipjack Tuna Loins": "Thon Skipjack",
           "Other": "Autre"
         },
         "quantityLabel": "Quantité estimée",

@@ -127,9 +127,6 @@ export function WhoWeSupplySection() {
                   aria-hidden="true"
                   className="absolute inset-0 bg-gradient-to-t from-tafc-ink/95 via-tafc-ink/25 to-transparent"
                 />
-                <span className="absolute start-5 top-5 font-display text-index text-white/80 tabular">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
                 <div className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
                   <span className="block text-[0.7rem] font-medium tracking-[0.14em] text-tafc-accent-bright uppercase">
                     {t(`sectors.${sector.id}.subtitle`)}

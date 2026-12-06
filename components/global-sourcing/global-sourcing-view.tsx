@@ -1,6 +1,7 @@
 "use client"
 
-import { useCallback, useState } from "react"
+import { useCallback } from "react"
+import { useRouter } from "@/i18n/navigation"
 import { HeroSection } from "./hero-section"
 import { OriginSection } from "./origin-section"
 import { TunaSelectionSection } from "./tuna-selection-section"
@@ -10,21 +11,16 @@ import { WhoWeSupplySection } from "./who-we-supply-section"
 import { PartnerBannerSection } from "./partner-banner-section"
 import { QualityFilmSection } from "./quality-film-section"
 import { SourcingFaqSection } from "./sourcing-faq-section"
-import {
-  BusinessInquirySection,
-  type InquiryTypeOption,
-} from "./business-inquiry-section"
 import type { ProductInterestOption } from "@/lib/global-sourcing-data"
 
+const PRODUCT_QUERY_SLUGS: Record<ProductInterestOption, string> = {
+  "Yellowfin Tuna Loins": "yellowfin",
+  "Skipjack Tuna Loins": "skipjack",
+  Other: "other",
+}
+
 export function GlobalSourcingView() {
-  const [preselectedInquiryType, setPreselectedInquiryType] = useState<
-    InquiryTypeOption | ""
-  >("")
-  const [preselectedProductInterest, setPreselectedProductInterest] = useState<
-    ProductInterestOption | ""
-  >("")
-  const [preselectedProductNote, setPreselectedProductNote] = useState("")
-  const [selectionVersion, setSelectionVersion] = useState(0)
+  const router = useRouter()
 
   const scrollToSection = useCallback((sectionId: string) => {
     const element = document.getElementById(sectionId)
@@ -39,23 +35,19 @@ export function GlobalSourcingView() {
   }, [])
 
   const handleRequestProductInfo = useCallback(
-    (productInterest: ProductInterestOption, productName: string) => {
-      setPreselectedProductInterest(productInterest)
-      setPreselectedProductNote(productName)
-      setPreselectedInquiryType((prev) => prev || "Buyer")
-      setSelectionVersion((v) => v + 1)
-      scrollToSection("business-inquiry")
+    (productInterest: ProductInterestOption) => {
+      const slug = PRODUCT_QUERY_SLUGS[productInterest]
+      router.push(`/global-sourcing/inquiry?role=buyer&product=${slug}`)
     },
-    [scrollToSection]
+    [router]
   )
 
   const handlePartnerInquiryType = useCallback(
-    (type: InquiryTypeOption) => {
-      setPreselectedInquiryType(type)
-      setSelectionVersion((v) => v + 1)
-      scrollToSection("business-inquiry")
+    (type: "Supplier" | "Buyer") => {
+      const role = type === "Supplier" ? "supplier" : "buyer"
+      router.push(`/global-sourcing/inquiry?role=${role}`)
     },
-    [scrollToSection]
+    [router]
   )
 
   return (
@@ -76,12 +68,6 @@ export function GlobalSourcingView() {
         onSelectInquiryType={handlePartnerInquiryType}
       />
       <SourcingFaqSection />
-      <BusinessInquirySection
-        preselectedInquiryType={preselectedInquiryType}
-        preselectedProductInterest={preselectedProductInterest}
-        preselectedProductNote={preselectedProductNote}
-        selectionVersion={selectionVersion}
-      />
     </main>
   )
 }

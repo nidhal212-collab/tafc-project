@@ -81,12 +81,9 @@ export function WhyTafcSection() {
               amount="some"
               className="group relative flex flex-col justify-between overflow-hidden rounded-sm border border-tafc-ink/10 bg-tafc-salt p-6 transition-[border-color,box-shadow] duration-300 hover:border-tafc-ink/20 hover:shadow-[0_30px_60px_-40px_rgb(10_15_41/0.35)] sm:p-7"
             >
-              <div className="flex items-center justify-between gap-4">
+              <div className="flex items-center">
                 <span className="flex size-11 items-center justify-center rounded-full bg-tafc-paper text-tafc-accent ring-1 ring-tafc-ink/10 transition-[background-color,color] duration-300 group-hover:bg-tafc-ink group-hover:text-tafc-accent-bright">
                   <Icon weight="regular" className="size-5" aria-hidden="true" />
-                </span>
-                <span className="font-display text-index text-tafc-ink/40 tabular">
-                  {item.number}
                 </span>
               </div>
 

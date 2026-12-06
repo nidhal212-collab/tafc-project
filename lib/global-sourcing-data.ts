@@ -16,6 +16,8 @@ export interface TunaSelectionItem {
   /** Toggle visibility without removing the entry. */
   enabled: boolean
   image: string
+  /** Optional object-position utility class for focal-point framing. */
+  imagePosition?: string
   /** Maps to the Business Inquiry form's Product Interest select field. */
   productInterest: ProductInterestOption
 }
@@ -24,13 +26,14 @@ export const TUNA_SELECTION_ITEMS: TunaSelectionItem[] = [
   {
     id: "yellowfin-tuna-loins",
     enabled: true,
-    image: "/global-sourcing/tuna-loins.jpg",
+    image: "/global-sourcing/yellow.jpeg",
+    imagePosition: "object-[50%_35%]",
     productInterest: "Yellowfin Tuna Loins",
   },
   {
     id: "skipjack-tuna-loins",
     enabled: true,
-    image: "/global-sourcing/tuna-frozen.jpg",
+    image: "/global-sourcing/skipp.jpeg",
     productInterest: "Skipjack Tuna Loins",
   },
 ]

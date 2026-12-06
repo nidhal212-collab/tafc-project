@@ -1487,6 +1487,58 @@
       "directPrompt": "Need immediate direct contact?",
       "directLink": "Visit TAFC Direct Contact",
       "notePrefix": "Inquiry regarding {product}.",
+      "seo": {
+        "title": "Commercial Sourcing Form | TAFC Global Sourcing",
+        "description": "Submit your Indonesian tuna buying requirements or export supply proposal directly to TAFC's Indonesia-to-Tunisia B2B trade desk."
+      },
+      "backToSourcing": "Back to Global Sourcing",
+      "liveBriefLabel": "Your Commercial Brief",
+      "liveBriefEmptyRole": "Select buyer or supplier",
+      "liveBriefEmptyProduct": "Select tuna product",
+      "steps": {
+        "step1Title": "Trade Role & Product",
+        "step2Title": "Company & Contact",
+        "step3Title": "Commercial Requirements"
+      },
+      "roleDescriptions": {
+        "supplier": "Indonesian processor or exporter seeking structured Tunisia distribution.",
+        "buyer": "Tunisian wholesaler, HORECA group, processor, or retailer sourcing tuna."
+      },
+      "volumePresets": {
+        "trial": "Trial / Sample",
+        "small": "1-5 MT / month",
+        "container": "Full Reefer (20'-40')"
+      },
+      "countryQuick": {
+        "tunisia": "Tunisia",
+        "indonesia": "Indonesia"
+      },
+      "guarantees": {
+        "g1": "Direct trade desk response within 24 to 48 business hours.",
+        "g2": "Specification sheets and sanitary import documentation aligned upfront.",
+        "g3": "Dedicated Indonesia-to-Tunisia refrigerated maritime logistics."
+      },
+      "cta": {
+        "title": "Start a Commercial File with TAFC.",
+        "deck": "Share your tuna specifications, target volumes, or export capacity through our dedicated sourcing form.",
+        "primaryCta": "Open Sourcing Form",
+        "secondaryCta": "Direct Contact",
+        "quickEntryLabel": "Choose Your Entry Point",
+        "buyerRowTitle": "Tunisian Buyer & Importer",
+        "buyerRowDesc": "Request specifications, container schedules, and B2B pricing.",
+        "supplierRowTitle": "Indonesian Supplier & Exporter",
+        "supplierRowDesc": "Submit processing capacity, certifications, and export availability.",
+        "processLabel": "What Happens Next",
+        "processSteps": {
+          "p1Title": "Brief Review",
+          "p1Desc": "Your role, species, and target volume are reviewed directly by our trade desk.",
+          "p2Title": "Spec Alignment",
+          "p2Desc": "Technical details, sanitary compliance, and transit terms are confirmed.",
+          "p3Title": "Commercial Offer",
+          "p3Desc": "Tailored pricing and a refrigerated shipment schedule are issued."
+        },
+        "corridorFooter": "Indonesia to Tunisia · Direct B2B Desk · Reply in 24 to 48h"
+      },
       "form": {
         "inquiryTypeLabel": "Inquiry Type",
         "supplierOption": "Supplier",
@@ -1498,14 +1550,16 @@
         "emailLabel": "Business Email",
         "emailPlaceholder": "name@company.com",
         "phoneLabel": "Phone Number",
-        "phonePlaceholder": "+216 ...",
+        "phonePlaceholder": "20 123 456",
+        "countryCodeAria": "Country calling code",
+        "customCodeOption": "Other (+)",
         "countryLabel": "Country",
         "countryPlaceholder": "Tunisia, Indonesia, etc.",
         "productInterestLabel": "Product Interest",
         "productInterestPlaceholder": "Select tuna format",
         "productOptions": {
-          "Yellowfin Tuna Loins": "Yellowfin Tuna Loins",
-          "Skipjack Tuna Loins": "Skipjack Tuna Loins",
+          "Yellowfin Tuna Loins": "Yellowfin Tuna",
+          "Skipjack Tuna Loins": "Skipjack Tuna",
           "Other": "Other"
         },
         "quantityLabel": "Estimated Quantity",

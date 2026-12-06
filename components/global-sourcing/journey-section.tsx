@@ -243,8 +243,8 @@ export function JourneySection() {
       className="relative scroll-mt-24 border-b border-white/10 bg-tafc-ink py-20 text-white md:py-28 lg:py-32"
     >
       <div className="container-tafc">
-        {/* ---- Section Header + Ruled Corridor Metadata ------------------ */}
-        <div className="flex flex-col gap-6 border-b border-white/12 pb-10 lg:flex-row lg:items-end lg:justify-between lg:pb-12">
+        {/* ---- Section Header ------------------------------------------ */}
+        <div className="border-b border-white/12 pb-10 lg:pb-12">
           <SectionIntro
             tone="ink"
             title={t("title")}
@@ -252,12 +252,6 @@ export function JourneySection() {
             size="h1"
             className="max-w-2xl"
           />
-
-          <div className="flex items-center gap-4 text-data text-white/65 uppercase">
-            <span>{t("corridorStart")}</span>
-            <span aria-hidden="true" className="h-px w-10 bg-tafc-accent-bright" />
-            <span className="text-tafc-accent-bright">{t("corridorEnd")}</span>
-          </div>
         </div>
 
         {/* ---- Sticky Stacking Scroll Cards ------------------------------ */}

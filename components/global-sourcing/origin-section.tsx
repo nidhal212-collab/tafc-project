@@ -5,94 +5,102 @@ import Image from "next/image"
 import { useTranslations } from "next-intl"
 import {
   motion,
-  useInView,
   useReducedMotion,
   useScroll,
+  useSpring,
   useTransform,
 } from "motion/react"
 import { Boat } from "@phosphor-icons/react"
 import { Reveal } from "@/components/ui/reveal"
 import { SectionShell } from "@/components/ui/section-shell"
 import { SectionIntro } from "@/components/ui/section-intro"
+import { cn } from "@/lib/utils"
 
 /**
- * Origin chapter: layered photography with gentle parallax depth, editorial
- * copy, and a corridor diagram whose route draws itself once in view.
+ * Origin chapter.
+ *
+ * One tall photograph with gentle parallax on the start side, and on the end
+ * side the narrative followed by a vertical route ledger: Indonesia, cold-chain
+ * maritime coordination, Tunisia. The route line fills as the ledger scrolls
+ * through the viewport, so the corridor is read in the same direction it is
+ * travelled. Reduced motion renders the line fully drawn and the photo static.
  */
 export function OriginSection() {
   const t = useTranslations("globalSourcing.origin")
   const reduceMotion = useReducedMotion()
   const plateRef = useRef<HTMLDivElement>(null)
-  const corridorRef = useRef<HTMLDivElement>(null)
-  const corridorInView = useInView(corridorRef, { once: true, amount: 0.5 })
+  const routeRef = useRef<HTMLOListElement>(null)
 
-  const { scrollYProgress } = useScroll({
+  // Photograph parallax
+  const { scrollYProgress: plateProgress } = useScroll({
     target: plateRef,
     offset: ["start end", "end start"],
   })
-  const mainY = useTransform(scrollYProgress, [0, 1], [-30, 30])
-  const insetY = useTransform(scrollYProgress, [0, 1], [40, -40])
+  const photoY = useTransform(plateProgress, [0, 1], [-28, 28])
 
-  const draw = reduceMotion || corridorInView
+  // Route line fill, damped so wheel ticks resolve smoothly
+  const { scrollYProgress: routeProgress } = useScroll({
+    target: routeRef,
+    offset: ["start 75%", "end 55%"],
+  })
+  const routeFill = useSpring(routeProgress, {
+    stiffness: 220,
+    damping: 34,
+    mass: 0.4,
+  })
+
+  const stops = [
+    {
+      key: "origin",
+      tag: t("originTag"),
+      value: t("originCountry"),
+      sub: t("regionName"),
+      node: "origin" as const,
+    },
+    {
+      key: "transit",
+      tag: t("transitTag"),
+      value: t("transitValue"),
+      sub: t("corridorSub"),
+      node: "transit" as const,
+    },
+    {
+      key: "destination",
+      tag: t("destinationTag"),
+      value: t("destinationCountry"),
+      sub: null,
+      node: "destination" as const,
+    },
+  ]
 
   return (
     <SectionShell
       id="our-origin"
       tone="paper"
-      className="scroll-mt-24 border-b border-tafc-ink/10"
+      className="scroll-mt-24"
     >
-      <div className="grid items-center gap-16 lg:grid-cols-12 lg:gap-20">
-        {/* ---- Layered photography ------------------------------------- */}
-        <div ref={plateRef} className="relative lg:col-span-6">
-          <Reveal y={0} className="relative">
-            <div className="relative aspect-[4/5] w-full overflow-hidden bg-tafc-ink sm:aspect-[5/4] lg:aspect-[4/5]">
+      <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-20">
+        {/* ---- Photograph ---------------------------------------------- */}
+        <div ref={plateRef} className="lg:col-span-6">
+          <Reveal y={0}>
+            <div className="relative aspect-[5/4] w-full overflow-hidden rounded-sm bg-tafc-ink lg:aspect-[4/5]">
               <motion.div
-                style={reduceMotion ? undefined : { y: mainY }}
+                style={reduceMotion ? undefined : { y: photoY }}
                 className="absolute -inset-y-10 inset-x-0"
               >
                 <Image
                   src="/global-sourcing/indonesia-tuna-waters.jpg"
                   alt={t("imageAlt")}
                   fill
-                  sizes="(max-width: 1024px) 100vw, 640px"
+                  sizes="(max-width: 1024px) 100vw, 620px"
                   className="photo-grade object-cover"
                 />
               </motion.div>
-              <div
-                aria-hidden="true"
-                className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-tafc-ink/80 to-transparent"
-              />
-              <div className="absolute start-5 bottom-5 sm:start-7 sm:bottom-7">
-                <span className="block text-[0.68rem] font-medium tracking-[0.14em] text-tafc-accent-bright uppercase">
-                  {t("regionLabel")}
-                </span>
-                <span className="mt-1 block font-display text-h3 text-white">
-                  {t("regionName")}
-                </span>
-              </div>
             </div>
           </Reveal>
-
-          {/* Inset plate — floats over the main image on large screens */}
-          <motion.div
-            style={reduceMotion ? undefined : { y: insetY }}
-            className="absolute -end-4 -top-8 hidden w-[42%] lg:block xl:-end-10"
-          >
-            <Reveal delay={0.15} y={30}>
-              <div className="relative aspect-square overflow-hidden border-4 border-tafc-paper bg-tafc-ink shadow-[0_40px_80px_-40px_rgb(10_15_41/0.55)]">
-                <Image
-                  src="/global-sourcing/tuna-whole.jpg"
-                  alt=""
-                  fill
-                  sizes="280px"
-                  className="photo-grade object-cover"
-                />
-              </div>
-            </Reveal>
-          </motion.div>
         </div>
 
-        {/* ---- Narrative + corridor ------------------------------------ */}
+        {/* ---- Narrative + route ledger -------------------------------- */}
         <div className="lg:col-span-6">
           <SectionIntro
             tone="paper"
@@ -101,74 +109,76 @@ export function OriginSection() {
             size="h1"
           />
 
-          <Reveal delay={0.08}>
+          <Reveal delay={0.06}>
             <p className="mt-5 measure text-body text-pretty text-tafc-ink/70">
               {t("body")}
             </p>
           </Reveal>
 
-          {/* Corridor diagram */}
-          <Reveal delay={0.12}>
-            <div
-              ref={corridorRef}
-              role="img"
+          <Reveal delay={0.1}>
+            <ol
+              ref={routeRef}
               aria-label={t("corridorAria")}
-              className="mt-10 rounded-sm border border-tafc-ink/10 bg-tafc-salt p-6 sm:p-7"
+              className="relative mt-12"
             >
-              <div className="flex items-baseline justify-between gap-4">
-                <span className="text-[0.68rem] font-medium tracking-[0.14em] text-tafc-accent uppercase">
-                  {t("corridorTitle")}
-                </span>
-                <span className="text-meta text-tafc-ink/60">{t("corridorSub")}</span>
-              </div>
+              {/* Base rail */}
+              <span
+                aria-hidden="true"
+                className="absolute start-[15px] top-4 bottom-4 w-px bg-tafc-ink/12"
+              />
+              {/* Filled rail */}
+              <motion.span
+                aria-hidden="true"
+                style={reduceMotion ? undefined : { scaleY: routeFill }}
+                className="absolute start-[15px] top-4 bottom-4 w-px origin-top bg-tafc-accent"
+              />
 
-              <div className="relative mt-8 h-10" aria-hidden="true">
-                {/* Base dashed route */}
-                <div className="absolute inset-x-[6px] top-1/2 h-px -translate-y-1/2 border-t border-dashed border-tafc-ink/20" />
-                {/* Drawn route */}
-                <motion.div
-                  initial={{ scaleX: reduceMotion ? 1 : 0 }}
-                  animate={{ scaleX: draw ? 1 : 0 }}
-                  transition={
-                    reduceMotion
-                      ? { duration: 0 }
-                      : { duration: 1.6, ease: [0.65, 0, 0.35, 1], delay: 0.2 }
-                  }
-                  className="absolute inset-x-[6px] top-1/2 h-[2px] -translate-y-1/2 origin-left bg-gradient-to-r from-tafc-accent via-tafc-accent-bright to-tafc-accent rtl:origin-right"
-                />
-                {/* Origin / destination nodes */}
-                <span className="absolute start-0 top-1/2 size-3 -translate-y-1/2 rounded-full bg-tafc-accent ring-4 ring-tafc-accent/15" />
-                <span className="absolute end-0 top-1/2 size-3 -translate-y-1/2 rounded-full bg-tafc-ink ring-4 ring-tafc-ink/10" />
-                {/* Vessel travelling the route */}
-                <motion.span
-                  initial={{ insetInlineStart: reduceMotion ? "50%" : "0%" }}
-                  animate={{ insetInlineStart: draw ? "50%" : "0%" }}
-                  transition={
-                    reduceMotion
-                      ? { duration: 0 }
-                      : { duration: 1.6, ease: [0.65, 0, 0.35, 1], delay: 0.2 }
-                  }
-                  className="absolute top-1/2 flex size-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-tafc-ink/10 bg-tafc-paper text-tafc-accent shadow-[0_8px_20px_-8px_rgb(10_15_41/0.35)] rtl:translate-x-1/2"
+              {stops.map((stop, index) => (
+                <li
+                  key={stop.key}
+                  className={cn(
+                    "relative grid grid-cols-[32px_1fr] gap-x-5",
+                    index < stops.length - 1 && "pb-9"
+                  )}
                 >
-                  <Boat weight="regular" className="size-5" />
-                </motion.span>
-              </div>
+                  {/* Node */}
+                  <span
+                    aria-hidden="true"
+                    className="relative z-10 flex h-8 items-center justify-center"
+                  >
+                    {stop.node === "transit" ? (
+                      <span className="flex size-8 items-center justify-center rounded-full border border-tafc-ink/12 bg-tafc-paper text-tafc-accent shadow-[0_6px_16px_-8px_rgb(10_15_41/0.35)]">
+                        <Boat className="size-4" />
+                      </span>
+                    ) : (
+                      <span
+                        className={cn(
+                          "size-3 rounded-full ring-[6px]",
+                          stop.node === "origin"
+                            ? "bg-tafc-accent ring-tafc-accent/15"
+                            : "bg-tafc-ink ring-tafc-ink/10"
+                        )}
+                      />
+                    )}
+                  </span>
 
-              <dl className="mt-6 grid grid-cols-3 gap-4 text-meta">
-                <div>
-                  <dt className="tracking-[0.1em] text-tafc-ink/60 uppercase">{t("originTag")}</dt>
-                  <dd className="mt-1 font-medium text-tafc-ink">{t("originCountry")}</dd>
-                </div>
-                <div className="text-center">
-                  <dt className="tracking-[0.1em] text-tafc-ink/60 uppercase">{t("transitTag")}</dt>
-                  <dd className="mt-1 font-medium text-tafc-ink">{t("transitValue")}</dd>
-                </div>
-                <div className="text-end">
-                  <dt className="tracking-[0.1em] text-tafc-ink/60 uppercase">{t("destinationTag")}</dt>
-                  <dd className="mt-1 font-medium text-tafc-ink">{t("destinationCountry")}</dd>
-                </div>
-              </dl>
-            </div>
+                  {/* Stop copy */}
+                  <div className="min-w-0 pt-0.5">
+                    <span className="block text-data text-tafc-ink/55 uppercase">
+                      {stop.tag}
+                    </span>
+                    <span className="mt-1.5 block font-display text-h3 text-tafc-ink">
+                      {stop.value}
+                    </span>
+                    {stop.sub && (
+                      <span className="mt-1 block text-meta text-tafc-ink/60">
+                        {stop.sub}
+                      </span>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ol>
           </Reveal>
         </div>
       </div>
