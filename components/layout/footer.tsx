@@ -17,6 +17,7 @@ const NAV_LINKS = [
   { href: "/" as const, labelKey: "home" },
   { href: "/products" as const, labelKey: "products" },
   { href: "/about" as const, labelKey: "about" },
+  { href: "/global-sourcing" as const, labelKey: "globalSourcing" },
   { href: "/devenir-partenaire" as const, labelKey: "partner" },
   { href: "/contact" as const, labelKey: "contact" },
 ]

@@ -8,6 +8,7 @@
     "home": "Accueil",
     "products": "Produits",
     "about": "À propos",
+    "globalSourcing": "Global Sourcing",
     "partner": "Devenir partenaire",
     "contact": "Contact",
     "menu": "Menu",
@@ -1271,6 +1272,331 @@
         "emailInvalid": "Cette adresse email ne semble pas valide.",
         "partnershipTypeRequired": "Veuillez sélectionner un type de projet.",
         "messageRequired": "Décrivez votre projet en quelques mots (minimum 10 caractères)."
+      }
+    }
+  },
+  "globalSourcing": {
+    "seo": {
+      "title": "Global Sourcing | TAFC - Tunisian Algerian Fish Company",
+      "description": "Découvrez l'activité de sourcing international de thon de TAFC, reliant l'offre indonésienne au marché tunisien des produits de la mer."
+    },
+    "hero": {
+      "eyebrow": "Global Sourcing",
+      "title": "Des eaux indonésiennes aux marchés tunisiens.",
+      "deck": "Relier le sourcing international de thon au marché tunisien des produits de la mer. TAFC réunit fournisseurs mondiaux et professionnels locaux autour de la qualité, de la fiabilité et d'un service B2B dédié.",
+      "discoverCta": "Découvrir notre sourcing",
+      "partnerCta": "Devenir partenaire",
+      "imageAlt": "Thon albacore sauvage nageant en eaux océaniques profondes",
+      "corridorEyebrow": "Corridor actif",
+      "corridorRoute": "Océan Indien vers la Méditerranée",
+      "specs": {
+        "originLabel": "Origine",
+        "originValue": "Indonésie",
+        "destinationLabel": "Destination",
+        "destinationValue": "Tunisie",
+        "focusLabel": "Formats",
+        "focusValue": "Longes Yellowfin & Skipjack"
+      },
+      "playVideo": "Lire la vidéo d'arrière-plan",
+      "pauseVideo": "Mettre en pause la vidéo d'arrière-plan"
+    },
+    "origin": {
+      "eyebrow": "Notre origine",
+      "title": "Sourcé en Indonésie. Connecté à la Tunisie.",
+      "lead": "L'Indonésie est à l'origine de l'activité de sourcing thonier de TAFC. Grâce à des relations internationales structurées, nous relions l'offre indonésienne aux besoins du marché tunisien.",
+      "body": "Notre approche repose sur l'identification de produits adaptés, la compréhension précise des exigences clients et une communication claire tout au long de la chaîne d'approvisionnement.",
+      "imageAlt": "Bateaux de pêche au thon opérant dans les eaux tropicales de l'archipel indonésien",
+      "regionLabel": "Zone de sourcing principale",
+      "regionName": "Eaux de l'archipel indonésien",
+      "corridorTitle": "Corridor d'approvisionnement",
+      "corridorSub": "Océan Indien vers la Méditerranée",
+      "corridorAria": "Corridor commercial reliant l'Indonésie à la Tunisie",
+      "originTag": "Origine",
+      "originCountry": "Indonésie",
+      "transitTag": "Coordination",
+      "transitValue": "Logistique maritime sous froid",
+      "destinationTag": "Destination",
+      "destinationCountry": "Tunisie"
+    },
+    "selection": {
+      "eyebrow": "Vitrine produits",
+      "title": "Notre sélection de thon",
+      "deck": "Découvrez nos deux formats de longes de thon d'Indonésie disponibles via les activités de sourcing international de TAFC.",
+      "inspect": "Examiner",
+      "inspectAria": "Examiner la photo et les spécifications de {name}",
+      "requestInfo": "Demander des informations produit",
+      "close": "Fermer",
+      "specOriginLabel": "Origine",
+      "specOriginValue": "Indonésie",
+      "specFormatLabel": "Format",
+      "specFormatValue": "Longes de thon",
+      "items": {
+        "yellowfin-tuna-loins": {
+          "name": "YELLOWFIN TUNA LOINS",
+          "species": "Thunnus albacares",
+          "imageAlt": "Longes de thon Yellowfin parées présentées sur glace pilée et ardoise",
+          "description": "Longes de thon Yellowfin (albacore) soigneusement parées, sourcées en Indonésie pour la restauration, les distributeurs et les transformateurs recherchant un rendement constant."
+        },
+        "skipjack-tuna-loins": {
+          "name": "SKIPJACK TUNA LOINS",
+          "species": "Katsuwonus pelamis",
+          "imageAlt": "Longes de thon Skipjack préparées sur surface inox et ardoise sombre",
+          "description": "Longes de thon Skipjack (listao) préparées avec rigueur pour l'approvisionnement grossiste, l'industrie agroalimentaire et les programmes de distribution commerciale."
+        }
+      }
+    },
+    "journey": {
+      "eyebrow": "De l'Indonésie à la Tunisie",
+      "title": "De la source au marché",
+      "deck": "Une approche structurée pour relier le sourcing international de thon au marché tunisien des produits de la mer.",
+      "imageAlt": "Terminal portuaire à conteneurs assurant le transport maritime sous température dirigée",
+      "imageRoute": "Indonésie vers la Tunisie par sourcing international",
+      "imageTag": "Coordination chaîne du froid",
+      "steps": {
+        "01": {
+          "title": "Sourcing international",
+          "description": "Identification des produits thoniers et collaboration directe avec des fournisseurs en Indonésie.",
+          "imageAlt": "Navires de pêche au thon dans les eaux calmes de l'archipel indonésien au lever du jour",
+          "tag": "Indonésie",
+          "location": "Origine · Archipel indonésien",
+          "h1": "Sélection directe des partenaires",
+          "h2": "Calibrage longes Yellowfin & Skipjack",
+          "h3": "Alignement des volumes commerciaux"
+        },
+        "02": {
+          "title": "Qualité & Documentation",
+          "description": "Validation des spécifications produit, contrôle qualité et préparation des documents d'importation requis.",
+          "imageAlt": "Contrôleur qualité vérifiant la température à cœur d'une longe de thon Yellowfin sur glace pilée",
+          "tag": "Contrôle",
+          "location": "Validation · Atelier sous froid à l'origine",
+          "h1": "Contrôle parage et température à cœur",
+          "h2": "Validation du cahier des charges",
+          "h3": "Dossier sanitaire et douanier complet"
+        },
+        "03": {
+          "title": "Importation internationale",
+          "description": "Coordination des opérations d'importation et du transport dans le respect des exigences de chaîne du froid.",
+          "imageAlt": "Porte-conteneurs chargé de conteneurs frigorifiques naviguant en haute mer au crépuscule",
+          "tag": "Fret maritime",
+          "location": "Transit · Océan Indien vers Méditerranée",
+          "h1": "Conteneurs frigorifiques dédiés",
+          "h2": "Continuité thermique rigoureuse",
+          "h3": "Coordination maritime de bout en bout"
+        },
+        "04": {
+          "title": "Distribution locale",
+          "description": "Mise en relation des produits importés avec les grossistes, distributeurs et professionnels en Tunisie.",
+          "imageAlt": "Entrepôt frigorifique industriel moderne stockant des cartons palettisés prêts pour la distribution professionnelle en Tunisie",
+          "tag": "Tunisie",
+          "location": "Marché · Réseau frigorifique tunisien",
+          "h1": "Réception sous chaîne du froid",
+          "h2": "Allocation grossistes, HORECA & enseignes",
+          "h3": "Approvisionnement B2B fiable et régulier"
+        }
+      },
+      "stepLabel": "Étape",
+      "prevStage": "Étape précédente",
+      "nextStage": "Étape suivante",
+      "corridorStart": "Indonésie",
+      "corridorEnd": "Tunisie",
+      "deliverablesLabel": "Points de maîtrise"
+    },
+    "whyTafc": {
+      "eyebrow": "Pourquoi TAFC",
+      "title": "Un maillon fiable dans la chaîne maritime.",
+      "deck": "TAFC s'attache à bâtir des relations professionnelles durables entre le sourcing international et le marché tunisien.",
+      "items": {
+        "01": {
+          "title": "Sourcing international",
+          "description": "Connexion directe avec des fournisseurs internationaux de thon en Indonésie."
+        },
+        "02": {
+          "title": "Qualité produit",
+          "description": "Attention rigoureuse portée aux spécifications et aux standards de qualité."
+        },
+        "03": {
+          "title": "Service professionnel",
+          "description": "Compréhension précise des besoins des grossistes et acteurs de la filière mer."
+        },
+        "04": {
+          "title": "Partenariats durables",
+          "description": "Construction de relations commerciales pérennes avec fournisseurs et clients."
+        }
+      },
+      "imageAlt": "Longes de thon fraîchement parées présentées sur glace pilée et ardoise sombre",
+      "imageCaption": "L'exigence à l'origine, traduite en approvisionnement local fiable."
+    },
+    "whoWeSupply": {
+      "eyebrow": "Nos clients",
+      "title": "Au service de la filière mer",
+      "deck": "Nous accompagnons les professionnels de la chaîne halieutique avec des solutions de sourcing et d'approvisionnement adaptées à leur activité.",
+      "sectors": {
+        "wholesalers": {
+          "title": "Grossistes en produits de la mer",
+          "subtitle": "Sourcing en volume",
+          "imageAlt": "Terminal portuaire et chargement réfrigéré de produits de la mer pour l'approvisionnement grossiste"
+        },
+        "distributors": {
+          "title": "Distributeurs de poisson",
+          "subtitle": "Approvisionnement régional",
+          "imageAlt": "Conteneurs maritimes internationaux et plateforme de distribution sous froid"
+        },
+        "horeca": {
+          "title": "Restaurants & Hôtels",
+          "subtitle": "Gastronomie & HORECA",
+          "imageAlt": "Steaks de thon albacore frais sur glace destinés aux cuisines de restaurants et d'hôtels"
+        },
+        "supermarkets": {
+          "title": "Supermarchés",
+          "subtitle": "Programmes grande distribution",
+          "imageAlt": "Sélection de produits de la mer frais disposée sur glace pilée pour les rayons marée"
+        },
+        "processors": {
+          "title": "Industries agroalimentaires",
+          "subtitle": "Formats industriels",
+          "imageAlt": "Atelier de transformation de produits de la mer équipé de tables en acier inoxydable"
+        },
+        "retailers": {
+          "title": "Poissonneries & Détaillants",
+          "subtitle": "Comptoirs spécialisés",
+          "imageAlt": "Étal de poissonnerie spécialisée présentant des poissons frais sur glace"
+        }
+      },
+      "prev": "Secteur précédent",
+      "next": "Secteur suivant"
+    },
+    "partnerBanner": {
+      "eyebrow": "Devenir partenaire TAFC",
+      "title": "Construisons un partenariat halieutique solide.",
+      "deck": "Que vous soyez fournisseur international de produits de la mer ou entreprise tunisienne à la recherche de thon, TAFC accueille vos demandes commerciales et projets de partenariat.",
+      "imageAlt": "Terminal portuaire à conteneurs et transport réfrigéré de produits de la mer",
+      "supplierCardLabel": "Export & Fourniture",
+      "supplierCta": "Je suis fournisseur",
+      "supplierDesc": "Reliez votre offre indonésienne de thon à une demande structurée en Tunisie.",
+      "buyerCardLabel": "Import & Distribution",
+      "buyerCta": "Je suis acheteur",
+      "buyerDesc": "Explorez nos formats commerciaux adaptés aux grossistes, HORECA et enseignes."
+    },
+    "inquiry": {
+      "eyebrow": "Demande commerciale",
+      "title": "Parlons affaires.",
+      "deck": "Précisez vos besoins et découvrez comment TAFC peut accompagner votre activité halieutique.",
+      "scopeLabel": "Périmètre de sourcing",
+      "scopeRoute": "Indonésie vers la Tunisie",
+      "scopeDesc": "Conçu pour les fournisseurs internationaux recherchant une représentation sur le marché tunisien et pour les acheteurs tunisiens explorant de nouvelles opportunités de sourcing.",
+      "directPrompt": "Besoin d'un contact direct immédiat ?",
+      "directLink": "Accéder au contact direct TAFC",
+      "notePrefix": "Demande concernant : {product}.",
+      "form": {
+        "inquiryTypeLabel": "Profil de demande",
+        "supplierOption": "Fournisseur",
+        "buyerOption": "Acheteur",
+        "fullNameLabel": "Nom complet",
+        "fullNamePlaceholder": "Votre nom complet",
+        "companyLabel": "Nom de la société",
+        "companyPlaceholder": "Entreprise ou organisation",
+        "emailLabel": "Email professionnel",
+        "emailPlaceholder": "nom@entreprise.com",
+        "phoneLabel": "Téléphone",
+        "phonePlaceholder": "+216 ...",
+        "countryLabel": "Pays",
+        "countryPlaceholder": "Tunisie, Indonésie, etc.",
+        "productInterestLabel": "Produit recherché",
+        "productInterestPlaceholder": "Sélectionner un format de thon",
+        "productOptions": {
+          "Yellowfin Tuna Loins": "Longes de thon Yellowfin",
+          "Skipjack Tuna Loins": "Longes de thon Skipjack",
+          "Other": "Autre"
+        },
+        "quantityLabel": "Quantité estimée",
+        "optionalTag": "(Optionnel)",
+        "quantityPlaceholder": "Ex. volume mensuel, besoin conteneur ou première commande",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Partagez vos besoins de sourcing, capacités d'offre ou questions commerciales...",
+        "requiredNote": "Les champs marqués * sont obligatoires",
+        "submit": "Envoyer la demande commerciale",
+        "submitting": "Envoi en cours...",
+        "successBadge": "Demande transmise",
+        "successTitle": "Votre demande commerciale a bien été envoyée",
+        "successBody": "Merci d'avoir contacté TAFC Global Sourcing. Notre équipe commerciale étudiera votre besoin et vous répondra rapidement.",
+        "toastSuccess": "Votre demande commerciale a été envoyée avec succès.",
+        "toastError": "Impossible d'envoyer la demande pour le moment. Réessayez ou utilisez notre page de contact direct.",
+        "contactLabel": "Contact",
+        "focusLabel": "Objet",
+        "countrySummaryLabel": "Pays",
+        "quantitySummaryLabel": "Quantité estimée",
+        "notSpecified": "Non précisée",
+        "newInquiry": "Envoyer une autre demande",
+        "directContactCta": "Page de contact direct",
+        "errors": {
+          "fullName": "Veuillez saisir votre nom complet.",
+          "companyName": "Veuillez saisir le nom de votre société.",
+          "emailRequired": "Veuillez saisir votre email professionnel.",
+          "emailInvalid": "Veuillez saisir une adresse email valide.",
+          "phoneNumber": "Veuillez saisir un numéro de téléphone valide.",
+          "country": "Veuillez indiquer votre pays.",
+          "inquiryType": "Veuillez indiquer si vous êtes fournisseur ou acheteur.",
+          "productInterest": "Veuillez sélectionner un format de produit.",
+          "message": "Veuillez rédiger un message d'au moins 10 caractères."
+        }
+      }
+    },
+    "wayfinding": {
+      "ariaLabel": "Navigation de la page Global Sourcing",
+      "origin": "Origine",
+      "selection": "Sélection",
+      "journey": "Parcours",
+      "whyTafc": "Pourquoi TAFC",
+      "industries": "Secteurs",
+      "inquire": "Demande",
+      "faq": "FAQ"
+    },
+    "stats": {
+      "ariaLabel": "Chiffres clés du sourcing international",
+      "items": {
+        "countries": "Marchés reliés : Indonésie & Tunisie",
+        "formats": "Formats dédiés de longes de thon d'Indonésie",
+        "stages": "Étapes maîtrisées de la source au marché",
+        "industries": "Secteurs B2B accompagnés en Tunisie"
+      }
+    },
+    "film": {
+      "eyebrow": "De l'origine à la table",
+      "title": "La rigueur du froid. Au service de l'excellence culinaire et commerciale.",
+      "deck": "Des ateliers indonésiens vérifiés et du transit maritime réfrigéré jusqu'aux cuisines, grossistes et étals de référence en Tunisie.",
+      "chips": {
+        "specs": "Cahier des charges vérifié",
+        "quality": "Contrôle qualité rigoureux",
+        "coldChain": "Chaîne du froid continue"
+      },
+      "playVideo": "Lire le film logistique",
+      "pauseVideo": "Mettre en pause le film logistique"
+    },
+    "faq": {
+      "eyebrow": "Questions commerciales",
+      "title": "Des réponses claires avant de commander.",
+      "deck": "Les informations essentielles pour les acheteurs tunisiens et les fournisseurs indonésiens souhaitant initier un partenariat structuré avec TAFC.",
+      "items": {
+        "q1": {
+          "q": "Quels formats de thon sont proposés via TAFC Global Sourcing ?",
+          "a": "Notre programme de sourcing en Indonésie porte sur deux formats commerciaux principaux : les longes de thon Yellowfin (Thunnus albacares) et les longes de thon Skipjack (Katsuwonus pelamis). D'autres spécifications peuvent être étudiées sur demande via le formulaire."
+        },
+        "q2": {
+          "q": "À qui s'adresse le programme Global Sourcing de TAFC ?",
+          "a": "Nous accompagnons les deux rives du corridor : les professionnels tunisiens (grossistes, distributeurs, HORECA, grande distribution, industries agroalimentaires et poissonneries) ainsi que les fournisseurs indonésiens qualifiés souhaitant accéder au marché tunisien."
+        },
+        "q3": {
+          "q": "Comment sont gérés le contrôle qualité et les documents d'importation ?",
+          "a": "Chaque opération s'appuie sur la validation préalable des spécifications, une vérification qualité avant expédition et un dossier sanitaire et douanier complet conforme aux exigences tunisiennes."
+        },
+        "q4": {
+          "q": "Comment la température est-elle maîtrisée durant le transport maritime ?",
+          "a": "Les lots voyagent en conteneurs frigorifiques (reefer) dédiés entre l'Indonésie et les ports tunisiens, garantissant une continuité thermique rigoureuse jusqu'à la réception locale."
+        },
+        "q5": {
+          "q": "Comment obtenir une fiche produit, un tarif ou des disponibilités ?",
+          "a": "Sélectionnez votre profil (Acheteur ou Fournisseur) et le format souhaité dans le formulaire ci-dessous, ou cliquez directement sur une fiche produit pour pré-remplir votre demande. Notre équipe commerciale vous répond rapidement."
+        }
       }
     }
   }

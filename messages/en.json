@@ -8,6 +8,7 @@
     "home": "Home",
     "products": "Products",
     "about": "About",
+    "globalSourcing": "Global Sourcing",
     "partner": "Become a Partner",
     "contact": "Contact",
     "menu": "Menu",
@@ -1271,6 +1272,331 @@
         "emailInvalid": "This email address does not appear valid.",
         "partnershipTypeRequired": "Please select a project type.",
         "messageRequired": "Please describe your project (minimum 10 characters)."
+      }
+    }
+  },
+  "globalSourcing": {
+    "seo": {
+      "title": "Global Sourcing | TAFC - Tunisian Algerian Fish Company",
+      "description": "Discover TAFC's international tuna sourcing activity, connecting Indonesian tuna supply with the Tunisian seafood market."
+    },
+    "hero": {
+      "eyebrow": "Global Sourcing",
+      "title": "From Indonesian Waters to Tunisian Markets.",
+      "deck": "Connecting international tuna sourcing with the Tunisian seafood market. TAFC brings together global suppliers and local seafood professionals through quality, reliability, and dedicated B2B service.",
+      "discoverCta": "Discover Our Sourcing",
+      "partnerCta": "Become a Partner",
+      "imageAlt": "Wild yellowfin tuna swimming underwater in deep ocean waters",
+      "corridorEyebrow": "Active Trade Corridor",
+      "corridorRoute": "Indian Ocean to Mediterranean",
+      "specs": {
+        "originLabel": "Origin",
+        "originValue": "Indonesia",
+        "destinationLabel": "Destination",
+        "destinationValue": "Tunisia",
+        "focusLabel": "Focus",
+        "focusValue": "Yellowfin & Skipjack Loins"
+      },
+      "playVideo": "Play background video",
+      "pauseVideo": "Pause background video"
+    },
+    "origin": {
+      "eyebrow": "Our Origin",
+      "title": "Sourced in Indonesia. Connected to Tunisia.",
+      "lead": "Indonesia is the origin of TAFC's tuna sourcing activity. Through international sourcing relationships, we connect Indonesian tuna supply with the needs of the Tunisian seafood market.",
+      "body": "Our sourcing approach focuses on identifying suitable products, understanding customer requirements, and maintaining clear communication throughout the supply process.",
+      "imageAlt": "Indonesian tuna fishing boats operating on deep tropical ocean waters",
+      "regionLabel": "Primary Sourcing Region",
+      "regionName": "Indonesian Archipelago Waters",
+      "corridorTitle": "Sourcing Corridor",
+      "corridorSub": "Indian Ocean to Mediterranean",
+      "corridorAria": "Trade corridor connecting Indonesia to Tunisia",
+      "originTag": "Origin",
+      "originCountry": "Indonesia",
+      "transitTag": "Coordination",
+      "transitValue": "Cold-Chain Maritime",
+      "destinationTag": "Destination",
+      "destinationCountry": "Tunisia"
+    },
+    "selection": {
+      "eyebrow": "Product Showcase",
+      "title": "Our Tuna Selection",
+      "deck": "Discover our Indonesian tuna loin formats available through TAFC's international sourcing activities.",
+      "inspect": "Inspect",
+      "inspectAria": "Inspect {name} photograph and specifications",
+      "requestInfo": "Request Product Information",
+      "close": "Close",
+      "specOriginLabel": "Origin",
+      "specOriginValue": "Indonesia",
+      "specFormatLabel": "Format",
+      "specFormatValue": "Tuna Loins",
+      "items": {
+        "yellowfin-tuna-loins": {
+          "name": "YELLOWFIN TUNA LOINS",
+          "species": "Thunnus albacares",
+          "imageAlt": "Trimmed yellowfin tuna loins arranged on crushed ice over dark slate",
+          "description": "Cleanly trimmed yellowfin tuna loins sourced from Indonesia for foodservice kitchens, distributors, and processing buyers looking for consistent portion yield."
+        },
+        "skipjack-tuna-loins": {
+          "name": "SKIPJACK TUNA LOINS",
+          "species": "Katsuwonus pelamis",
+          "imageAlt": "Skipjack tuna loins stored on a cold stainless-steel and dark slate surface",
+          "description": "Carefully prepared skipjack tuna loins coordinated for wholesale supply, food processing operations, and commercial distribution schedules."
+        }
+      }
+    },
+    "journey": {
+      "eyebrow": "From Indonesia to Tunisia",
+      "title": "From Source to Market",
+      "deck": "A structured approach to connecting international tuna sourcing with the Tunisian seafood market.",
+      "imageAlt": "International container port terminal supporting cold-chain seafood shipping",
+      "imageRoute": "Indonesia to Tunisia via International Sourcing",
+      "imageTag": "Cold-Chain Coordination",
+      "steps": {
+        "01": {
+          "title": "International Sourcing",
+          "description": "Identifying tuna products and working with international suppliers in Indonesia.",
+          "imageAlt": "Indonesian tuna fishing vessels anchored in calm tropical archipelago waters at sunrise",
+          "tag": "Indonesia",
+          "location": "Origin · Indonesian Archipelago",
+          "h1": "Direct partner selection",
+          "h2": "Yellowfin & Skipjack loin grading",
+          "h3": "Commercial volume alignment"
+        },
+        "02": {
+          "title": "Quality & Documentation",
+          "description": "Product specifications, quality verification, and required import documentation.",
+          "imageAlt": "Quality inspector checking core temperature of a trimmed yellowfin tuna loin on crushed ice",
+          "tag": "Verification",
+          "location": "Control · Pre-Shipment Cold Room",
+          "h1": "Core temperature & trim check",
+          "h2": "Specification sheet validation",
+          "h3": "Sanitary & customs documentation"
+        },
+        "03": {
+          "title": "International Importation",
+          "description": "Coordinating import operations and transportation while respecting applicable cold-chain requirements.",
+          "imageAlt": "Container ship carrying white and navy refrigerated reefer containers across deep ocean waters at dusk",
+          "tag": "Sea Freight",
+          "location": "Transit · Indian Ocean to Mediterranean",
+          "h1": "Dedicated reefer containers",
+          "h2": "Uninterrupted thermal continuity",
+          "h3": "End-to-end maritime coordination"
+        },
+        "04": {
+          "title": "Local Distribution",
+          "description": "Connecting imported tuna products with wholesalers, distributors, and seafood professionals in Tunisia.",
+          "imageAlt": "Modern industrial cold-storage warehouse storing palletized seafood cartons ready for Tunisian wholesale distribution",
+          "tag": "Tunisia",
+          "location": "Market · Tunisian Cold-Chain Network",
+          "h1": "Controlled cold-storage reception",
+          "h2": "Wholesaler & HORECA allocation",
+          "h3": "Dependable B2B local supply"
+        }
+      },
+      "stepLabel": "Stage",
+      "prevStage": "Previous stage",
+      "nextStage": "Next stage",
+      "corridorStart": "Indonesia",
+      "corridorEnd": "Tunisia",
+      "deliverablesLabel": "Key Controls"
+    },
+    "whyTafc": {
+      "eyebrow": "Why TAFC",
+      "title": "A Reliable Link in the Seafood Supply Chain.",
+      "deck": "TAFC aims to establish professional relationships between international seafood sourcing and the Tunisian market.",
+      "items": {
+        "01": {
+          "title": "International Sourcing",
+          "description": "Connecting directly with international tuna suppliers in Indonesia."
+        },
+        "02": {
+          "title": "Product Quality",
+          "description": "Giving attention to product specifications and quality requirements."
+        },
+        "03": {
+          "title": "Professional Service",
+          "description": "Understanding the needs of wholesalers and seafood businesses."
+        },
+        "04": {
+          "title": "Business Partnerships",
+          "description": "Building long-term relationships with suppliers and customers."
+        }
+      },
+      "imageAlt": "Freshly cut ruby-red tuna loins presented on crushed ice over dark slate",
+      "imageCaption": "Direct origin discipline, translated into dependable local supply."
+    },
+    "whoWeSupply": {
+      "eyebrow": "Who We Supply",
+      "title": "Serving the Seafood Industry",
+      "deck": "We aim to serve professionals across the seafood supply chain with sourcing and supply solutions adapted to their business needs.",
+      "sectors": {
+        "wholesalers": {
+          "title": "Seafood Wholesalers",
+          "subtitle": "Volume Sourcing",
+          "imageAlt": "Port terminal refrigerated seafood loading and container logistics for wholesale supply"
+        },
+        "distributors": {
+          "title": "Fish Distributors",
+          "subtitle": "Regional Supply",
+          "imageAlt": "International shipping containers and cold-chain distribution hub"
+        },
+        "horeca": {
+          "title": "Restaurants & Hotels",
+          "subtitle": "Culinary & HORECA",
+          "imageAlt": "Fresh-cut yellowfin tuna steaks on ice prepared for restaurant and hotel kitchens"
+        },
+        "supermarkets": {
+          "title": "Supermarkets",
+          "subtitle": "Retail Programs",
+          "imageAlt": "Fresh seafood selection displayed cleanly on crushed ice for retail counters"
+        },
+        "processors": {
+          "title": "Food Processing Companies",
+          "subtitle": "Commercial Formats",
+          "imageAlt": "Clean commercial seafood processing environment with stainless steel tables"
+        },
+        "retailers": {
+          "title": "Seafood Retailers",
+          "subtitle": "Specialist Counters",
+          "imageAlt": "Specialist seafood market counter displaying fresh fish on ice"
+        }
+      },
+      "prev": "Previous industry",
+      "next": "Next industry"
+    },
+    "partnerBanner": {
+      "eyebrow": "Become a TAFC Partner",
+      "title": "Let's Build a Stronger Seafood Partnership.",
+      "deck": "Whether you are an international seafood supplier or a Tunisian business looking for tuna products, TAFC welcomes professional business inquiries and partnership opportunities.",
+      "imageAlt": "International port container terminal and refrigerated seafood transport",
+      "supplierCardLabel": "Export & Supply",
+      "supplierCta": "I'm a Supplier",
+      "supplierDesc": "Connect your Indonesian tuna supply with structured demand in Tunisia.",
+      "buyerCardLabel": "Import & Distribution",
+      "buyerCta": "I'm a Buyer",
+      "buyerDesc": "Explore commercial tuna formats adapted to wholesale, HORECA, and retail."
+    },
+    "inquiry": {
+      "eyebrow": "Business Inquiry",
+      "title": "Let's Talk Business.",
+      "deck": "Tell us about your requirements and discover how TAFC can support your seafood business.",
+      "scopeLabel": "Sourcing Scope",
+      "scopeRoute": "Indonesia to Tunisia",
+      "scopeDesc": "Suitable for international tuna suppliers seeking Tunisian market representation and Tunisian seafood buyers exploring sourcing opportunities.",
+      "directPrompt": "Need immediate direct contact?",
+      "directLink": "Visit TAFC Direct Contact",
+      "notePrefix": "Inquiry regarding {product}.",
+      "form": {
+        "inquiryTypeLabel": "Inquiry Type",
+        "supplierOption": "Supplier",
+        "buyerOption": "Buyer",
+        "fullNameLabel": "Full Name",
+        "fullNamePlaceholder": "Your full name",
+        "companyLabel": "Company Name",
+        "companyPlaceholder": "Company or organization",
+        "emailLabel": "Business Email",
+        "emailPlaceholder": "name@company.com",
+        "phoneLabel": "Phone Number",
+        "phonePlaceholder": "+216 ...",
+        "countryLabel": "Country",
+        "countryPlaceholder": "Tunisia, Indonesia, etc.",
+        "productInterestLabel": "Product Interest",
+        "productInterestPlaceholder": "Select tuna format",
+        "productOptions": {
+          "Yellowfin Tuna Loins": "Yellowfin Tuna Loins",
+          "Skipjack Tuna Loins": "Skipjack Tuna Loins",
+          "Other": "Other"
+        },
+        "quantityLabel": "Estimated Quantity",
+        "optionalTag": "(Optional)",
+        "quantityPlaceholder": "e.g. Monthly volume, container requirement, or initial order size",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Share your sourcing requirements, supply capabilities, or commercial questions...",
+        "requiredNote": "Required fields are marked with *",
+        "submit": "Send Business Inquiry",
+        "submitting": "Sending Inquiry...",
+        "successBadge": "Inquiry Sent",
+        "successTitle": "Your Business Inquiry Has Been Received",
+        "successBody": "Thank you for reaching out regarding TAFC Global Sourcing. Our commercial team will review your requirements and get back to you promptly.",
+        "toastSuccess": "Your business inquiry has been sent successfully.",
+        "toastError": "Unable to send inquiry right now. Please try again or use our direct contact page.",
+        "contactLabel": "Contact",
+        "focusLabel": "Inquiry Focus",
+        "countrySummaryLabel": "Country",
+        "quantitySummaryLabel": "Estimated Quantity",
+        "notSpecified": "Not specified",
+        "newInquiry": "Send Another Inquiry",
+        "directContactCta": "Use Direct Contact Page",
+        "errors": {
+          "fullName": "Please enter your full name.",
+          "companyName": "Please enter your company name.",
+          "emailRequired": "Please enter your business email.",
+          "emailInvalid": "Please enter a valid email address.",
+          "phoneNumber": "Please enter a valid phone number.",
+          "country": "Please enter your country.",
+          "inquiryType": "Please select whether you are a Supplier or Buyer.",
+          "productInterest": "Please select a product interest.",
+          "message": "Please provide a brief message (at least 10 characters)."
+        }
+      }
+    },
+    "wayfinding": {
+      "ariaLabel": "Global Sourcing section navigation",
+      "origin": "Origin",
+      "selection": "Selection",
+      "journey": "Journey",
+      "whyTafc": "Why TAFC",
+      "industries": "Industries",
+      "inquire": "Inquire",
+      "faq": "FAQ"
+    },
+    "stats": {
+      "ariaLabel": "Global sourcing key figures",
+      "items": {
+        "countries": "Connected markets: Indonesia & Tunisia",
+        "formats": "Dedicated Indonesian tuna loin formats",
+        "stages": "Structured stages from origin to market",
+        "industries": "B2B seafood sectors supplied across Tunisia"
+      }
+    },
+    "film": {
+      "eyebrow": "From Origin to Table",
+      "title": "Cold-Chain Precision. Built for Trade & Culinary Excellence.",
+      "deck": "From verified Indonesian processing rooms and refrigerated maritime transit to Tunisia's leading kitchens, wholesalers, and retail counters.",
+      "chips": {
+        "specs": "Verified Specifications",
+        "quality": "Rigorous Inspection",
+        "coldChain": "Continuous Cold Chain"
+      },
+      "playVideo": "Play cold-chain film",
+      "pauseVideo": "Pause cold-chain film"
+    },
+    "faq": {
+      "eyebrow": "Commercial FAQ",
+      "title": "Clear Answers Before You Order.",
+      "deck": "Practical details for Tunisian buyers and Indonesian suppliers looking to initiate a structured commercial relationship with TAFC.",
+      "items": {
+        "q1": {
+          "q": "Which tuna formats are currently sourced through TAFC Global Sourcing?",
+          "a": "Our active Indonesian sourcing program focuses on two core commercial loin formats: Yellowfin Tuna Loins (Thunnus albacares) and Skipjack Tuna Loins (Katsuwonus pelamis). Other specifications can be discussed on request via the business inquiry form."
+        },
+        "q2": {
+          "q": "Who can work with TAFC on the Global Sourcing program?",
+          "a": "We work with both sides of the corridor: Tunisian B2B buyers (wholesalers, fish distributors, HORECA groups, supermarkets, food processors, and specialist retailers) as well as qualified Indonesian tuna suppliers seeking structured access to Tunisia."
+        },
+        "q3": {
+          "q": "How are product quality and import documentation handled?",
+          "a": "Every shipment is preceded by clear specification alignment, pre-shipment quality verification, and complete import and sanitary documentation tailored to Tunisian customs and cold-chain regulations."
+        },
+        "q4": {
+          "q": "How is temperature controlled during maritime transit?",
+          "a": "Shipments move through dedicated refrigerated reefer logistics from Indonesia to Tunisian ports, maintaining strict temperature continuity through arrival and local handover."
+        },
+        "q5": {
+          "q": "How do I request pricing, specifications, or availability?",
+          "a": "Select your role (Buyer or Supplier) and preferred tuna format in the business inquiry form below, or click any product card to pre-fill your request. Our commercial team replies directly with tailored details."
+        }
       }
     }
   }
