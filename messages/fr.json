@@ -1321,7 +1321,7 @@
     "selection": {
       "eyebrow": "Vitrine produits",
       "title": "Notre sélection de thon",
-      "deck": "Découvrez nos deux formats de longes de thon d'Indonésie disponibles via les activités de sourcing international de TAFC.",
+      "deck": "Découvrez nos deux formats de de thon d'Indonésie disponibles via les activités de sourcing international de TAFC.",
       "inspect": "Examiner",
       "inspectAria": "Examiner la photo et les spécifications de {name}",
       "requestInfo": "Demander des informations produit",
@@ -1332,13 +1332,13 @@
       "specFormatValue": "Longes de thon",
       "items": {
         "yellowfin-tuna-loins": {
-          "name": "YELLOWFIN TUNA LOINS",
+          "name": "YELLOWFIN TUNA",
           "species": "Thunnus albacares",
           "imageAlt": "Longes de thon Yellowfin parées présentées sur glace pilée et ardoise",
           "description": "Longes de thon Yellowfin (albacore) soigneusement parées, sourcées en Indonésie pour la restauration, les distributeurs et les transformateurs recherchant un rendement constant."
         },
         "skipjack-tuna-loins": {
-          "name": "SKIPJACK TUNA LOINS",
+          "name": "SKIPJACK TUNA",
           "species": "Katsuwonus pelamis",
           "imageAlt": "Longes de thon Skipjack préparées sur surface inox et ardoise sombre",
           "description": "Longes de thon Skipjack (listao) préparées avec rigueur pour l'approvisionnement grossiste, l'industrie agroalimentaire et les programmes de distribution commerciale."
@@ -1633,7 +1633,7 @@
       "items": {
         "q1": {
           "q": "Quels formats de thon sont proposés via TAFC Global Sourcing ?",
-          "a": "Notre programme de sourcing en Indonésie porte sur deux formats commerciaux principaux : les longes de thon Yellowfin (Thunnus albacares) et les longes de thon Skipjack (Katsuwonus pelamis). D'autres spécifications peuvent être étudiées sur demande via le formulaire."
+          "a": "Notre programme de sourcing en Indonésie porte sur deux formats commerciaux principaux : les thon Yellowfin (Thunnus albacares) et les thon Skipjack (Katsuwonus pelamis). D'autres spécifications peuvent être étudiées sur demande via le formulaire."
         },
         "q2": {
           "q": "À qui s'adresse le programme Global Sourcing de TAFC ?",

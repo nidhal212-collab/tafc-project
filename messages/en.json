@@ -1295,7 +1295,7 @@
         "destinationLabel": "Destination",
         "destinationValue": "Tunisia",
         "focusLabel": "Focus",
-        "focusValue": "Yellowfin & Skipjack Loins"
+        "focusValue": "Yellowfin & Skipjack"
       },
       "playVideo": "Play background video",
       "pauseVideo": "Pause background video"
@@ -1321,7 +1321,7 @@
     "selection": {
       "eyebrow": "Product Showcase",
       "title": "Our Tuna Selection",
-      "deck": "Discover our Indonesian tuna loin formats available through TAFC's international sourcing activities.",
+      "deck": "Discover our Indonesian tuna available through TAFC's international sourcing activities.",
       "inspect": "Inspect",
       "inspectAria": "Inspect {name} photograph and specifications",
       "requestInfo": "Request Product Information",
@@ -1332,16 +1332,16 @@
       "specFormatValue": "Tuna Loins",
       "items": {
         "yellowfin-tuna-loins": {
-          "name": "YELLOWFIN TUNA LOINS",
+          "name": "YELLOWFIN TUNA",
           "species": "Thunnus albacares",
-          "imageAlt": "Trimmed yellowfin tuna loins arranged on crushed ice over dark slate",
-          "description": "Cleanly trimmed yellowfin tuna loins sourced from Indonesia for foodservice kitchens, distributors, and processing buyers looking for consistent portion yield."
+          "imageAlt": "yellowfin tuna",
+          "description": "yellowfin tuna sourced from Indonesia for foodservice kitchens, distributors, and processing buyers looking for consistent portion yield."
         },
         "skipjack-tuna-loins": {
-          "name": "SKIPJACK TUNA LOINS",
+          "name": "SKIPJACK TUNA",
           "species": "Katsuwonus pelamis",
-          "imageAlt": "Skipjack tuna loins stored on a cold stainless-steel and dark slate surface",
-          "description": "Carefully prepared skipjack tuna loins coordinated for wholesale supply, food processing operations, and commercial distribution schedules."
+          "imageAlt": "Skipjack tuna stored on a cold stainless-steel and dark slate surface",
+          "description": "Carefully prepared skipjack tuna coordinated for wholesale supply, food processing operations, and commercial distribution schedules."
         }
       }
     },
@@ -1360,7 +1360,7 @@
           "tag": "Indonesia",
           "location": "Origin · Indonesian Archipelago",
           "h1": "Direct partner selection",
-          "h2": "Yellowfin & Skipjack loin grading",
+          "h2": "Yellowfin & Skipjack grading",
           "h3": "Commercial volume alignment"
         },
         "02": {
